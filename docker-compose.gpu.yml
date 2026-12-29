@@ -1,0 +1,27 @@
+# NVIDIA GPU: the same services on the CUDA build of the same llama.cpp release, every layer on the GPU.
+#
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile vision up -d
+#
+# Needs the NVIDIA driver and the NVIDIA Container Toolkit (on Windows: Docker Desktop with the WSL 2 backend and a
+# current NVIDIA driver). The vision model is picked as usual with VISION_GGUF / VISION_MMPROJ in .env.
+x-gpu: &gpu
+  image: ghcr.io/ggml-org/llama.cpp:server-cuda-b12808
+  environment:
+    LLAMA_ARG_N_GPU_LAYERS: "999"
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: all
+            capabilities: [gpu]
+
+services:
+  llm: *gpu
+  vision: *gpu
+  studio:
+    environment:
+      # live only: how long a line may wait for a vision answer still being read. The read starts as soon as the
+      # delivery ends, ~5 s before the board changes, so on a GPU it is usually there already; a short wait keeps
+      # the line within 2-3 s of the board when it isn't (the answer is then shown, tagged late). Upload has no limit.
+      VISION_BUDGET_S: ${VISION_BUDGET_S:-1.5}

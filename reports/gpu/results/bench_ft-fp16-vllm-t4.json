@@ -1,0 +1,23 @@
+{
+  "label": "ft-fp16-vllm-t4",
+  "engine": "vllm",
+  "gpu": "Tesla T4",
+  "dtype": "float16",
+  "n": 600,
+  "sequential": {
+    "latency_ms_p50": 1309.5,
+    "latency_ms_p95": 1847.3,
+    "latency_ms_mean": 1342.3,
+    "tokens_per_s_mean": 15.9,
+    "avg_output_tokens": 21.4,
+    "avg_input_tokens": 140.1
+  },
+  "concurrent": {
+    "concurrency": 16,
+    "wall_s": 64.47,
+    "requests_per_s": 9.31,
+    "output_tokens_per_s": 199.2,
+    "latency_ms_p50": 1662.3
+  },
+  "vllm_version": "0.34.0"
+}

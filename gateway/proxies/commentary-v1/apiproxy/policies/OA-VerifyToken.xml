@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Checks signature, expiry and scope, and that an API product of the app covers this path and method. It also sets client_id,
+     developer.app.name and apiproduct.name, which the limits and the log use.
+     A JWT cannot be revoked: it stays good until its 30 minutes are over. -->
+<OAuthV2 continueOnError="false" enabled="true" name="OA-VerifyToken">
+  <DisplayName>OA-VerifyToken</DisplayName>
+  <Operation>VerifyJWTAccessToken</Operation>
+  <AccessToken>jwt.VJWT-Commentary.decoded.claim.grant</AccessToken>
+  <Algorithm>RS256</Algorithm>
+  <PublicKey>
+    <Value ref="private.jwt-public-key"/>
+  </PublicKey>
+  <Scope>commentary.write</Scope>
+</OAuthV2>

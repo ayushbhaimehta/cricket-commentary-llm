@@ -1,0 +1,42 @@
+{
+  "name": "demo-requests",
+  "displayName": "Demo, request limit",
+  "description": "For showing the request limit on the free trial: 5 requests an hour.",
+  "approvalType": "manual",
+  "attributes": [
+    {
+      "name": "access",
+      "value": "private"
+    }
+  ],
+  "environments": [
+    "test",
+    "prod"
+  ],
+  "scopes": [
+    "commentary.write"
+  ],
+  "operationGroup": {
+    "operationConfigType": "proxy",
+    "operationConfigs": [
+      {
+        "apiSource": "commentary-v1",
+        "operations": [
+          {
+            "resource": "/lines",
+            "methods": [
+              "POST"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quota": "5",
+  "quotaInterval": "1",
+  "quotaTimeUnit": "hour",
+  "llmQuota": "1000000",
+  "llmQuotaInterval": "1",
+  "llmQuotaTimeUnit": "hour",
+  "quotaCounterScope": "PROXY"
+}

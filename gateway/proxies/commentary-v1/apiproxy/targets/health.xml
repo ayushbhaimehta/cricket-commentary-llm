@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The same server as targets/lines.xml. A target of its own, because a health check must give up much sooner. -->
+<TargetEndpoint name="health">
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>KVM-Audience</Name>
+      </Step>
+      <Step>
+        <Name>AM-BackendRequest</Name>
+      </Step>
+    </Request>
+    <Response/>
+  </PreFlow>
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPTargetConnection>
+    <Authentication>
+      <GoogleIDToken>
+        <Audience ref="gateway.config.commentary_api_audience"/>
+      </GoogleIDToken>
+    </Authentication>
+    <!-- Long enough for a cold start of the application, which does not load a model itself. -->
+    <Properties>
+      <Property name="connect.timeout.millis">5000</Property>
+      <Property name="io.timeout.millis">15000</Property>
+    </Properties>
+    <LoadBalancer>
+      <Server name="commentary-api"/>
+      <RetryEnabled>false</RetryEnabled>
+    </LoadBalancer>
+    <Path>/health</Path>
+  </HTTPTargetConnection>
+</TargetEndpoint>

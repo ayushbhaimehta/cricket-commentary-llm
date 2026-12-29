@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<FlowCallout continueOnError="false" enabled="true" name="FC-Errors">
+  <DisplayName>FC-Errors</DisplayName>
+  <Parameters>
+    <Parameter name="auth_kind">token</Parameter>
+    <Parameter name="request_quota_policy">Q-Requests</Parameter>
+    <Parameter name="token_quota_policy">LTQ-Enforce</Parameter>
+  </Parameters>
+  <SharedFlowBundle>sf-errors-v1</SharedFlowBundle>
+</FlowCallout>

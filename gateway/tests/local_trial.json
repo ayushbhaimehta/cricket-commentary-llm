@@ -1,0 +1,197 @@
+{
+  "note": "Local Apigee emulator, FastAPI and two real Qwen GGUF models on CPU. The primary is stopped before loading the backup. This measures routing, not cold-start availability.",
+  "date": "2026-12-30",
+  "refusals": {
+    "wrong_secret": 401,
+    "no_token": [
+      401
+    ],
+    "median_ms_of_an_answer_by_the_gateway_itself": 9
+  },
+  "lines": {
+    "asked": 12,
+    "answered": 12,
+    "facts_right": 12,
+    "model_lines": 12,
+    "median_seconds": 2.71,
+    "rows": [
+      {
+        "outcome": "wicket",
+        "status": 200,
+        "seconds": 3.4,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "1",
+        "status": 200,
+        "seconds": 2.48,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "6",
+        "status": 200,
+        "seconds": 2.3,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "no-ball",
+        "status": 200,
+        "seconds": 2.66,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "wide",
+        "status": 200,
+        "seconds": 2.12,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "2",
+        "status": 200,
+        "seconds": 2.77,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "dot",
+        "status": 200,
+        "seconds": 2.8,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "4",
+        "status": 200,
+        "seconds": 2.88,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "3",
+        "status": 200,
+        "seconds": 2.93,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "dot",
+        "status": 200,
+        "seconds": 2.56,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "1",
+        "status": 200,
+        "seconds": 2.54,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      },
+      {
+        "outcome": "dot",
+        "status": 200,
+        "seconds": 3.09,
+        "guardrail": "pass",
+        "model": "cricket-commentary",
+        "facts_right": true
+      }
+    ]
+  },
+  "request_limit": {
+    "served": 5,
+    "over_limit_sent": 10,
+    "over_limit_blocked": 10,
+    "every_blocked_call_had_retry_after": true
+  },
+  "token_limit": {
+    "served": 7,
+    "over_limit_sent": 10,
+    "over_limit_blocked": 10,
+    "every_blocked_call_had_retry_after": true
+  },
+  "failover": {
+    "backup_model": "qwen3-4b-instruct-2507-base-q4_k_m",
+    "answered": 3,
+    "facts_right": 3,
+    "model_lines": 3,
+    "rows": [
+      {
+        "outcome": "wicket",
+        "status": 200,
+        "seconds": 5.52,
+        "guardrail": "pass",
+        "model": "qwen3-4b-instruct-2507-base-q4_k_m",
+        "facts_right": true,
+        "right_form": true,
+        "x_llm_headers_at_the_client": 0,
+        "tokens": 166,
+        "route": "backup-failover"
+      },
+      {
+        "outcome": "1",
+        "status": 200,
+        "seconds": 5.17,
+        "guardrail": "pass",
+        "model": "qwen3-4b-instruct-2507-base-q4_k_m",
+        "facts_right": true,
+        "right_form": true,
+        "x_llm_headers_at_the_client": 0,
+        "tokens": 168,
+        "route": "backup-failover"
+      },
+      {
+        "outcome": "6",
+        "status": 200,
+        "seconds": 6.26,
+        "guardrail": "pass",
+        "model": "qwen3-4b-instruct-2507-base-q4_k_m",
+        "facts_right": true,
+        "right_form": true,
+        "x_llm_headers_at_the_client": 0,
+        "tokens": 190,
+        "route": "backup-failover"
+      }
+    ],
+    "recovery": {
+      "outcome": "wicket",
+      "status": 200,
+      "seconds": 3.24,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 160,
+      "route": "own"
+    },
+    "own_model_back": true
+  },
+  "failures": [],
+  "local_mcp": {
+    "transport": "stdio",
+    "protocol": "2025-11-25",
+    "tool": "create_commentary_line",
+    "model": "cricket-commentary",
+    "guardrail": "pass",
+    "facts_right": true
+  },
+  "primary_file": "cricket-commentary-qwen3-4b-v2-Q4_K_M.gguf",
+  "backup_file": "qwen3-4b-instruct-2507-base-Q4_K_M.gguf",
+  "vertex_calls": 0
+}

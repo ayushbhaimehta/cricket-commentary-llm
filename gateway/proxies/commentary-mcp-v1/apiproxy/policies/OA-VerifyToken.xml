@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OAuthV2 continueOnError="false" enabled="true" name="OA-VerifyToken">
+  <DisplayName>OA-VerifyToken</DisplayName>
+  <Operation>VerifyJWTAccessToken</Operation>
+  <AccessToken>jwt.VJWT-Commentary.decoded.claim.grant</AccessToken>
+  <Algorithm>RS256</Algorithm>
+  <PublicKey>
+    <Value ref="private.jwt-public-key"/>
+  </PublicKey>
+  <Scope>commentary.write</Scope>
+</OAuthV2>

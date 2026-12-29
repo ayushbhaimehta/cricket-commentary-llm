@@ -1,0 +1,42 @@
+{
+  "name": "commentary-free",
+  "displayName": "Commentary, free",
+  "description": "For trying it out: 10 requests a minute and 20,000 model tokens a day, about 110 lines.",
+  "approvalType": "manual",
+  "attributes": [
+    {
+      "name": "access",
+      "value": "public"
+    }
+  ],
+  "environments": [
+    "test",
+    "prod"
+  ],
+  "scopes": [
+    "commentary.write"
+  ],
+  "operationGroup": {
+    "operationConfigType": "proxy",
+    "operationConfigs": [
+      {
+        "apiSource": "commentary-v1",
+        "operations": [
+          {
+            "resource": "/lines",
+            "methods": [
+              "POST"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quota": "10",
+  "quotaInterval": "1",
+  "quotaTimeUnit": "minute",
+  "llmQuota": "20000",
+  "llmQuotaInterval": "1",
+  "llmQuotaTimeUnit": "day",
+  "quotaCounterScope": "PROXY"
+}

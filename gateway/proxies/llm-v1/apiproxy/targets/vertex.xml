@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Gemini through Vertex AI's OpenAI-compatible endpoint: either the caller asked for it or the own model failed. Both arrive here
+     as an ordinary request, so there is one place that signs in, rewrites the body and reads the answer. -->
+<TargetEndpoint name="vertex">
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>AM-VertexRequest</Name>
+      </Step>
+      <Step>
+        <Name>JS-VertexRequest</Name>
+      </Step>
+    </Request>
+    <Response>
+      <Step>
+        <Name>JS-ReadVertexAnswer</Name>
+      </Step>
+      <Step>
+        <Name>RF-Refuse</Name>
+        <Condition>gateway.error.code != null</Condition>
+      </Step>
+    </Response>
+  </PreFlow>
+  <!-- Apigee looks for fault rules only in the endpoint where the error happened, so this one needs its own. A failure of Gemini is
+       final: there is no third model. -->
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPTargetConnection>
+    <Authentication>
+      <GoogleAccessToken>
+        <Scopes>
+          <Scope>https://www.googleapis.com/auth/cloud-platform</Scope>
+        </Scopes>
+      </GoogleAccessToken>
+    </Authentication>
+    <!-- 2 s + 8 s is what the application's 30 s leave after a timeout of the own model (3 s + 15 s). A short answer without
+         thinking normally takes far less. -->
+    <Properties>
+      <Property name="connect.timeout.millis">2000</Property>
+      <Property name="io.timeout.millis">8000</Property>
+    </Properties>
+    <LoadBalancer>
+      <Server name="vertex-ai"/>
+      <RetryEnabled>false</RetryEnabled>
+    </LoadBalancer>
+    <Path>/v1/projects/{config.project}/locations/{config.vertex_location}/endpoints/openapi/chat/completions</Path>
+  </HTTPTargetConnection>
+</TargetEndpoint>

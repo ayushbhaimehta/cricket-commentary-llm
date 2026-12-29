@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Is the token budget of this client used up? Adds nothing to the counter; LTQ-Count does that, with the same SharedName.
+     The budget comes from the API product and starts again at midnight UTC. DefaultConfig applies only to a product without one:
+     low, so that it is limited and noticed. -->
+<LLMTokenQuota continueOnError="false" enabled="true" name="LTQ-Enforce">
+  <DisplayName>LTQ-Enforce</DisplayName>
+  <Identifier ref="client_id"/>
+  <UseQuotaConfigInAPIProduct stepName="OA-VerifyToken">
+    <DefaultConfig>
+      <Allow>1000</Allow>
+      <Interval>1</Interval>
+      <TimeUnit>day</TimeUnit>
+    </DefaultConfig>
+  </UseQuotaConfigInAPIProduct>
+  <LLMModelSource>{gateway.quota.model}</LLMModelSource>
+  <Distributed>true</Distributed>
+  <Synchronous>true</Synchronous>
+  <SharedName>client-tokens</SharedName>
+  <EnforceOnly>true</EnforceOnly>
+</LLMTokenQuota>

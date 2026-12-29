@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The key is public, but the OAuthV2 policy takes it only from a variable that starts with "private.".
+     Each node keeps the key for up to 300 s (ExpiryTimeInSecs), so a key change needs an overlap. -->
+<KeyValueMapOperations continueOnError="false" enabled="true" name="KVM-PublicKey" mapIdentifier="gateway-keys">
+  <DisplayName>KVM-PublicKey</DisplayName>
+  <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+  <Scope>environment</Scope>
+  <Get assignTo="private.jwt-public-key" index="1">
+    <Key>
+      <Parameter>jwt-public-key</Parameter>
+    </Key>
+  </Get>
+</KeyValueMapOperations>

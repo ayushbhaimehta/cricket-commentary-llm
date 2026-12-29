@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<TargetEndpoint name="lines">
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>KVM-Audience</Name>
+      </Step>
+      <Step>
+        <Name>AM-BackendRequest</Name>
+      </Step>
+      <Step>
+        <Name>AM-JsonContentType</Name>
+      </Step>
+    </Request>
+    <Response/>
+  </PreFlow>
+  <!-- The ProxyEndpoint has the same rule, but Apigee does not look there for errors that happen here. -->
+  <DefaultFaultRule name="every-error">
+    <!-- For the log only: tokens spent on a failed answer are not charged, see proxies/default.xml. -->
+    <Step>
+      <Name>AM-ReadUsage</Name>
+      <Condition>fault.name = "ErrorResponseCode"</Condition>
+    </Step>
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPTargetConnection>
+    <Authentication>
+      <GoogleIDToken>
+        <Audience ref="gateway.config.commentary_api_audience"/>
+      </GoogleIDToken>
+    </Authentication>
+    <!-- io.timeout.millis: the application may ask the model twice and waits up to 30 s each time, then it still answers with its
+         fixed wording. 75 s leaves room for that and for a cold start; the default of 55 s would cut good answers off.
+         The load balancer in front of Apigee must wait longer than this. -->
+    <Properties>
+      <Property name="connect.timeout.millis">5000</Property>
+      <Property name="io.timeout.millis">75000</Property>
+    </Properties>
+    <!-- No second try: it would run the model again and spend tokens nobody counts. The client decides. -->
+    <LoadBalancer>
+      <Server name="commentary-api"/>
+      <RetryEnabled>false</RetryEnabled>
+    </LoadBalancer>
+    <Path>/v1/commentary</Path>
+  </HTTPTargetConnection>
+</TargetEndpoint>

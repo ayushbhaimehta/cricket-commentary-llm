@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ProxyEndpoint name="oauth-prm-endpoint">
+  <!-- The public document that tells an MCP client who issues the tokens (RFC 9728). Google's MCP server makes it from the security
+       scheme in the OpenAPI file. Nothing in it is secret and a client reads it before it has a token, so none is asked for. -->
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>FC-RequestId</Name>
+      </Step>
+      <Step>
+        <Name>RF-NotFound</Name>
+        <Condition>(proxy.pathsuffix != null) and (proxy.pathsuffix != "")</Condition>
+      </Step>
+      <Step>
+        <Name>RF-GetOnly</Name>
+        <Condition>request.verb != "GET"</Condition>
+      </Step>
+      <Step>
+        <Name>SA-Address</Name>
+      </Step>
+    </Request>
+    <Response>
+      <Step>
+        <Name>AM-AnswerRequestId</Name>
+      </Step>
+    </Response>
+  </PreFlow>
+  <PostClientFlow name="PostClientFlow">
+    <Response>
+      <Step>
+        <Name>FC-Log</Name>
+      </Step>
+    </Response>
+  </PostClientFlow>
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPProxyConnection>
+    <BasePath>/.well-known/oauth-protected-resource/mcp/commentary/v1</BasePath>
+  </HTTPProxyConnection>
+  <RouteRule name="default">
+    <TargetEndpoint>oauth-prm-endpoint</TargetEndpoint>
+  </RouteRule>
+</ProxyEndpoint>

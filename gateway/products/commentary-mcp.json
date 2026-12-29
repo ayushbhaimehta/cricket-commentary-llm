@@ -1,0 +1,29 @@
+{
+  "name": "commentary-mcp",
+  "displayName": "Commentary for AI agents (MCP)",
+  "description": "Lets an app list and call the tool create_commentary_line. Give the app commentary-free or commentary-partner as well: the lines and tokens are counted there.",
+  "approvalType": "auto",
+  "attributes": [
+    { "name": "access", "value": "private" }
+  ],
+  "environments": ["test", "prod"],
+  "scopes": ["commentary.write"],
+  "payloadOperationGroup": {
+    "operationConfigs": [
+      {
+        "apiSource": "commentary-mcp-v1",
+        "operations": [{ "operation": "tools/call/create_commentary_line" }]
+      },
+      {
+        "apiSource": "commentary-mcp-v1",
+        "operations": [{ "operation": "tools/list" }],
+        "quota": { "limit": "60", "interval": "1", "timeUnit": "minute" }
+      },
+      {
+        "apiSource": "commentary-mcp-v1",
+        "operations": [{ "operation": "server/discover" }],
+        "quota": { "limit": "60", "interval": "1", "timeUnit": "minute" }
+      }
+    ]
+  }
+}

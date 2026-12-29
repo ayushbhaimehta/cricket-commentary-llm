@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Verify the original bearer before OAuthV2 reads its grant. MCP forwards that bearer unchanged. -->
+<VerifyJWT name="VJWT-Commentary">
+  <Algorithm>RS256</Algorithm>
+  <PublicKey>
+    <Value ref="private.jwt-public-key"/>
+  </PublicKey>
+  <Issuer>urn:cricket:oauth:v1</Issuer>
+  <Audience>urn:cricket:commentary:v1</Audience>
+</VerifyJWT>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<FlowCallout continueOnError="false" enabled="true" name="FC-Errors">
+  <DisplayName>FC-Errors</DisplayName>
+  <Parameters>
+    <Parameter name="auth_kind">client</Parameter>
+  </Parameters>
+  <SharedFlowBundle>sf-errors-v1</SharedFlowBundle>
+</FlowCallout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RaiseFault name="RF-InsufficientScope">
+  <FaultResponse>
+    <AssignVariable>
+      <Name>gateway.error.code</Name>
+      <Value>insufficient_scope</Value>
+    </AssignVariable>
+    <Set>
+      <StatusCode>403</StatusCode>
+    </Set>
+  </FaultResponse>
+</RaiseFault>

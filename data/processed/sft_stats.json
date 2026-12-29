@@ -1,0 +1,26 @@
+{
+  "train": {
+    "rows": 10728,
+    "events_without_accepted_line": 39,
+    "duplicate_lines_capped": 33,
+    "unique_lines": 10688,
+    "recovered_by_current_checker": 386,
+    "dropped_by_current_checker": 0
+  },
+  "val": {
+    "rows": 593,
+    "events_without_accepted_line": 7,
+    "duplicate_lines_capped": 0,
+    "unique_lines": 593,
+    "recovered_by_current_checker": 18,
+    "dropped_by_current_checker": 0
+  },
+  "test": {
+    "rows": 600,
+    "events_without_accepted_line": 2,
+    "duplicate_lines_capped": 0,
+    "unique_lines": 598,
+    "recovered_by_current_checker": 22,
+    "dropped_by_current_checker": 0
+  }
+}

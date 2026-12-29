@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- How failover works, and why the own model is called by a ServiceCallout.
+
+     The obvious design is a TargetEndpoint for each model. It fails on one rule of Apigee: "Once the API proxy enters the error
+     state, it cannot return processing back to the normal flow pipeline" (docs: Handling faults). A timeout of a TargetEndpoint is
+     such an error. The options:
+
+     1. ServiceCallout to Gemini in the target's FaultRules, then AssignMessage that sets a 200. The caller gets an answer, but the
+        request stays an error: the ProxyEndpoint's response flow does not run, so counting and headers must exist twice, and
+        Apigee's own analytics call a good answer a failure.
+     2. LoadBalancer with IsFallback. It sends the same request to another host. Gemini needs another path, another model name and
+        another kind of Google token. A LoadBalancer also takes a server out for five minutes, not 30 seconds.
+     3. Used here: the own model is called with a ServiceCallout during the request flow, with continueOnError. A failure is then a
+        result to look at, not an error. The RouteRules decide afterwards: no target when the own model answered, the TargetEndpoint
+        "vertex" when it did not (or "backup", where the settings name a second model of our own instead of Gemini).
+
+     So every answered request, failover or not, runs through the one response flow below: LTQ-Count is one step in one place and
+     each answer is counted exactly once. The error state is left for real errors, and nothing is counted there. Not counted: tokens
+     the own model spent on an answer that came too late. Nobody knows them.
+
+     Price of the choice: Apigee's analytics show no target latency for the own model, because it is not a target. The log has the
+     route, the total time and the reason for a failover instead. -->
+<ProxyEndpoint name="default">
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>FC-RequestId</Name>
+      </Step>
+      <Step>
+        <Name>SA-Address</Name>
+      </Step>
+      <!-- Before the key check, which would answer 403 for a path that is in no API product. -->
+      <Step>
+        <Name>RF-NotFound</Name>
+        <Condition>(proxy.pathsuffix != "/chat/completions") and (proxy.pathsuffix != "/models")</Condition>
+      </Step>
+      <Step>
+        <Name>RF-PostOnly</Name>
+        <Condition>(proxy.pathsuffix = "/chat/completions") and (request.verb != "POST")</Condition>
+      </Step>
+      <Step>
+        <Name>RF-GetOnly</Name>
+        <Condition>(proxy.pathsuffix = "/models") and (request.verb != "GET")</Condition>
+      </Step>
+      <Step>
+        <Name>EV-ServiceKey</Name>
+      </Step>
+      <Step>
+        <Name>VA-ServiceKey</Name>
+      </Step>
+      <Step>
+        <Name>AM-DropServiceKey</Name>
+      </Step>
+      <Step>
+        <Name>AM-LogCaller</Name>
+      </Step>
+    </Request>
+    <Response>
+      <Step>
+        <Name>AM-AnswerHeaders</Name>
+      </Step>
+    </Response>
+  </PreFlow>
+  <Flows>
+    <Flow name="chat-completions">
+      <Condition>(proxy.pathsuffix = "/chat/completions") and (request.verb = "POST")</Condition>
+      <Request>
+        <Step>
+          <Name>SA-Service</Name>
+        </Step>
+        <Step>
+          <Name>JS-ReadRequest</Name>
+        </Step>
+        <Step>
+          <Name>RF-Refuse</Name>
+          <Condition>gateway.error.code != null</Condition>
+        </Step>
+        <Step>
+          <Name>PTL-PromptSize</Name>
+        </Step>
+        <Step>
+          <Name>Q-Requests</Name>
+        </Step>
+        <Step>
+          <Name>LTQ-Enforce</Name>
+        </Step>
+        <Step>
+          <Name>KVM-GatewayConfig</Name>
+        </Step>
+        <!-- From here only for the own model. A request for Gemini goes straight to the RouteRules. -->
+        <Step>
+          <Name>LC-OwnModelDown</Name>
+          <Condition>llm.route = "own"</Condition>
+        </Step>
+        <Step>
+          <Name>SC-OwnModel</Name>
+          <Condition>(llm.route = "own") and (llm.own_down = null) and (config.own_llm_audience != null)</Condition>
+        </Step>
+        <Step>
+          <Name>JS-JudgeOwnAnswer</Name>
+          <Condition>llm.route = "own"</Condition>
+        </Step>
+        <Step>
+          <Name>LC-OwnModelSlow</Name>
+          <Condition>llm.own_timed_out = "true"</Condition>
+        </Step>
+        <Step>
+          <Name>PC-OwnModelDown</Name>
+          <Condition>(llm.own_failed = "true") or ((llm.own_timed_out = "true") and (llm.own_slow != null))</Condition>
+        </Step>
+        <Step>
+          <Name>PC-OwnModelSlow</Name>
+          <Condition>(llm.own_timed_out = "true") and (llm.own_slow = null)</Condition>
+        </Step>
+        <Step>
+          <Name>RF-Refuse</Name>
+          <Condition>gateway.error.code != null</Condition>
+        </Step>
+      </Request>
+      <Response>
+        <Step>
+          <Name>AM-OwnAnswer</Name>
+          <Condition>llm.route = "own"</Condition>
+        </Step>
+        <Step>
+          <Name>AM-RouteHeader</Name>
+        </Step>
+        <!-- Without a usable token count there is nothing to add. From the own model such an answer is not even accepted. -->
+        <Step>
+          <Name>LTQ-Count</Name>
+          <Condition>gateway.log.total_tokens != null</Condition>
+        </Step>
+      </Response>
+    </Flow>
+    <!-- Needs a key, but uses up neither the request quota nor chat's spike arrest: the application asks this as a health check. -->
+    <Flow name="models">
+      <Condition>(proxy.pathsuffix = "/models") and (request.verb = "GET")</Condition>
+      <Request>
+        <Step>
+          <Name>SA-Models</Name>
+        </Step>
+      </Request>
+      <Response>
+        <Step>
+          <Name>JS-ListModels</Name>
+        </Step>
+      </Response>
+    </Flow>
+  </Flows>
+  <!-- Runs after the answer has left, for good answers and for errors alike. -->
+  <PostClientFlow>
+    <Response>
+      <Step>
+        <Name>FC-Log</Name>
+      </Step>
+    </Response>
+  </PostClientFlow>
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPProxyConnection>
+    <BasePath>/llm/v1</BasePath>
+    <!-- Own model 3 s + 15 s, Gemini 2 s + 8 s: 28 s at worst. This is the last stop before the application's 30 s. Apigee also
+         shortens the wait for Gemini to what is left of it. -->
+    <Properties>
+      <Property name="api.timeout">29000</Property>
+    </Properties>
+  </HTTPProxyConnection>
+  <RouteRule name="gemini">
+    <Condition>(llm.route = "vertex") or (llm.route = "vertex-failover")</Condition>
+    <TargetEndpoint>vertex</TargetEndpoint>
+  </RouteRule>
+  <RouteRule name="second-own-model">
+    <Condition>llm.route = "backup-failover"</Condition>
+    <TargetEndpoint>backup</TargetEndpoint>
+  </RouteRule>
+  <!-- No target: the own model has answered already, or the request was for the list of models. -->
+  <RouteRule name="answered-here"/>
+</ProxyEndpoint>

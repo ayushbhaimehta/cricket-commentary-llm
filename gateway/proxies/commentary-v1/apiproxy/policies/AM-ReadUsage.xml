@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- What the application reports about this answer, read before AM-ClientHeaders removes all headers. "message" is the
+     response in the normal flow and the error in the error flow, where a response variable may no longer exist; the target "lines"
+     uses this policy there too. continueOnError: in the error flow a failure here would stop the fault rule and with it the clean error
+     answer; in the normal flow it would throw away a line that is already paid for. -->
+<AssignMessage continueOnError="true" enabled="true" name="AM-ReadUsage">
+  <DisplayName>AM-ReadUsage</DisplayName>
+  <AssignVariable>
+    <Name>gateway.log.total_tokens</Name>
+    <Ref>message.header.X-LLM-Total-Tokens</Ref>
+    <Value>0</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.log.prompt_tokens</Name>
+    <Ref>message.header.X-LLM-Prompt-Tokens</Ref>
+    <Value>0</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.log.completion_tokens</Name>
+    <Ref>message.header.X-LLM-Completion-Tokens</Ref>
+    <Value>0</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.log.model</Name>
+    <Ref>message.header.X-LLM-Model</Ref>
+    <Value>none</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.log.route</Name>
+    <Ref>message.header.X-LLM-Route</Ref>
+    <Value>none</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.answer.guardrail</Name>
+    <Ref>message.header.X-Guardrail</Ref>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

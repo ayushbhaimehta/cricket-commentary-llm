@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- After a timeout: was there another one in the last 30 seconds (PC-OwnModelSlow)? Then the model is slow and not just this request,
+     and PC-OwnModelDown takes it out of use. -->
+<LookupCache continueOnError="true" enabled="true" name="LC-OwnModelSlow">
+  <DisplayName>LC-OwnModelSlow</DisplayName>
+  <CacheKey>
+    <KeyFragment>llm-v1</KeyFragment>
+    <KeyFragment>own-model-slow</KeyFragment>
+  </CacheKey>
+  <Scope>Global</Scope>
+  <CacheLookupTimeoutInSeconds>1</CacheLookupTimeoutInSeconds>
+  <AssignTo>llm.own_slow</AssignTo>
+</LookupCache>

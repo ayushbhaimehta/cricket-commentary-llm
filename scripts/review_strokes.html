@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stroke review</title>
+<style>
+*{box-sizing:border-box}body{background:#101819;color:#edf5f5;font:15px/1.45 system-ui;margin:0 auto;max-width:1500px;padding:18px}
+header,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:0 0 4px}small,#meta,#progress{color:#a9bec1}
+button,select,input,textarea{font:inherit;color:inherit;accent-color:#73e9b5;background:#192a2d;border:1px solid #3e5256;padding:7px 10px;border-radius:6px}
+button,select,input[type=range]{cursor:pointer}button:hover,button:focus-visible{border-color:#76eec1}button:disabled{opacity:.48;cursor:default}
+.active,#save{background:#80ecc1;color:#102623;font-weight:600}main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(360px,1fr);gap:22px;margin-top:16px}
+#stage{display:grid;place-items:center;background:#050b0b;border-radius:9px;height:clamp(240px,47vh,590px);overflow:hidden;margin-bottom:10px}
+#stage img{width:100%;height:100%;min-height:0;object-fit:contain}#scrub{flex:1;min-width:90px;padding:0}
+#sheet{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin-top:10px}
+#sheet img{width:100%;aspect-ratio:1.2;object-fit:contain;background:#060b0b;border:2px solid transparent;cursor:pointer;border-radius:4px}
+#sheet img.current{border-color:#80ecc1}#sheet img.bad{border-color:#f3917a}
+#choices{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:16px 0 8px}
+#choices button{padding:12px 5px;text-align:left;text-transform:capitalize}
+#details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0}
+#details label{font-size:13px;color:#a9bec1;text-transform:capitalize}
+#details select{display:block;width:100%;margin-top:4px}
+textarea{display:block;width:100%;resize:vertical;margin:12px 0}#hint{padding:12px 0;color:#80ecc1;min-height:42px}
+#notice{color:#ffad93}#frame{font-variant-numeric:tabular-nums;min-width:104px}#previous,#next{min-width:70px}
+@media(max-width:840px){main{grid-template-columns:1fr}#stage{height:37vh}}
+</style>
+<header><div class="row"><h1>Stroke review</h1><span id="progress"></span></div>
+<div class="row"><select id="filter" aria-label="Review status"><option value="unreviewed">Unreviewed</option><option value="">All deliveries</option><option>verified</option><option>unclear</option><option>reject</option></select>
+<select id="flag" aria-label="Flag"><option value="">Any flag</option><option value="*">Flagged only</option></select>
+<button id="previous">Back</button><span id="index"></span><button id="next">Next</button></div></header>
+<main hidden id="panel">
+<section>
+<div id="stage"><img id="hero" alt="Delivery frame"></div>
+<div class="row"><button id="play">Pause</button><select id="rate" aria-label="Playback speed"><option value="100">1×</option><option value="200" selected>½×</option><option value="400">¼×</option></select><input type="range" id="scrub" min="0" max="15" step="1" aria-label="Frame"><span id="frame"></span></div>
+<div id="sheet"></div>
+<small>Space plays or pauses. ← → step one frame. Times are relative to the estimated stroke.</small>
+</section>
+<section>
+<h2 id="identity"></h2><div id="meta"></div>
+<div id="choices"></div>
+<div class="row"><button id="unclear">U · Unclear</button><button id="reject">X · Reject clip</button></div>
+<p><small>Choose the stroke you see, including the attempted stroke on a miss. Group hooks with pulls, glances with flicks and ramps with scoops. Use unclear for ambiguous strokes and reject for wrong or unusable clips.</small></p>
+<div id="details"></div>
+<small>Optional observations. Leave a field blank if you cannot see it. Unclear applies to the stroke only. Reject discards all labels.</small>
+<textarea id="notes" rows="2" maxlength="1500" placeholder="Optional notes or timing correction" aria-label="Reviewer notes"></textarea>
+<div class="row"><button id="save" disabled>Save · Enter</button><label><input type="checkbox" id="auto"> Auto-advance</label><button id="reveal" disabled>Reveal weak label</button></div>
+<div role="status" id="hint"></div>
+<small>Use keys 1–9 to label a stroke. Press Enter to save, then Enter again for the next ball. Weak labels stay hidden until you save.</small>
+</section></main>
+<p role="alert" id="notice">Loading queue…</p>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+let rows=[], saved={}, shots=[], details={}, queue=[], row, images=[], pos=0, current=0, timer, selection, busy=false, dirty=false, ready=false;
+const flags=r=>r.flags.split('|').map(x=>x.trim()).filter(Boolean);
+function progress(){
+  $('progress').textContent=rows.filter(r=>saved[r.delivery_id]).length+' / '+rows.length+' reviewed';
+}
+function warn(){return !busy&&(!dirty||confirm('Discard the unsaved annotation?'))}
+let priorFilters=['unreviewed',''];
+function filter(){
+  if(!warn()){[$('filter').value,$('flag').value]=priorFilters;return}
+  const mode=$('filter').value, flag=$('flag').value;
+  priorFilters=[mode,flag];
+  queue=rows.filter(r=>(!mode||(saved[r.delivery_id]?.status||'unreviewed')===mode)&&
+    (!flag||(flag==='*'?flags(r).length:flags(r).includes(flag))));
+  show(0);
+}
+function play(enabled){
+  clearInterval(timer);timer=enabled?setInterval(()=>frame((current+1)%16),+$('rate').value):null;
+  $('play').textContent=enabled?'Pause':'Play';
+}
+function frame(i){
+  if(!images[i])return;
+  current=i;$('scrub').value=i;
+  $('hero').src=images[i].src;
+  images.forEach((im,j)=>im.classList.toggle('current',i===j));
+  $('frame').textContent=(i+1)+'/16  '+(i>7?'+':'')+((i*10-75)/100).toFixed(2)+' s';
+}
+function choose(value,edit=true){
+  if(busy||!row||!ready&&edit)return;
+  selection=value;
+  for(const key in details)$(key).disabled=value==='reject';
+  [...$('choices').children,$('unclear'),$('reject')].forEach(b=>b.classList.toggle('active',b.value===value));
+  if(edit)changed();
+}
+function changed(){
+  dirty=true;$('hint').textContent='Unsaved';$('save').disabled=!ready||!selection;$('reveal').disabled=true;
+}
+function show(n){
+  play(false);pos=n;row=queue[n];dirty=false;ready=false;
+  $('notice').textContent=row?'Loading frames…':'No matching deliveries. Change the filters above.';
+  $('panel').style.display=row?'':'none';$('index').textContent=(row?n+1:0)+' / '+queue.length;
+  $('previous').disabled=n<=0;$('next').disabled=n>=queue.length-1;
+  if(!row)return;
+  const id=row.delivery_id, previous=saved[id];
+  $('identity').textContent=row.format+' · '+row.batting+' · '+row.over_ball+' overs';
+  $('meta').textContent=id+'  /  '+row.shot_seconds+' s';
+  for(const key in details)$(key).value=previous?.[key]||'';
+  $('notes').value=previous?.notes||'';$('save').disabled=true;$('reveal').disabled=!previous;
+  $('hint').textContent=previous?'Saved · '+(previous.shot||previous.status):'';
+  choose(previous?.shot||previous?.status||'',false);
+  $('sheet').replaceChildren();
+  const batch=[];
+  images=batch;
+  let loaded=0;
+  for(let i=0;i<16;i++){
+    const im=new Image();batch.push(im);im.alt='Frame '+(i+1);
+    im.onload=()=>{if(images===batch&&++loaded===16){ready=true;$('notice').textContent='';if(dirty)changed()}};
+    im.onerror=()=>{if(images===batch){im.className='bad';$('notice').textContent='Missing or unreadable images. Check the frame folder and reload.';play(false)}};
+    im.onclick=()=>{play(false);frame(i)};
+    im.src='/frame/'+id+'/'+String(i).padStart(2,'0')+'.jpg';$('sheet').append(im);
+  }
+  frame(0);play(true);
+}
+function move(step){
+  const next=pos+step;
+  if(next<0||next>=queue.length||!warn())return;
+  if(row && saved[row.delivery_id] && $('filter').value && $('filter').value!==saved[row.delivery_id].status){
+    queue.splice(pos,1);show(step>0?pos:pos-1);
+  }else show(next);
+}
+async function save(){
+  if(!row||busy||!ready||!selection||!dirty)return;
+  busy=true;$('save').disabled=true;$('notes').disabled=true;
+  const observations={};
+  for(const key in details){
+    $(key).disabled=true;
+    if(selection!=='reject'&&$(key).value)observations[key]=$(key).value;
+  }
+  const id=row.delivery_id, shot=shots.includes(selection)?selection:null;
+  try{
+    const res=await fetch('/review',{method:'POST',headers:{'Content-Type':'application/json','X-Review':'stroke'},
+      body:JSON.stringify({delivery_id:id,status:shot?'verified':selection,shot,...observations,notes:$('notes').value,previous:saved[id]})});
+    if(!res.ok)throw Error(res.status===409?'Another tab edited this review. Reload to compare.':'Save failed. Check the local server.');
+    saved[id]=await res.json();dirty=false;$('hint').textContent='Saved · '+selection;$('reveal').disabled=false;
+    $('notice').textContent='';progress();
+  }catch(err){$('notice').textContent=err.message;$('save').disabled=false}
+  finally{busy=false;$('notes').disabled=false;
+    for(const key in details)$(key).disabled=selection==='reject';
+  }
+  if(!dirty&&$('auto').checked){if(pos+1<queue.length)move(1);else filter()}
+}
+$('previous').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('filter').onchange=$('flag').onchange=filter;
+$('play').onclick=()=>play(!timer);$('rate').onchange=()=>play(true);
+$('scrub').oninput=()=>{play(false);frame(+$('scrub').value)};
+$('notes').oninput=changed;$('save').onclick=save;
+$('reveal').onclick=()=>{$('hint').textContent='Weak stroke · '+(row.weak_shot||'unlabelled')+'   /   Flags · '+(row.flags||'none')};
+for(const id of ['unclear','reject']){$(id).value=id;$(id).onclick=()=>choose(id)}
+window.onbeforeunload=e=>{if(dirty||busy){e.preventDefault();e.returnValue=''}};
+document.onkeydown=e=>{
+  if(!row||busy||e.ctrlKey||e.metaKey||e.altKey||e.target.matches('textarea,select,input:not([type=range])'))return;
+  const key=e.key.toLowerCase();
+  if(![' ','arrowleft','arrowright','u','x','enter'].includes(key)&&!/^[1-9]$/.test(key))return;
+  e.preventDefault();if(e.repeat&&!key.startsWith('arrow'))return;
+  if(key===' ')play(!timer);
+  else if(key.startsWith('arrow')){play(false);frame((current+(key==='arrowleft'?15:1))%16)}
+  else if(key==='enter'){if(dirty)save();else if(saved[row.delivery_id]){if(pos+1<queue.length)move(1);else filter()}}
+  else choose(key==='u'?'unclear':key==='x'?'reject':shots[+key-1]);
+};
+fetch('/queue').then(r=>r.json()).then(data=>{
+  ({rows,saved,shots,details}=data);
+  for(const [key,values] of Object.entries(details)){
+    const label=document.createElement('label'), control=document.createElement('select');
+    label.textContent=key==='side'?'Direction':key;
+    control.id=key;control.add(new Option('Unknown',''));
+    for(const value of values)control.add(new Option(value,value));
+    control.onchange=changed;label.append(control);$('details').append(label);
+  }
+  shots.forEach((s,i)=>{const b=document.createElement('button');b.value=s;b.textContent=(i+1)+' · '+s;b.onclick=()=>choose(s);$('choices').append(b)});
+  [...new Set(rows.flatMap(flags))].sort().forEach(f=>$('flag').add(new Option(f.replaceAll('_',' '),f)));
+  $('panel').hidden=false;progress();filter();
+}).catch(e=>$('notice').textContent=e.message);
+</script>
+</html>

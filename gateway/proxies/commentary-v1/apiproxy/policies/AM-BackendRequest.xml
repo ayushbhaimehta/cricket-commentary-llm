@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- An empty list instead of a list of bad names: whatever a client invents (X-LLM-*, an identity header, X-Serverless-Authorization,
+     which Cloud Run looks at before Authorization), nothing of it reaches the backend, and neither does the client's access token. Apigee adds its own
+     Authorization header after this step.
+     Path and query are fixed in the target, so the client's must not be added to them. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-BackendRequest">
+  <DisplayName>AM-BackendRequest</DisplayName>
+  <Remove>
+    <Headers/>
+  </Remove>
+  <Set>
+    <Headers>
+      <Header name="Accept">application/json</Header>
+      <Header name="X-Request-Id">{gateway.request.id}</Header>
+    </Headers>
+  </Set>
+  <AssignVariable>
+    <Name>target.copy.pathsuffix</Name>
+    <Value>false</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>target.copy.queryparams</Name>
+    <Value>false</Value>
+  </AssignVariable>
+  <AssignTo createNew="false" transport="http" type="request">request</AssignTo>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</AssignMessage>

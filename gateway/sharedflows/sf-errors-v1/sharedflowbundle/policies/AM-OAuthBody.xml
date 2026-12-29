@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Replaces the body of AM-ErrorAnswer with the one OAuth libraries read (RFC 6749 section 5.2). Status and headers stay. -->
+<AssignMessage continueOnError="true" enabled="true" name="AM-OAuthBody">
+  <DisplayName>AM-OAuthBody</DisplayName>
+  <Set>
+    <Payload contentType="application/json">{"error":"{gateway.error.oauth_error:server_error}","error_description":"{escapeJSON(gateway.error.message)}"}</Payload>
+  </Set>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Adds the tokens of this answer, both tries if there were two. Everything that names the counter must be the same as in LTQ-Enforce.
+     continueOnError: the line is written and paid for. If counting fails, the client should still get it. -->
+<LLMTokenQuota continueOnError="true" enabled="true" name="LTQ-Count">
+  <DisplayName>LTQ-Count</DisplayName>
+  <Identifier ref="client_id"/>
+  <UseQuotaConfigInAPIProduct stepName="OA-VerifyToken">
+    <DefaultConfig>
+      <Allow>1000</Allow>
+      <Interval>1</Interval>
+      <TimeUnit>day</TimeUnit>
+    </DefaultConfig>
+  </UseQuotaConfigInAPIProduct>
+  <LLMTokenUsageSource>{gateway.log.total_tokens}</LLMTokenUsageSource>
+  <LLMModelSource>{gateway.quota.model}</LLMModelSource>
+  <Distributed>true</Distributed>
+  <Synchronous>true</Synchronous>
+  <SharedName>client-tokens</SharedName>
+  <CountOnly>true</CountOnly>
+</LLMTokenQuota>

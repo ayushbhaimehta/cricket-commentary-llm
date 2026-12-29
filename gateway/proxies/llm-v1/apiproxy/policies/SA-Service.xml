@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Bursts of chat requests only. The agreed amount is in the API product (Q-Requests): 3,000 a minute are 50 a second, and this must
+     stay above that. Counted per key and therefore after
+     the key check: one shared counter would let a stranger without a key use up everybody's allowance. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-Service">
+  <DisplayName>SA-Service</DisplayName>
+  <Identifier ref="verifyapikey.VA-ServiceKey.client_id"/>
+  <Rate>60ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

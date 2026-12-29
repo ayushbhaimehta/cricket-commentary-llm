@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The limit is in the product commentary-mcp. The numbers here apply only to a product without one: low, so that it gets noticed. -->
+<Quota continueOnError="false" enabled="true" name="Q-ListCalls">
+  <DisplayName>Q-ListCalls</DisplayName>
+  <Identifier ref="client_id"/>
+  <UseQuotaConfigInAPIProduct stepName="OA-VerifyToken">
+    <DefaultConfig>
+      <Allow>10</Allow>
+      <Interval>1</Interval>
+      <TimeUnit>minute</TimeUnit>
+    </DefaultConfig>
+  </UseQuotaConfigInAPIProduct>
+  <Distributed>true</Distributed>
+</Quota>

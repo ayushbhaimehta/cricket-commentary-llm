@@ -1,0 +1,27 @@
+{
+  "label": "ft-v2-q4-cpu",
+  "engine": "llama.cpp llama-server (OpenAI-compatible HTTP)",
+  "model_file": "cricket-commentary-qwen3-4b-v2-Q4_K_M.gguf",
+  "prompt": "student",
+  "events": "data/processed/events_test.jsonl",
+  "hardware": "AMD Ryzen 7 8700G w/ Radeon 780M Graphics (16 logical CPUs)",
+  "n": 600,
+  "sequential": {
+    "latency_ms_p50": 2196.6,
+    "latency_ms_p95": 2898.0,
+    "latency_ms_mean": 2233.2,
+    "tokens_per_s_mean": 9.5,
+    "decode_tokens_per_s_mean": 12.3,
+    "prompt_tokens_per_s_mean": 112.1,
+    "avg_output_tokens": 21.3,
+    "avg_input_tokens": 140.1
+  },
+  "concurrent": {
+    "concurrency": 2,
+    "n": 100,
+    "wall_s": 148.87,
+    "requests_per_s": 0.672,
+    "output_tokens_per_s": 14.1,
+    "latency_ms_p50": 2916.3
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The limit is in the API product. DefaultConfig applies only to a product without one: low, so that it is limited and noticed.
+     Synchronous costs a few milliseconds and makes the limit exact; a model call takes seconds. -->
+<Quota continueOnError="false" enabled="true" name="Q-Requests">
+  <DisplayName>Q-Requests</DisplayName>
+  <Identifier ref="verifyapikey.VA-ServiceKey.client_id"/>
+  <UseQuotaConfigInAPIProduct stepName="VA-ServiceKey">
+    <DefaultConfig>
+      <Allow>5</Allow>
+      <Interval>1</Interval>
+      <TimeUnit>minute</TimeUnit>
+    </DefaultConfig>
+  </UseQuotaConfigInAPIProduct>
+  <Distributed>true</Distributed>
+  <Synchronous>true</Synchronous>
+</Quota>

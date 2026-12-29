@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- 405 for GET and DELETE is what MCP expects from a server without event streams and without sessions to close. -->
+<RaiseFault continueOnError="false" enabled="true" name="RF-PostOnly">
+  <DisplayName>RF-PostOnly</DisplayName>
+  <FaultResponse>
+    <AssignVariable>
+      <Name>gateway.error.code</Name>
+      <Value>method_not_allowed</Value>
+    </AssignVariable>
+    <AssignVariable>
+      <Name>gateway.error.allow</Name>
+      <Value>POST</Value>
+    </AssignVariable>
+    <Set>
+      <StatusCode>405</StatusCode>
+    </Set>
+  </FaultResponse>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</RaiseFault>

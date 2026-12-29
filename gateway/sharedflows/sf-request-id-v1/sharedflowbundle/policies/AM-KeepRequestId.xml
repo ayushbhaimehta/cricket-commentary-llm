@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="false" enabled="true" name="AM-KeepRequestId">
+  <DisplayName>AM-KeepRequestId</DisplayName>
+  <AssignVariable>
+    <Name>gateway.request.id</Name>
+    <Ref>request.header.X-Request-Id</Ref>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</AssignMessage>

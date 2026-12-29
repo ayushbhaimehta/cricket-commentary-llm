@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Against bursts, not a plan limit: 10 a second is above the 300 a minute of the largest plan, and more than the model can write. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-Client">
+  <DisplayName>SA-Client</DisplayName>
+  <Identifier ref="client_id"/>
+  <Rate>10ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

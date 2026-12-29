@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">QLoRA fine-tuning loss, Qwen3-4B on one T4</title>
+<desc id="d">Training loss logged every 10 steps and validation loss every 50 steps over 672 steps (2 epochs). Validation loss falls from 0.694 at step 50 to 0.517 at step 672. Training loss starts at 2.57 at step 10 and ends at 0.488.</desc>
+<rect x="0.5" y="0.5" width="759" height="399" rx="8" fill="#ffffff" stroke="#e3e3e3"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#191919">QLoRA fine-tuning loss: Qwen3-4B on one T4</text>
+<text x="24" y="50" font-size="12" fill="#666666">Cross-entropy on commentary tokens only. Validation: 300 held-out rows, every 50 steps.</text>
+<line x1="24" y1="70" x2="46" y2="70" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<text x="54" y="74" font-size="12" fill="#191919">Training (every 10 steps)</text>
+<line x1="214" y1="70" x2="236" y2="70" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<circle cx="225" cy="70" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="244" y="74" font-size="12" fill="#191919">Validation</text>
+<line x1="60" y1="348.0" x2="628" y2="348.0" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="352.0" font-size="11" fill="#666666" text-anchor="end">0.4</text>
+<line x1="60" y1="319.6" x2="628" y2="319.6" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="323.6" font-size="11" fill="#666666" text-anchor="end">0.5</text>
+<line x1="60" y1="291.1" x2="628" y2="291.1" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="295.1" font-size="11" fill="#666666" text-anchor="end">0.6</text>
+<line x1="60" y1="262.7" x2="628" y2="262.7" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="266.7" font-size="11" fill="#666666" text-anchor="end">0.7</text>
+<line x1="60" y1="234.2" x2="628" y2="234.2" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="238.2" font-size="11" fill="#666666" text-anchor="end">0.8</text>
+<line x1="60" y1="205.8" x2="628" y2="205.8" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="209.8" font-size="11" fill="#666666" text-anchor="end">0.9</text>
+<line x1="60" y1="177.3" x2="628" y2="177.3" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="181.3" font-size="11" fill="#666666" text-anchor="end">1.0</text>
+<line x1="60" y1="148.9" x2="628" y2="148.9" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="152.9" font-size="11" fill="#666666" text-anchor="end">1.1</text>
+<line x1="60" y1="120.4" x2="628" y2="120.4" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="124.4" font-size="11" fill="#666666" text-anchor="end">1.2</text>
+<line x1="60" y1="92.0" x2="628" y2="92.0" stroke="#ececec" stroke-width="1"/>
+<text x="52" y="96.0" font-size="11" fill="#666666" text-anchor="end">1.3</text>
+<line x1="60" y1="348" x2="628" y2="348" stroke="#bdbdbd" stroke-width="1"/>
+<text x="60.0" y="366" font-size="11" fill="#666666" text-anchor="middle">0</text>
+<text x="144.5" y="366" font-size="11" fill="#666666" text-anchor="middle">100</text>
+<text x="229.0" y="366" font-size="11" fill="#666666" text-anchor="middle">200</text>
+<text x="313.6" y="366" font-size="11" fill="#666666" text-anchor="middle">300</text>
+<text x="398.1" y="366" font-size="11" fill="#666666" text-anchor="middle">400</text>
+<text x="482.6" y="366" font-size="11" fill="#666666" text-anchor="middle">500</text>
+<text x="567.1" y="366" font-size="11" fill="#666666" text-anchor="middle">600</text>
+<text x="628.0" y="366" font-size="11" fill="#666666" text-anchor="middle">672</text>
+<text x="344.0" y="388" font-size="12" fill="#666666" text-anchor="middle">optimizer step (batch 32)</text>
+<line x1="344.0" y1="92" x2="344.0" y2="348" stroke="#bdbdbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="350.0" y="106" font-size="11" fill="#666666">epoch 2</text>
+<clipPath id="plot"><rect x="60" y="92" width="568" height="256"/></clipPath>
+<g clip-path="url(#plot)" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M68.5,-270.1 L76.9,129.6 L85.4,211.4 L93.8,233.0 L102.3,242.1 L110.7,239.7 L119.2,254.9 L127.6,264.9 L136.1,258.6 L144.5,263.8 L153.0,274.5 L161.4,266.4 L169.9,279.4 L178.3,272.9 L186.8,267.2 L195.2,292.1 L203.7,279.2 L212.1,278.5 L220.6,279.8 L229.0,283.0 L237.5,288.6 L246.0,297.0 L254.4,289.0 L262.9,291.5 L271.3,294.1 L279.8,292.6 L288.2,296.0 L296.7,298.8 L305.1,299.4 L313.6,292.6 L322.0,295.1 L330.5,298.8 L338.9,293.9 L347.4,303.2 L355.8,315.7 L364.3,313.7 L372.7,311.0 L381.2,319.1 L389.6,316.4 L398.1,311.1 L406.5,316.9 L415.0,312.3 L423.5,313.6 L431.9,312.1 L440.4,313.3 L448.8,316.4 L457.3,311.7 L465.7,317.1 L474.2,316.8 L482.6,315.6 L491.1,315.3 L499.5,320.2 L508.0,321.1 L516.4,313.6 L524.9,323.2 L533.3,322.4 L541.8,313.6 L550.2,312.3 L558.7,321.0 L567.1,323.9 L575.6,322.4 L584.0,323.7 L592.5,320.6 L601.0,321.9 L609.4,313.0 L617.9,319.1 L626.3,323.1" stroke="#257de0"/>
+<path d="M102.3,264.3 L144.5,277.8 L186.8,288.7 L229.0,291.0 L271.3,299.5 L313.6,303.4 L355.8,303.9 L398.1,305.0 L440.4,310.5 L482.6,312.3 L524.9,314.1 L567.1,314.1 L609.4,314.7 L628.0,314.7" stroke="#f47230"/>
+</g>
+<circle cx="102.3" cy="264.3" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 50: validation loss 0.694</title></circle>
+<circle cx="144.5" cy="277.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 100: validation loss 0.647</title></circle>
+<circle cx="186.8" cy="288.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 150: validation loss 0.609</title></circle>
+<circle cx="229.0" cy="291.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 200: validation loss 0.601</title></circle>
+<circle cx="271.3" cy="299.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 250: validation loss 0.570</title></circle>
+<circle cx="313.6" cy="303.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 300: validation loss 0.557</title></circle>
+<circle cx="355.8" cy="303.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 350: validation loss 0.555</title></circle>
+<circle cx="398.1" cy="305.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 400: validation loss 0.551</title></circle>
+<circle cx="440.4" cy="310.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 450: validation loss 0.532</title></circle>
+<circle cx="482.6" cy="312.3" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 500: validation loss 0.526</title></circle>
+<circle cx="524.9" cy="314.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 550: validation loss 0.519</title></circle>
+<circle cx="567.1" cy="314.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 600: validation loss 0.519</title></circle>
+<circle cx="609.4" cy="314.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 650: validation loss 0.517</title></circle>
+<circle cx="628.0" cy="314.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>step 672: validation loss 0.517</title></circle>
+<text x="76.5" y="106" font-size="11" fill="#666666">↑ step 10: 2.57</text>
+<line x1="638" y1="310.9" x2="648" y2="310.9" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<text x="653" y="314.9" font-size="12" fill="#191919">Val 0.517</text>
+<line x1="638" y1="326.9" x2="648" y2="326.9" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<text x="653" y="330.9" font-size="12" fill="#191919">Train 0.488</text>
+</svg>

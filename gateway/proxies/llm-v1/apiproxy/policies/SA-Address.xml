@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Before the key check, so that guessing keys and floods without one stay cheap. Generous, because the whole application calls from
+     one address or a few. client.resolved.ip follows the client IP setting of the environment. Set that for the load balancer in use:
+     with the default a caller could change the address by sending its own X-Forwarded-For. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-Address">
+  <DisplayName>SA-Address</DisplayName>
+  <Identifier ref="client.resolved.ip"/>
+  <Rate>100ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

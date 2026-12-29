@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RaiseFault continueOnError="false" enabled="true" name="RF-BadAnswer">
+  <DisplayName>RF-BadAnswer</DisplayName>
+  <FaultResponse>
+    <AssignVariable>
+      <Name>gateway.error.code</Name>
+      <Value>upstream_error</Value>
+    </AssignVariable>
+    <Set>
+      <StatusCode>502</StatusCode>
+    </Set>
+  </FaultResponse>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</RaiseFault>

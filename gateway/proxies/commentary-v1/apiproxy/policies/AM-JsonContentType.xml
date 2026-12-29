@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Used twice: before OASValidation, and again after AM-BackendRequest has removed all headers. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-JsonContentType">
+  <DisplayName>AM-JsonContentType</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="Content-Type">application/json</Header>
+    </Headers>
+  </Set>
+  <AssignTo createNew="false" transport="http" type="request">request</AssignTo>
+</AssignMessage>

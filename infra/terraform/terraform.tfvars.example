@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars (not committed) and change the values. Only project_id is required.
+# Standard profile with Gemini. For the two-Qwen setup use trial.tfvars.example and FREE_TRIAL.md.
+project_id = "example-project"
+
+# Budget alerts at 25, 50, 90 and 100 percent. Leave the id empty for none.
+billing_account_id = ""
+monthly_budget     = 50
+
+# The repository that may deploy: gh api repos/OWNER/REPO --jq .id
+# Set it before the full apply (step 4 of README.md): while it is empty, the outputs GitHub needs for its sign-in are empty too.
+github_repository_id = ""
+github_environments  = ["test", "prod"]
+github_branch        = "main"
+
+# Your own names. Without them the gateway uses nip.io names, for tests only.
+# hostnames = {
+#   test = "api-test.example.com"
+#   prod = "api.example.com"
+# }
+
+# Costs money or cannot be undone quickly: read "What it costs" in README.md first.
+llm_gpu_enabled   = false
+llm_min_instances = 0
+enable_api_hub    = false

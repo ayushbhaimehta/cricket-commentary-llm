@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Remembers a first timeout for 30 seconds. It changes nothing for other requests; only a second one does (LC-OwnModelSlow). -->
+<PopulateCache continueOnError="true" enabled="true" name="PC-OwnModelSlow">
+  <DisplayName>PC-OwnModelSlow</DisplayName>
+  <CacheKey>
+    <KeyFragment>llm-v1</KeyFragment>
+    <KeyFragment>own-model-slow</KeyFragment>
+  </CacheKey>
+  <Scope>Global</Scope>
+  <ExpirySettings>
+    <TimeoutInSeconds>30</TimeoutInSeconds>
+  </ExpirySettings>
+  <Source>gateway.error.fault</Source>
+</PopulateCache>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Called only for the three fixed names, so nothing a client makes up gets into the log. -->
+<AssignMessage continueOnError="true" enabled="true" name="AM-LogOperation">
+  <DisplayName>AM-LogOperation</DisplayName>
+  <AssignVariable>
+    <Name>gateway.log.operation</Name>
+    <Ref>parsepayload.PP-Mcp.operation</Ref>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

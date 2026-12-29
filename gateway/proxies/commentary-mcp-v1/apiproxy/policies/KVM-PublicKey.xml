@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations continueOnError="false" enabled="true" name="KVM-PublicKey" mapIdentifier="gateway-keys">
+  <DisplayName>KVM-PublicKey</DisplayName>
+  <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+  <Scope>environment</Scope>
+  <Get assignTo="private.jwt-public-key" index="1">
+    <Key>
+      <Parameter>jwt-public-key</Parameter>
+    </Key>
+  </Get>
+</KeyValueMapOperations>

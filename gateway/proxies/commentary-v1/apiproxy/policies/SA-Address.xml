@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- For /health, which has no token and so no client. client.resolved.ip follows the client IP setting of the environment. Set that
+     for the load balancer in use: with the default a client could change the address by sending its own X-Forwarded-For. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-Address">
+  <DisplayName>SA-Address</DisplayName>
+  <Identifier ref="client.resolved.ip"/>
+  <Rate>10ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

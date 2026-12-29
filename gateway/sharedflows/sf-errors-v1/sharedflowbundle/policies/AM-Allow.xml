@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="true" enabled="true" name="AM-Allow">
+  <DisplayName>AM-Allow</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="Allow">{gateway.error.allow}</Header>
+    </Headers>
+  </Set>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

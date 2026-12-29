@@ -1,0 +1,42 @@
+{
+  "name": "commentary-partner",
+  "displayName": "Commentary, partner",
+  "description": "For partners who show live matches: 300 requests a minute and 1,000,000 model tokens a day.",
+  "approvalType": "manual",
+  "attributes": [
+    {
+      "name": "access",
+      "value": "private"
+    }
+  ],
+  "environments": [
+    "test",
+    "prod"
+  ],
+  "scopes": [
+    "commentary.write"
+  ],
+  "operationGroup": {
+    "operationConfigType": "proxy",
+    "operationConfigs": [
+      {
+        "apiSource": "commentary-v1",
+        "operations": [
+          {
+            "resource": "/lines",
+            "methods": [
+              "POST"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quota": "300",
+  "quotaInterval": "1",
+  "quotaTimeUnit": "minute",
+  "llmQuota": "1000000",
+  "llmQuotaInterval": "1",
+  "llmQuotaTimeUnit": "day",
+  "quotaCounterScope": "PROXY"
+}

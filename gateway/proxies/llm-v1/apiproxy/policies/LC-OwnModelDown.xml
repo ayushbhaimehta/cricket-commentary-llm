@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Is there a note that the own model is out of use for the moment (PC-OwnModelDown)? No note leaves llm.own_down unset.
+     Scope Global puts the organisation and the environment into the key. A Prefix would replace them, and test and prod could then
+     read each other's note. -->
+<LookupCache continueOnError="false" enabled="true" name="LC-OwnModelDown">
+  <DisplayName>LC-OwnModelDown</DisplayName>
+  <CacheKey>
+    <KeyFragment>llm-v1</KeyFragment>
+    <KeyFragment>own-model-down</KeyFragment>
+  </CacheKey>
+  <Scope>Global</Scope>
+  <CacheLookupTimeoutInSeconds>1</CacheLookupTimeoutInSeconds>
+  <AssignTo>llm.own_down</AssignTo>
+</LookupCache>

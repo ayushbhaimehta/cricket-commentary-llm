@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- A script has already set gateway.error.code and gateway.error.message (refuse() in common.js). sf-errors-v1 makes the answer and
+     its status from them; the status here is only what Apigee's own analytics see first. -->
+<RaiseFault continueOnError="false" enabled="true" name="RF-Refuse">
+  <DisplayName>RF-Refuse</DisplayName>
+  <FaultResponse>
+    <Set>
+      <StatusCode>400</StatusCode>
+    </Set>
+  </FaultResponse>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</RaiseFault>

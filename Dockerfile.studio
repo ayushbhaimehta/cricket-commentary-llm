@@ -1,0 +1,13 @@
+# Studio: web UI for "upload a clip" and "commentate a live screen". Reads the broadcast scoreboard with
+# Tesseract OCR, turns score/over changes into ball events, and calls the commentary API (service `api`).
+FROM python:3.12-slim
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng ffmpeg fonts-dejavu-core \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY pyproject.toml README.md ./
+COPY src ./src
+ARG EXTRAS=studio,linelength
+RUN pip install --no-cache-dir ".[${EXTRAS}]"
+EXPOSE 8090
+CMD ["commentary-studio"]

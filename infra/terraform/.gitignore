@@ -1,0 +1,15 @@
+# State and variable files can hold project details. Commit .terraform.lock.hcl: it pins the providers by checksum.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+*_override.tf
+*_override.tf.json
+override.tf
+override.tf.json
+.terraformrc
+terraform.rc

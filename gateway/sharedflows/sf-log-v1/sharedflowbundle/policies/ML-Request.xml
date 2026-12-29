@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- message.status.code and not response.status.code: after an error there is no response variable any more. -->
+<MessageLogging continueOnError="true" enabled="true" name="ML-Request">
+  <DisplayName>ML-Request</DisplayName>
+  <CloudLogging>
+    <LogName>projects/{organization.name}/logs/apigee-gateway</LogName>
+    <Message contentType="application/json">{
+      "request_id": "{gateway.request.id}",
+      "environment": "{environment.name}",
+      "proxy": "{apiproxy.name}",
+      "revision": "{apiproxy.revision}",
+      "operation": "{gateway.log.operation}",
+      "app": "{firstnonnull(gateway.log.app,developer.app.name,'unknown')}",
+      "product": "{firstnonnull(gateway.log.product,apiproduct.name,'unknown')}",
+      "status": {message.status.code:0},
+      "error_code": "{gateway.error.code}",
+      "fault": "{gateway.error.fault}",
+      "backend_status": {gateway.error.backend_status:0},
+      "model": "{gateway.log.model}",
+      "route": "{gateway.log.route}",
+      "prompt_tokens": {gateway.log.prompt_tokens:0},
+      "completion_tokens": {gateway.log.completion_tokens:0},
+      "total_tokens": {gateway.log.total_tokens:0},
+      "client_start_ms": {client.received.start.timestamp:0},
+      "target_start_ms": {target.sent.start.timestamp:0},
+      "target_end_ms": {target.received.end.timestamp:0},
+      "client_end_ms": {client.sent.end.timestamp:0}
+    }</Message>
+    <ResourceType>global</ResourceType>
+  </CloudLogging>
+</MessageLogging>

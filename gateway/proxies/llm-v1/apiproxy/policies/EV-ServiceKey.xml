@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- OpenAI clients can send their key only as "Authorization: Bearer KEY". Without a key the variable stays unset, and VA-ServiceKey
+     answers 401.
+     The prefix "private." hides only this copy from debug sessions. The header the key came in is hidden by the debug mask of the
+     environment (gateway/debugmask.json); without that mask anyone who may start a debug session can read the key. -->
+<ExtractVariables continueOnError="false" enabled="true" name="EV-ServiceKey">
+  <DisplayName>EV-ServiceKey</DisplayName>
+  <Source>request</Source>
+  <Header name="Authorization">
+    <Pattern ignoreCase="true">Bearer {servicekey}</Pattern>
+  </Header>
+  <VariablePrefix>private</VariablePrefix>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</ExtractVariables>

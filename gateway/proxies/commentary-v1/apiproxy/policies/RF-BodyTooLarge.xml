@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RaiseFault continueOnError="false" enabled="true" name="RF-BodyTooLarge">
+  <DisplayName>RF-BodyTooLarge</DisplayName>
+  <FaultResponse>
+    <AssignVariable>
+      <Name>gateway.error.code</Name>
+      <Value>invalid_request</Value>
+    </AssignVariable>
+    <AssignVariable>
+      <Name>gateway.error.message</Name>
+      <Value>The request body is larger than 8 KB. One ball needs less than 1 KB.</Value>
+    </AssignVariable>
+    <Set>
+      <StatusCode>400</StatusCode>
+    </Set>
+  </FaultResponse>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</RaiseFault>

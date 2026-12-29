@@ -1,0 +1,98 @@
+{
+  "note": "Numbers from Google's Apigee emulator in Docker on a laptop, with stub backends that answer at once. Not a measurement of Apigee in Google Cloud and not of the language model.",
+  "date": "2026-12-29",
+  "setup": {
+    "emulator_image": "gcr.io/apigee-release/hybrid/apigee-emulator:2.0.4",
+    "emulator_version": "1.11",
+    "container_memory_limit": "2g",
+    "computer": "Windows 11, AMD64"
+  },
+  "added_delay": {
+    "requests_each_way": 300,
+    "warm_up_requests_left_out": 30,
+    "one_at_a_time": true,
+    "pause_between_calls_s": 0.1,
+    "new_connection_per_request": true,
+    "direct_to_stub": {
+      "p50_ms": 1.5,
+      "p95_ms": 23.2,
+      "mean_ms": 6.0
+    },
+    "through_gateway": {
+      "p50_ms": 20.2,
+      "p95_ms": 42.3,
+      "mean_ms": 26.4
+    },
+    "added": {
+      "p50_ms": 17.8,
+      "p95_ms": 40.7,
+      "mean_ms": 20.4
+    },
+    "added_means": "gateway time minus direct time, pair by pair, then the percentiles of these differences",
+    "asked_again_after_rate_limited": 0,
+    "includes": "the gateway's own work and Docker Desktop's network, twice: into the container and back out to the stub"
+  },
+  "request_limit": {
+    "limit": "50 requests an hour (a test copy of commentary-partner)",
+    "runs": [
+      {
+        "threads": 1,
+        "calls_sent": 150,
+        "calls_within_limit": 50,
+        "calls_over_limit": 100,
+        "served": 50,
+        "blocked": 100,
+        "reached_the_backend": 50,
+        "over_limit_blocked": 100,
+        "over_limit_let_through": 0,
+        "within_limit_wrongly_blocked": 0,
+        "every_blocked_call_had_retry_after": true
+      },
+      {
+        "threads": 8,
+        "calls_sent": 150,
+        "calls_within_limit": 50,
+        "calls_over_limit": 100,
+        "served": 50,
+        "blocked": 100,
+        "reached_the_backend": 50,
+        "over_limit_blocked": 100,
+        "over_limit_let_through": 0,
+        "within_limit_wrongly_blocked": 0,
+        "every_blocked_call_had_retry_after": true
+      }
+    ]
+  },
+  "token_limit": {
+    "limit": "5000 tokens an hour, 180 tokens a call (a test copy of commentary-partner)",
+    "why_a_little_over": "what a call costs is known only after the answer, so the call that crosses the limit is still served",
+    "runs": [
+      {
+        "threads": 1,
+        "calls_sent": 84,
+        "calls_within_limit": 28,
+        "calls_over_limit": 56,
+        "served": 28,
+        "blocked": 56,
+        "reached_the_backend": 28,
+        "over_limit_blocked": 56,
+        "over_limit_let_through": 0,
+        "within_limit_wrongly_blocked": 0,
+        "every_blocked_call_had_retry_after": true
+      },
+      {
+        "threads": 8,
+        "calls_sent": 84,
+        "calls_within_limit": 28,
+        "calls_over_limit": 56,
+        "served": 28,
+        "blocked": 56,
+        "reached_the_backend": 28,
+        "over_limit_blocked": 56,
+        "over_limit_let_through": 0,
+        "within_limit_wrongly_blocked": 0,
+        "every_blocked_call_had_retry_after": true
+      }
+    ]
+  }
+}

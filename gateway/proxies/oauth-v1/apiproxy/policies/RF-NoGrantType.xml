@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RaiseFault continueOnError="false" enabled="true" name="RF-NoGrantType">
+  <DisplayName>RF-NoGrantType</DisplayName>
+  <FaultResponse>
+    <AssignVariable>
+      <Name>gateway.error.code</Name>
+      <Value>invalid_request</Value>
+    </AssignVariable>
+    <AssignVariable>
+      <Name>gateway.error.oauth_error</Name>
+      <Value>invalid_request</Value>
+    </AssignVariable>
+    <AssignVariable>
+      <Name>gateway.error.message</Name>
+      <Value>Send the form field grant_type=client_credentials (Content-Type: application/x-www-form-urlencoded).</Value>
+    </AssignVariable>
+    <Set>
+      <StatusCode>400</StatusCode>
+    </Set>
+  </FaultResponse>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</RaiseFault>

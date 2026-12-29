@@ -1,0 +1,34 @@
+{
+  "train": {
+    "rows": 11856,
+    "events_without_accepted_line": 82,
+    "duplicate_lines_capped": 33,
+    "unique_lines": 11815,
+    "recovered_by_current_checker": 386,
+    "dropped_by_current_checker": 2
+  },
+  "val": {
+    "rows": 593,
+    "events_without_accepted_line": 7,
+    "duplicate_lines_capped": 0,
+    "unique_lines": 593,
+    "recovered_by_current_checker": 18,
+    "dropped_by_current_checker": 0
+  },
+  "test": {
+    "rows": 600,
+    "events_without_accepted_line": 2,
+    "duplicate_lines_capped": 0,
+    "unique_lines": 598,
+    "recovered_by_current_checker": 22,
+    "dropped_by_current_checker": 0
+  },
+  "hard": {
+    "rows": 194,
+    "events_without_accepted_line": 194,
+    "duplicate_lines_capped": 0,
+    "unique_lines": 0,
+    "recovered_by_current_checker": 0,
+    "dropped_by_current_checker": 0
+  }
+}

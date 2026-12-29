@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- continueOnError: if the script fails, AM-ErrorAnswer still sends a clean 502 instead of Apigee's own error text. -->
+<Javascript continueOnError="true" enabled="true" timeLimit="200" name="JS-Classify">
+  <DisplayName>JS-Classify</DisplayName>
+  <ResourceURL>jsc://errors.js</ResourceURL>
+</Javascript>

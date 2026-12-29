@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Set, not Add: a second X-Request-Id sent by the client must not survive next to ours. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-SetRequestId">
+  <DisplayName>AM-SetRequestId</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="X-Request-Id">{gateway.request.id}</Header>
+    </Headers>
+  </Set>
+  <AssignTo createNew="false" transport="http" type="request">request</AssignTo>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</AssignMessage>

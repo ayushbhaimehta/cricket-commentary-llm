@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ProxyEndpoint name="default">
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>FC-RequestId</Name>
+      </Step>
+    </Request>
+    <Response/>
+  </PreFlow>
+  <Flows>
+    <Flow name="token">
+      <Condition>(proxy.pathsuffix MatchesPath "/token") and (request.verb = "POST")</Condition>
+      <Request>
+        <Step>
+          <Name>AM-Operation</Name>
+        </Step>
+        <!-- Nobody has signed in yet, so the only thing to count by is the address. It slows down guessing of secrets. -->
+        <Step>
+          <Name>SA-Address</Name>
+        </Step>
+        <!-- Only HTTP Basic, as in the design. Apigee itself would also take the secret from the form. -->
+        <Step>
+          <Name>RF-NoCredentials</Name>
+          <Condition>Not (request.header.Authorization ~~ "^[Bb][Aa][Ss][Ii][Cc] +[A-Za-z0-9+/=]+$")</Condition>
+        </Step>
+        <!-- Checked here because the docs of the OAuthV2 policy warn that it does not always report a wrong grant type. -->
+        <Step>
+          <Name>RF-NoGrantType</Name>
+          <Condition>(request.formparam.grant_type = null) or (request.formparam.grant_type = "")</Condition>
+        </Step>
+        <Step>
+          <Name>RF-WrongGrantType</Name>
+          <Condition>request.formparam.grant_type != "client_credentials"</Condition>
+        </Step>
+        <Step>
+          <Name>KVM-PrivateKey</Name>
+        </Step>
+        <Step>
+          <Name>OA-GenerateToken</Name>
+        </Step>
+        <!-- Better a clear failure than a 200 with an empty token. -->
+        <Step>
+          <Name>RF-NoToken</Name>
+          <Condition>oauthv2accesstoken.OA-GenerateToken.access_token = null</Condition>
+        </Step>
+        <Step>
+          <Name>RF-InvalidScope</Name>
+          <Condition>(oauthv2accesstoken.OA-GenerateToken.scope = null) or (oauthv2accesstoken.OA-GenerateToken.scope = "")</Condition>
+        </Step>
+        <Step>
+          <Name>GJWT-Commentary</Name>
+        </Step>
+      </Request>
+      <Response>
+        <Step>
+          <Name>AM-TokenAnswer</Name>
+        </Step>
+      </Response>
+    </Flow>
+    <Flow name="token-other-method">
+      <Condition>proxy.pathsuffix MatchesPath "/token"</Condition>
+      <Request>
+        <Step>
+          <Name>RF-PostOnly</Name>
+        </Step>
+      </Request>
+      <Response/>
+    </Flow>
+    <!-- Must stay last: it has no condition and catches every other path. -->
+    <Flow name="everything-else">
+      <Request>
+        <Step>
+          <Name>RF-NotFound</Name>
+        </Step>
+      </Request>
+      <Response/>
+    </Flow>
+  </Flows>
+  <PostClientFlow>
+    <Response>
+      <Step>
+        <Name>FC-Log</Name>
+      </Step>
+    </Response>
+  </PostClientFlow>
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPProxyConnection>
+    <BasePath>/oauth/v1</BasePath>
+  </HTTPProxyConnection>
+  <!-- No target: the token is made here. -->
+  <RouteRule name="no-target"/>
+</ProxyEndpoint>

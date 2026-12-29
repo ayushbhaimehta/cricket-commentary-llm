@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commentary Studio</title>
+  <link rel="stylesheet" href="/static/studio.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Commentary Studio</span>
+      <span class="sub">one line of commentary per ball</span>
+    </div>
+    <div id="health" class="health" title="Commentary API status">Checking the model…</div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="upload" role="tab" aria-selected="true">Upload a clip</button>
+    <button class="tab" data-tab="live" role="tab" aria-selected="false">Live</button>
+  </nav>
+
+  <main class="layout">
+    <section class="left">
+      <div id="stage" class="stage">
+        <video id="video" playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div id="caption" class="caption hidden"></div>
+        <div id="stageEmpty" class="stage-empty">
+          <p class="big" id="emptyTitle">Choose a clip to start</p>
+          <p id="emptyHint">MP4, MOV, MKV or WebM. It stays on this computer.</p>
+        </div>
+        <div id="drawHint" class="draw-hint hidden"></div>
+      </div>
+
+      <!-- upload controls -->
+      <div class="panel" data-pane="upload">
+        <div class="row wrap">
+          <label class="btn primary file">
+            <input id="file" type="file" accept="video/*,.mkv,.ts">
+            Choose a clip…
+          </label>
+          <span id="uploadInfo" class="muted">No clip yet. You can also drop a video file on the player.</span>
+        </div>
+        <div id="uploadBar" class="progress hidden"><div></div></div>
+        <div class="row wrap">
+          <button id="generate" class="btn primary" disabled>Generate commentary</button>
+          <span id="jobInfo" class="muted"></span>
+        </div>
+        <div id="jobBar" class="progress hidden"><div></div></div>
+        <p id="evidenceInfo" class="muted small hidden"></p>
+        <div id="evidenceBar" class="progress hidden"><div></div></div>
+        <div id="downloads" class="row wrap hidden">
+          <a id="dlVtt" class="btn" download>Captions (.vtt)</a>
+          <a id="dlSrt" class="btn" download>Subtitles (.srt)</a>
+          <button id="export" class="btn">Export MP4 with captions</button>
+          <a id="dlMp4" class="btn primary hidden" download>Download captioned MP4</a>
+          <span id="exportInfo" class="muted"></span>
+        </div>
+      </div>
+
+      <!-- live controls -->
+      <div class="panel hidden" data-pane="live">
+        <div class="row wrap">
+          <button id="shareScreen" class="btn primary">Share a screen, window or tab…</button>
+          <label class="btn file">
+            <input id="liveFile" type="file" accept="video/*,.mkv,.ts">
+            Play a file as live…
+          </label>
+          <button id="liveStop" class="btn danger" disabled>Stop</button>
+        </div>
+        <div class="row wrap">
+          <label class="switch"><input id="autoMode" type="checkbox" checked> Find balls from the scoreboard</label>
+          <label class="switch"><input id="speak" type="checkbox"> Speak each line</label>
+          <button id="popout" class="btn small">Pop out the commentary</button>
+          <span id="liveInfo" class="muted">Not running.</span>
+        </div>
+        <div class="board" id="board">
+          <div><span>Score</span><b id="bScore">–</b></div>
+          <div><span>Overs</span><b id="bOvers">–</b></div>
+          <div><span>Next ball</span><b id="bNext">–</b></div>
+          <div><span>On strike</span><b id="bStriker">–</b></div>
+          <div><span>Bowler</span><b id="bBowler">–</b></div>
+          <div><span>Speed</span><b id="bSpeed">–</b></div>
+        </div>
+        <div class="callrow">
+          <span class="muted">Call a ball yourself:</span>
+          <button class="btn out" data-outcome="dot">Dot</button>
+          <button class="btn out" data-outcome="1">1</button>
+          <button class="btn out" data-outcome="2">2</button>
+          <button class="btn out" data-outcome="3">3</button>
+          <button class="btn out four" data-outcome="4">4</button>
+          <button class="btn out six" data-outcome="6">6</button>
+          <button class="btn out wkt" data-outcome="wicket">Wicket</button>
+          <button class="btn out" data-outcome="wide">Wide</button>
+          <button class="btn out" data-outcome="no-ball">No-ball</button>
+        </div>
+        <details class="manualctx">
+          <summary>Score and names for called balls when no scoreboard is read</summary>
+          <div class="grid2">
+            <label>Score before the next ball <input id="mScore" value="0/0" pattern="\d{1,4}/\d{1,2}"></label>
+            <label>Overs bowled <input id="mOvers" value="0.0" pattern="\d{1,3}(\.[0-5])?"></label>
+            <label>Batter on strike <input id="mBatter" placeholder="optional"></label>
+            <label>Bowler <input id="mBowler" placeholder="optional"></label>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="panel setup">
+        <h2>Scoreboard</h2>
+        <p class="muted small">Balls are found from changes to the TV scoreboard. For an uploaded clip the scoreboard is found
+          by itself. If the boxes are not right, pick a layout, or pause where the scoreboard shows and draw them.</p>
+        <div id="layoutInfo" class="readout small hidden" role="status"></div>
+        <label>Layout
+          <select id="preset"></select>
+        </label>
+        <div class="fields" id="fields"></div>
+        <div class="grid2">
+          <label>Score format
+            <select id="fmt">
+              <option value="auto">Work it out</option>
+              <option value="wkts/runs">Wickets first (7/138)</option>
+              <option value="runs/wkts">Runs first (227-8)</option>
+            </select>
+          </label>
+          <label>&nbsp;
+            <button id="testRead" class="btn">Test read this frame</button>
+          </label>
+        </div>
+        <button id="findLayout" class="btn" data-pane="upload" disabled>Find the scoreboard again</button>
+        <div id="readOut" class="readout muted small">Not read yet.</div>
+        <label>Written by
+            <select id="writer">
+              <option value="match">Match writer: score, earlier balls, video and sound</option>
+              <option value="model">Fine-tuned model: one ball at a time</option>
+            </select>
+        </label>
+        <p id="writerNote" class="muted small"></p>
+        <label>Players
+            <select id="pronoun">
+              <option value="">Use names only</option>
+              <option value="he">Men’s match (“he moves to 34”)</option>
+              <option value="she">Women’s match (“she moves to 34”)</option>
+            </select>
+        </label>
+        <div class="grid2">
+          <label>Batting team <input id="batTeam" placeholder="e.g. Sri Lanka"></label>
+          <label>Bowling team <input id="bowlTeam" placeholder="e.g. Australia"></label>
+        </div>
+      </div>
+
+      <div class="panel feedpanel">
+        <div class="feedhead">
+          <h2>Commentary</h2>
+          <span id="feedStats" class="muted small"></span>
+        </div>
+        <ol id="feed" class="feed"></ol>
+        <p id="feedEmpty" class="muted small">Lines appear here, one per ball. Click a line to jump to that ball.</p>
+      </div>
+    </aside>
+  </main>
+
+  <template id="feedItem">
+    <li class="item">
+      <div class="meta">
+        <span class="over"></span>
+        <span class="chip"></span>
+        <span class="tags"></span>
+        <span class="lat muted"></span>
+      </div>
+      <p class="text"></p>
+    </li>
+  </template>
+
+  <script src="/static/studio.js"></script>
+</body>
+</html>

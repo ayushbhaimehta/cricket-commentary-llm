@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations continueOnError="false" enabled="true" name="KVM-Audience" mapIdentifier="gateway-config">
+  <DisplayName>KVM-Audience</DisplayName>
+  <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+  <Scope>environment</Scope>
+  <Get assignTo="gateway.config.commentary_api_audience" index="1">
+    <Key>
+      <Parameter>commentary-api-audience</Parameter>
+    </Key>
+  </Get>
+</KeyValueMapOperations>

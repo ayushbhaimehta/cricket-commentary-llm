@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Refuses a service whose token budget is used up. It counts nothing: how many tokens a request costs is known only when the
+     model has answered (LTQ-Count, same SharedName, same counter). The request that crosses the line is therefore still answered.
+     Both policies get one fixed model name (read-request.js). After a failover the answer names another model than the request, and
+     Apigee can keep limits per model: tokens could land in another budget than the one checked here.
+     The limit is in the API product. DefaultConfig applies only to a product without one: low, so that it is limited and noticed. -->
+<LLMTokenQuota continueOnError="false" enabled="true" name="LTQ-Enforce">
+  <DisplayName>LTQ-Enforce</DisplayName>
+  <Identifier ref="verifyapikey.VA-ServiceKey.client_id"/>
+  <UseQuotaConfigInAPIProduct stepName="VA-ServiceKey">
+    <DefaultConfig>
+      <Allow>1000</Allow>
+      <Interval>1</Interval>
+      <TimeUnit>day</TimeUnit>
+    </DefaultConfig>
+  </UseQuotaConfigInAPIProduct>
+  <LLMModelSource>{gateway.quota.model}</LLMModelSource>
+  <Distributed>true</Distributed>
+  <Synchronous>true</Synchronous>
+  <SharedName>llm-tokens</SharedName>
+  <EnforceOnly>true</EnforceOnly>
+</LLMTokenQuota>

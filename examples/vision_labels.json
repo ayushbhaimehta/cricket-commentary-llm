@@ -1,0 +1,28 @@
+{
+  "how_filled": "Judged by watching the delivery frames of the two local broadcast clips (the bowler's-end camera around the shot, then the fielding camera). A field is null where the frames don't show it clearly. contact: hit / missed / left alone. in_air: whether the ball went up off the bat. dismissal: from the scorecard (Cricsheet for Australia v Sri Lanka, the broadcast for the 2019 final). shot and direction are given only where the earlier truth files already had them (watched at full size); they are reference text, not scored. No real commentary was used.",
+  "fields_scored": ["contact", "in_air", "dismissal"],
+  "clips": {
+    "aus_sl_2017_t20i_last_two_overs": {
+      "18.1": {"contact": null, "in_air": null, "dismissal": "none", "note": "full swing; where the ball went is off camera"},
+      "18.2": {"contact": "hit", "in_air": true, "dismissal": "none"},
+      "18.3": {"contact": "hit", "in_air": true, "dismissal": "none"},
+      "18.4": {"contact": "hit", "in_air": true, "dismissal": "none"},
+      "18.5": {"contact": "missed", "in_air": null, "dismissal": "none", "shot": "swings and misses", "note": "the keeper takes it"},
+      "18.6": {"contact": "hit", "in_air": null, "dismissal": "none"},
+      "19.1": {"contact": "hit", "in_air": true, "dismissal": "caught", "shot": "skied to the deep"},
+      "19.2": {"contact": "hit", "in_air": null, "dismissal": "none"},
+      "19.3": {"contact": "hit", "in_air": true, "dismissal": "none"},
+      "19.4": {"contact": "hit", "in_air": null, "dismissal": "none"},
+      "19.5": {"contact": "hit", "in_air": null, "dismissal": "none"},
+      "19.6": {"contact": "hit", "in_air": null, "dismissal": "none"}
+    },
+    "cwc2019_final_over_v11": {
+      "49.1": {"contact": "hit", "in_air": true, "dismissal": "none", "shot": "lofted drive down the ground"},
+      "49.2": {"contact": "hit", "in_air": null, "dismissal": "none", "shot": "slog from one knee towards deep midwicket"},
+      "49.3": {"contact": "hit", "in_air": true, "dismissal": "none", "shot": "slog sweep from one knee over deep midwicket"},
+      "49.4": {"contact": "hit", "in_air": null, "dismissal": "none", "shot": "slog to deep midwicket"},
+      "49.5": {"contact": "hit", "in_air": null, "dismissal": "run out", "shot": "driven to long-off"},
+      "49.6": {"contact": "hit", "in_air": null, "dismissal": "run out", "shot": "pushed to long-on"}
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "seed": 13,
+  "candidates": {
+    "train": {
+      "non_boundary": 731,
+      "run_out": 7212
+    },
+    "test": {
+      "non_boundary": 35,
+      "run_out": 373
+    }
+  },
+  "train": {
+    "n": 11971,
+    "v1_rows": 10800,
+    "enriched_prompt_changed": 108,
+    "added": 1171,
+    "non_boundary_5": 440,
+    "non_boundary_4": 251,
+    "run_out": 600,
+    "run_out_non_striker": 288,
+    "run_out_with_runs": 352,
+    "non_boundary_6": 37,
+    "non_boundary_7": 3
+  },
+  "hard": {
+    "n": 194,
+    "from_v1_test": 9,
+    "non_boundary_4": 13,
+    "non_boundary_5": 22,
+    "run_out": 159,
+    "run_out_non_striker": 118,
+    "run_out_with_runs": 73
+  },
+  "val": {
+    "n": 600,
+    "unchanged": true
+  },
+  "test": {
+    "n": 600,
+    "unchanged": true
+  },
+  "train_hard_match_overlap": 0
+}

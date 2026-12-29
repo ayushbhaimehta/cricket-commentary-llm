@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- OAuthV2 grants carry product identity but omit the audience. Bind the grant to this service. -->
+<GenerateJWT name="GJWT-Commentary">
+  <Algorithm>RS256</Algorithm>
+  <PrivateKey>
+    <Value ref="private.jwt-private-key"/>
+  </PrivateKey>
+  <Issuer>urn:cricket:oauth:v1</Issuer>
+  <Audience>urn:cricket:commentary:v1</Audience>
+  <Subject ref="oauthv2accesstoken.OA-GenerateToken.client_id"/>
+  <Id/>
+  <ExpiresIn>30m</ExpiresIn>
+  <AdditionalClaims>
+    <Claim name="client_id" ref="oauthv2accesstoken.OA-GenerateToken.client_id"/>
+    <Claim name="scope" ref="oauthv2accesstoken.OA-GenerateToken.scope"/>
+    <Claim name="grant" ref="oauthv2accesstoken.OA-GenerateToken.access_token"/>
+  </AdditionalClaims>
+  <OutputVariable>private.commentary_token</OutputVariable>
+</GenerateJWT>

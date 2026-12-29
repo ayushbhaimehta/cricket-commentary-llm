@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The largest prompt, about 1,000 tokens, and not a rate: every message id is new, so each request has the whole amount to itself.
+     This is Google's own example for "context window size token limiting per request". A slot of the own model holds 1,024 tokens,
+     prompt and answer together; a normal prompt has about 140.
+     Why 10000 for 1,000: measured in the emulator, one prompt gets through only up to a tenth of the number in Rate, whether it says
+     pm or ps. 1000pm refused everything above 100 tokens. Google's docs describe a window with the whole amount instead, so measure
+     again on a real organisation. If the whole amount counts there, this policy lets 10,000 tokens through, and the limit of 8,000
+     characters in read-request.js (about 2,000 tokens) is the one that holds. -->
+<PromptTokenLimit continueOnError="false" enabled="true" name="PTL-PromptSize">
+  <DisplayName>PTL-PromptSize</DisplayName>
+  <UserPromptSource>{jsonPath('$.messages',request.content,true)}</UserPromptSource>
+  <Identifier ref="messageid"/>
+  <Rate>10000pm</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</PromptTokenLimit>

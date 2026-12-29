@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- For 30 seconds everybody goes straight to Gemini. After that the next requests try the own model again; there is no separate health
+     check. All message processors of the environment see the note, usually within a second. Same key as in LC-OwnModelDown. -->
+<PopulateCache continueOnError="true" enabled="true" name="PC-OwnModelDown">
+  <DisplayName>PC-OwnModelDown</DisplayName>
+  <CacheKey>
+    <KeyFragment>llm-v1</KeyFragment>
+    <KeyFragment>own-model-down</KeyFragment>
+  </CacheKey>
+  <Scope>Global</Scope>
+  <ExpirySettings>
+    <TimeoutInSeconds>30</TimeoutInSeconds>
+  </ExpirySettings>
+  <Source>gateway.error.fault</Source>
+</PopulateCache>

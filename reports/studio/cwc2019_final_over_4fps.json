@@ -1,0 +1,380 @@
+{
+ "summary": {
+  "balls": 6,
+  "reachable": 6,
+  "found": 6,
+  "outcome_ok": "5/6",
+  "first_line_outcome_ok": "3/6",
+  "score_ok": "6/6",
+  "striker_ok": "n/a",
+  "bowler_ok": "n/a",
+  "speed_ok": "n/a",
+  "delay_median_s": 2.24,
+  "delay_max_s": 5.76,
+  "frames_read": 998,
+  "ocr_ms_median": 0.7,
+  "ocr_ms_p95": 73.8,
+  "cache_hits_misses": [
+   1563,
+   433
+  ]
+ },
+ "rows": [
+  {
+   "over": "49.1",
+   "truth": "dot",
+   "t_settled": 6.4,
+   "found": true,
+   "outcome": "dot",
+   "outcome_ok": true,
+   "first_outcome": "dot",
+   "first_outcome_ok": true,
+   "score_ok": true,
+   "striker": null,
+   "bowler": null,
+   "speed": null,
+   "striker_ok": null,
+   "bowler_ok": null,
+   "speed_ok": null,
+   "corrected": false,
+   "boundary": null,
+   "final_t": 10.6,
+   "delay_s": 4.16
+  },
+  {
+   "over": "49.2",
+   "truth": "dot",
+   "t_settled": 35.2,
+   "found": true,
+   "outcome": "dot",
+   "outcome_ok": true,
+   "first_outcome": "dot",
+   "first_outcome_ok": true,
+   "score_ok": true,
+   "striker": null,
+   "bowler": null,
+   "speed": null,
+   "striker_ok": null,
+   "bowler_ok": null,
+   "speed_ok": null,
+   "corrected": false,
+   "boundary": null,
+   "final_t": 37.4,
+   "delay_s": 2.24
+  },
+  {
+   "over": "49.3",
+   "truth": "6",
+   "t_settled": 66.0,
+   "found": true,
+   "outcome": "6",
+   "outcome_ok": true,
+   "first_outcome": "6",
+   "first_outcome_ok": true,
+   "score_ok": true,
+   "striker": null,
+   "bowler": null,
+   "speed": null,
+   "striker_ok": null,
+   "bowler_ok": null,
+   "speed_ok": null,
+   "corrected": false,
+   "boundary": null,
+   "final_t": 71.8,
+   "delay_s": 5.76
+  },
+  {
+   "over": "49.4",
+   "truth": "6",
+   "t_settled": 112.0,
+   "found": true,
+   "outcome": "6",
+   "outcome_ok": true,
+   "first_outcome": "1",
+   "first_outcome_ok": false,
+   "score_ok": true,
+   "striker": null,
+   "bowler": null,
+   "speed": null,
+   "striker_ok": null,
+   "bowler_ok": null,
+   "speed_ok": null,
+   "corrected": true,
+   "boundary": false,
+   "final_t": 140.6,
+   "delay_s": -4.0
+  },
+  {
+   "over": "49.5",
+   "truth": "wicket",
+   "t_settled": 182.0,
+   "found": true,
+   "outcome": "wicket",
+   "outcome_ok": true,
+   "first_outcome": "1",
+   "first_outcome_ok": false,
+   "score_ok": true,
+   "striker": null,
+   "bowler": null,
+   "speed": null,
+   "striker_ok": null,
+   "bowler_ok": null,
+   "speed_ok": null,
+   "corrected": true,
+   "boundary": null,
+   "final_t": 211.7,
+   "delay_s": -1.04
+  },
+  {
+   "over": "49.6",
+   "truth": "wicket",
+   "t_settled": 222.0,
+   "found": true,
+   "outcome": "1",
+   "outcome_ok": false,
+   "first_outcome": "1",
+   "first_outcome_ok": false,
+   "score_ok": true,
+   "striker": null,
+   "bowler": null,
+   "speed": null,
+   "striker_ok": null,
+   "bowler_ok": null,
+   "speed_ok": null,
+   "corrected": false,
+   "boundary": null,
+   "final_t": 220.6,
+   "delay_s": -1.44
+  }
+ ],
+ "false_positives": [],
+ "resyncs": [],
+ "events": [
+  {
+   "id": 1,
+   "kind": "ball",
+   "t": 10.56,
+   "t_change": 9.36,
+   "before": {
+    "score": "227/8",
+    "overs": "49.0"
+   },
+   "after": {
+    "score": "227/8",
+    "overs": "49.1"
+   },
+   "outcome": "dot",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.1",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  },
+  {
+   "id": 2,
+   "kind": "ball",
+   "t": 37.44,
+   "t_change": 36.24,
+   "before": {
+    "score": "227/8",
+    "overs": "49.1"
+   },
+   "after": {
+    "score": "227/8",
+    "overs": "49.2"
+   },
+   "outcome": "dot",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.2",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  },
+  {
+   "id": 3,
+   "kind": "ball",
+   "t": 71.76,
+   "t_change": 70.56,
+   "before": {
+    "score": "227/8",
+    "overs": "49.2"
+   },
+   "after": {
+    "score": "233/8",
+    "overs": "49.3"
+   },
+   "outcome": "6",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.3",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  },
+  {
+   "id": 4,
+   "kind": "ball",
+   "t": 108.0,
+   "t_change": 106.8,
+   "before": {
+    "score": "233/8",
+    "overs": "49.3"
+   },
+   "after": {
+    "score": "234/8",
+    "overs": "49.4"
+   },
+   "outcome": "1",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.4",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  },
+  {
+   "id": 4,
+   "kind": "correction",
+   "t": 112.56,
+   "t_change": 106.8,
+   "before": {
+    "score": "233/8",
+    "overs": "49.3"
+   },
+   "after": {
+    "score": "235/8",
+    "overs": "49.4"
+   },
+   "outcome": "2",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.4",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  },
+  {
+   "id": 4,
+   "kind": "correction",
+   "t": 140.64,
+   "t_change": 106.8,
+   "before": {
+    "score": "233/8",
+    "overs": "49.3"
+   },
+   "after": {
+    "score": "239/8",
+    "overs": "49.4"
+   },
+   "outcome": "6",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.4",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": false
+  },
+  {
+   "id": 5,
+   "kind": "ball",
+   "t": 180.96,
+   "t_change": 179.76,
+   "before": {
+    "score": "239/8",
+    "overs": "49.4"
+   },
+   "after": {
+    "score": "240/8",
+    "overs": "49.5"
+   },
+   "outcome": "1",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.5",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  },
+  {
+   "id": 5,
+   "kind": "correction",
+   "t": 211.68,
+   "t_change": 179.76,
+   "before": {
+    "score": "239/8",
+    "overs": "49.4"
+   },
+   "after": {
+    "score": "240/9",
+    "overs": "49.5"
+   },
+   "outcome": "wicket",
+   "legal": true,
+   "runs": 1,
+   "inferred": false,
+   "over": "49.5",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  },
+  {
+   "id": 6,
+   "kind": "ball",
+   "t": 220.56,
+   "t_change": 219.36,
+   "before": {
+    "score": "240/9",
+    "overs": "49.5"
+   },
+   "after": {
+    "score": "241/9",
+    "overs": "50.0"
+   },
+   "outcome": "1",
+   "legal": true,
+   "runs": null,
+   "inferred": false,
+   "over": "49.6",
+   "striker": null,
+   "non_striker": null,
+   "bowler": null,
+   "speed": null,
+   "boundary": null
+  }
+ ],
+ "table": [
+  " over   truth     got score        striker     bowler  speed  delay  note",
+  " 49.1     dot     dot    ok            -  -        -  -      -   4.2s",
+  " 49.2     dot     dot    ok            -  -        -  -      -   2.2s",
+  " 49.3       6       6    ok            -  -        -  -      -   5.8s",
+  " 49.4       6       6    ok            -  -        -  -      -  -4.0s  first said 1, corrected at 140.6s  boundary=false",
+  " 49.5  wicket  wicket    ok            -  -        -  -      -  -1.0s  first said 1, corrected at 211.7s",
+  " 49.6  wicket       1!    ok            -  -        -  -      -  -1.4s",
+  "{\"balls\": 6, \"reachable\": 6, \"found\": 6, \"outcome_ok\": \"5/6\", \"first_line_outcome_ok\": \"3/6\", \"score_ok\": \"6/6\", \"striker_ok\": \"n/a\", \"bowler_ok\": \"n/a\", \"speed_ok\": \"n/a\", \"delay_median_s\": 2.24, \"delay_max_s\": 5.76, \"frames_read\": 998, \"ocr_ms_median\": 0.7, \"ocr_ms_p95\": 73.8, \"cache_hits_misses\": [1563, 433]}"
+ ]
+}

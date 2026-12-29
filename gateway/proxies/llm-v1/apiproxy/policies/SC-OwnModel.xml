@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Calls the fine-tuned model. Why this is a callout and not a TargetEndpoint is explained in proxies/default.xml.
+
+     The request is built from nothing, so no header of the caller reaches the model.
+     continueOnError: a timeout or a refused connection must not end the request, it is the reason to ask Gemini.
+     success.codes: every HTTP status counts as an answer, so JS-JudgeOwnAnswer can read it and tell a caller's mistake (400) from
+     a failure (503).
+     Timeout: 15 s is five times the slowest 5% of answers measured on a CPU (2.9 s). Together with 3 s for the connection and 10 s
+     for Gemini it stays under the 30 s after which the application gives up. A cold start of the model takes longer than that;
+     Gemini answers meanwhile. -->
+<ServiceCallout continueOnError="true" enabled="true" name="SC-OwnModel">
+  <DisplayName>SC-OwnModel</DisplayName>
+  <Request clearPayload="true" variable="ownRequest">
+    <Set>
+      <Headers>
+        <Header name="Accept">application/json</Header>
+        <Header name="X-Request-Id">{gateway.request.id}</Header>
+      </Headers>
+      <Payload contentType="application/json">{request.content}</Payload>
+      <Verb>POST</Verb>
+    </Set>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+  </Request>
+  <Response>ownAnswer</Response>
+  <Timeout>15000</Timeout>
+  <HTTPTargetConnection>
+    <Authentication>
+      <GoogleIDToken>
+        <Audience ref="config.own_llm_audience"/>
+      </GoogleIDToken>
+    </Authentication>
+    <Properties>
+      <Property name="connect.timeout.millis">3000</Property>
+      <Property name="io.timeout.millis">15000</Property>
+      <Property name="success.codes">1xx,2xx,3xx,4xx,5xx</Property>
+    </Properties>
+    <LoadBalancer>
+      <Server name="own-llm"/>
+      <RetryEnabled>false</RetryEnabled>
+    </LoadBalancer>
+    <Path>/v1/chat/completions</Path>
+  </HTTPTargetConnection>
+</ServiceCallout>

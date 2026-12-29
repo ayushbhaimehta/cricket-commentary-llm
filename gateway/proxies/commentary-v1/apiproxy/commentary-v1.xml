@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy name="commentary-v1">
+  <DisplayName>Cricket commentary v1</DisplayName>
+  <Description>The public API: one ball in, one line of commentary out. Access token, limits per client, checked input.</Description>
+</APIProxy>

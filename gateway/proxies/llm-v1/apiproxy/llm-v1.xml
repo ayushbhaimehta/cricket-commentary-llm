@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy name="llm-v1">
+  <DisplayName>LLM gateway v1</DisplayName>
+  <Description>One OpenAI-compatible address in front of the fine-tuned commentary model and Gemini: keys, limits, routing, failover.</Description>
+</APIProxy>

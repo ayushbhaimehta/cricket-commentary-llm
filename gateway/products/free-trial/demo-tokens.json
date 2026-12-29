@@ -1,0 +1,42 @@
+{
+  "name": "demo-tokens",
+  "displayName": "Demo, token limit",
+  "description": "For showing the token limit on the free trial: 1,000 model tokens an hour, about 6 lines.",
+  "approvalType": "manual",
+  "attributes": [
+    {
+      "name": "access",
+      "value": "private"
+    }
+  ],
+  "environments": [
+    "test",
+    "prod"
+  ],
+  "scopes": [
+    "commentary.write"
+  ],
+  "operationGroup": {
+    "operationConfigType": "proxy",
+    "operationConfigs": [
+      {
+        "apiSource": "commentary-v1",
+        "operations": [
+          {
+            "resource": "/lines",
+            "methods": [
+              "POST"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quota": "1000",
+  "quotaInterval": "1",
+  "quotaTimeUnit": "hour",
+  "llmQuota": "1000",
+  "llmQuotaInterval": "1",
+  "llmQuotaTimeUnit": "hour",
+  "quotaCounterScope": "PROXY"
+}

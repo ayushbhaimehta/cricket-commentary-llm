@@ -1,0 +1,21 @@
+{
+  "teacher_model": "gemma-4-E4B-it",
+  "teacher": {
+    "provider": "local-llama.cpp",
+    "model": "gemma-4-E4B-it",
+    "artifact": "ggml-org/gemma-4-E4B-it-GGUF@9b05bd851cf2d590b88acaf74c7f49abbca58096",
+    "recipe_version": 2
+  },
+  "splits": {
+    "train": {
+      "events": 11971,
+      "attempted": 11971,
+      "accepted": 11505,
+      "calls": 13512,
+      "first_try_accept_rate": 0.8713,
+      "input_tokens": 10568587,
+      "output_tokens": 286295,
+      "sync_latency_ms_p50": 3338.1
+    }
+  }
+}

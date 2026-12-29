@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The own model answered during the request flow, and no TargetEndpoint was called. Its answer becomes the response here. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-OwnAnswer">
+  <DisplayName>AM-OwnAnswer</DisplayName>
+  <Copy source="ownAnswer">
+    <Payload>true</Payload>
+    <StatusCode>true</StatusCode>
+  </Copy>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

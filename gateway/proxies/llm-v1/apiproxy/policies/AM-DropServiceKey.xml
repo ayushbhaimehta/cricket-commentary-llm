@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The key has done its work here. Neither model may see it. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-DropServiceKey">
+  <DisplayName>AM-DropServiceKey</DisplayName>
+  <Remove>
+    <Headers>
+      <Header name="Authorization"/>
+    </Headers>
+  </Remove>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

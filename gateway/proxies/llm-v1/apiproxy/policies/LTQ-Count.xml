@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Adds what the model says it used, whichever model answered: usage.total_tokens of its answer, read and checked by noteUsage() in
+     common.js. Apigee's default looks for Gemini's own field names, but both models answer here in OpenAI's shape. Everything that
+     names the counter must be the same as in LTQ-Enforce.
+     continueOnError: an answer that is already paid for is not thrown away because the counter failed. -->
+<LLMTokenQuota continueOnError="true" enabled="true" name="LTQ-Count">
+  <DisplayName>LTQ-Count</DisplayName>
+  <Identifier ref="verifyapikey.VA-ServiceKey.client_id"/>
+  <UseQuotaConfigInAPIProduct stepName="VA-ServiceKey">
+    <DefaultConfig>
+      <Allow>1000</Allow>
+      <Interval>1</Interval>
+      <TimeUnit>day</TimeUnit>
+    </DefaultConfig>
+  </UseQuotaConfigInAPIProduct>
+  <LLMTokenUsageSource>{gateway.log.total_tokens}</LLMTokenUsageSource>
+  <LLMModelSource>{gateway.quota.model}</LLMModelSource>
+  <Distributed>true</Distributed>
+  <Synchronous>true</Synchronous>
+  <SharedName>llm-tokens</SharedName>
+  <CountOnly>true</CountOnly>
+</LLMTokenQuota>

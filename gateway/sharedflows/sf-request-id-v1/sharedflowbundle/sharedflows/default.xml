@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlow name="default">
+  <Step>
+    <Name>AM-NewRequestId</Name>
+  </Step>
+  <Step>
+    <Name>AM-KeepRequestId</Name>
+    <Condition>request.header.X-Request-Id ~~ "^[A-Za-z0-9._-]{1,64}$"</Condition>
+  </Step>
+  <Step>
+    <Name>AM-SetRequestId</Name>
+  </Step>
+</SharedFlow>

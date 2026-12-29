@@ -1,0 +1,3 @@
+# What build.py and the gateway's tests need besides Python itself. Fixed versions, so that a check fails only when something here changed.
+pytest==9.2.0
+pyyaml==6.0.4

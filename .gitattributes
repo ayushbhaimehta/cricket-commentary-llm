@@ -1,0 +1,4 @@
+# Toolbox commands run under Linux even when the repository is on Windows.
+gateway/tools/*.sh text eol=lf
+infra/terraform/*.sh text eol=lf
+infra/toolbox/*.sh text eol=lf

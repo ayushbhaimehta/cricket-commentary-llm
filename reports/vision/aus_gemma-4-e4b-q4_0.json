@@ -1,0 +1,573 @@
+{
+ "summary": {
+  "model": "gemma-4-e4b-q4_0",
+  "balls": 12,
+  "with_delivery": 12,
+  "deliveries_found": 12,
+  "answered": 12,
+  "contact_ok": "9/11",
+  "in_air_ok": "4/5",
+  "dismissal_ok": "0/1",
+  "latency_ms_median": 13186,
+  "latency_ms_max": 17768,
+  "head_start_s_median": 1.1,
+  "head_start_s_min": -0.34,
+  "plan": {
+   "shot": [
+    -0.25,
+    0.0,
+    0.25
+   ],
+   "after": [
+    1.0,
+    2.5
+   ],
+   "wicket": [
+    -2.0,
+    -0.75
+   ]
+  }
+ },
+ "rows": [
+  {
+   "over": "18.1",
+   "outcome": "dot",
+   "truth_outcome": "dot",
+   "t_change": 6.48,
+   "delivery": {
+    "id": 1,
+    "t_start": 0.0,
+    "t_end": 4.32,
+    "t_shot": 1.44,
+    "zoom": 0.566
+   },
+   "head_start_s": -0.34,
+   "frames_t": [
+    1.2,
+    1.44,
+    1.68,
+    5.32,
+    6.8
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 17768,
+    "prompt_tokens": 687,
+    "prompt_ms": 10722.835,
+    "predicted_ms": 6552.533
+   },
+   "label": {
+    "contact": null,
+    "in_air": null,
+    "dismissal": "none",
+    "note": "full swing; where the ball went is off camera"
+   }
+  },
+  {
+   "over": "18.2",
+   "outcome": "6",
+   "truth_outcome": "6",
+   "t_change": 12.96,
+   "delivery": {
+    "id": 2,
+    "t_start": 6.48,
+    "t_end": 9.36,
+    "t_shot": 8.88,
+    "zoom": 0.597
+   },
+   "head_start_s": 1.1,
+   "frames_t": [
+    8.64,
+    8.88,
+    9.12,
+    10.36,
+    11.84
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "lofted drive",
+     "in_air": true,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "lofted drive"
+    },
+    "latency_ms": 13087,
+    "prompt_tokens": 691,
+    "prompt_ms": 7805.509,
+    "predicted_ms": 4980.489
+   },
+   "contact_ok": true,
+   "in_air_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": true,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "18.3",
+   "outcome": "6",
+   "truth_outcome": "6",
+   "t_change": 20.64,
+   "delivery": {
+    "id": 3,
+    "t_start": 15.12,
+    "t_end": 17.28,
+    "t_shot": 16.8,
+    "zoom": 0.675
+   },
+   "head_start_s": 0.86,
+   "frames_t": [
+    16.56,
+    16.8,
+    17.04,
+    18.28,
+    19.76
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "lofted drive",
+     "in_air": true,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "lofted drive"
+    },
+    "latency_ms": 13186,
+    "prompt_tokens": 691,
+    "prompt_ms": 7378.558,
+    "predicted_ms": 5240.792
+   },
+   "contact_ok": true,
+   "in_air_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": true,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "18.4",
+   "outcome": "6",
+   "truth_outcome": "6",
+   "t_change": 29.28,
+   "delivery": {
+    "id": 4,
+    "t_start": 23.52,
+    "t_end": 26.16,
+    "t_shot": 25.68,
+    "zoom": 0.516
+   },
+   "head_start_s": 0.62,
+   "frames_t": [
+    25.44,
+    25.68,
+    25.92,
+    27.16,
+    28.64
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "lofted drive",
+     "in_air": true,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "lofted drive"
+    },
+    "latency_ms": 13746,
+    "prompt_tokens": 691,
+    "prompt_ms": 7774.006,
+    "predicted_ms": 5533.758
+   },
+   "contact_ok": true,
+   "in_air_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": true,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "18.5",
+   "outcome": "dot",
+   "truth_outcome": "dot",
+   "t_change": 39.36,
+   "delivery": {
+    "id": 5,
+    "t_start": 33.6,
+    "t_end": 35.52,
+    "t_shot": 35.04,
+    "zoom": 0.541
+   },
+   "head_start_s": 1.34,
+   "frames_t": [
+    34.8,
+    35.04,
+    35.28,
+    36.52,
+    38.04
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 13110,
+    "prompt_tokens": 687,
+    "prompt_ms": 7480.327,
+    "predicted_ms": 5269.648
+   },
+   "contact_ok": false,
+   "label": {
+    "contact": "missed",
+    "in_air": null,
+    "dismissal": "none",
+    "shot": "swings and misses",
+    "note": "the keeper takes it"
+   }
+  },
+  {
+   "over": "18.6",
+   "outcome": "4",
+   "truth_outcome": "4",
+   "t_change": 46.08,
+   "delivery": {
+    "id": 6,
+    "t_start": 39.36,
+    "t_end": 41.76,
+    "t_shot": 41.28,
+    "zoom": 0.459
+   },
+   "head_start_s": 1.82,
+   "frames_t": [
+    41.04,
+    41.28,
+    41.52,
+    42.76,
+    44.24
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "straight drive",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "straight drive"
+    },
+    "latency_ms": 13656,
+    "prompt_tokens": 691,
+    "prompt_ms": 7537.548,
+    "predicted_ms": 5756.847
+   },
+   "contact_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "19.1",
+   "outcome": "wicket",
+   "truth_outcome": "wicket",
+   "t_change": 54.24,
+   "delivery": {
+    "id": 7,
+    "t_start": 46.08,
+    "t_end": 48.24,
+    "t_shot": 47.52,
+    "zoom": 0.659
+   },
+   "head_start_s": 3.5,
+   "frames_t": [
+    47.28,
+    47.52,
+    47.76,
+    49.24,
+    50.72,
+    52.24,
+    53.48
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "missed",
+     "shot": "played and missed",
+     "in_air": false,
+     "dismissal": "bowled"
+    },
+    "fields": {
+     "shot": "played and missed",
+     "wicket_type": "bowled"
+    },
+    "latency_ms": 15986,
+    "prompt_tokens": 854,
+    "prompt_ms": 10340.682,
+    "predicted_ms": 5203.501
+   },
+   "contact_ok": false,
+   "in_air_ok": false,
+   "dismissal_ok": false,
+   "label": {
+    "contact": "hit",
+    "in_air": true,
+    "dismissal": "caught",
+    "shot": "skied to the deep"
+   }
+  },
+  {
+   "over": "19.2",
+   "outcome": "4",
+   "truth_outcome": "4",
+   "t_change": 64.32,
+   "delivery": {
+    "id": 8,
+    "t_start": 56.88,
+    "t_end": 59.52,
+    "t_shot": 58.8,
+    "zoom": 0.659
+   },
+   "head_start_s": 2.3,
+   "frames_t": [
+    58.56,
+    58.8,
+    59.04,
+    60.52,
+    62.0
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 13160,
+    "prompt_tokens": 691,
+    "prompt_ms": 7547.325,
+    "predicted_ms": 5154.852
+   },
+   "contact_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "19.3",
+   "outcome": "6",
+   "truth_outcome": "6",
+   "t_change": 74.4,
+   "delivery": {
+    "id": 9,
+    "t_start": 66.24,
+    "t_end": 68.4,
+    "t_shot": 68.16,
+    "zoom": 0.73
+   },
+   "head_start_s": 3.5,
+   "frames_t": [
+    67.92,
+    68.16,
+    68.4,
+    69.4,
+    70.92
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "lofted drive",
+     "in_air": true,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "lofted drive"
+    },
+    "latency_ms": 12776,
+    "prompt_tokens": 691,
+    "prompt_ms": 7481.189,
+    "predicted_ms": 5077.723
+   },
+   "contact_ok": true,
+   "in_air_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": true,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "19.4",
+   "outcome": "1",
+   "truth_outcome": "1",
+   "t_change": 86.4,
+   "delivery": {
+    "id": 10,
+    "t_start": 79.68,
+    "t_end": 82.8,
+    "t_shot": 82.8,
+    "zoom": 0.639
+   },
+   "head_start_s": 1.1,
+   "frames_t": [
+    82.56,
+    82.8,
+    83.04,
+    83.8,
+    85.28
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 13286,
+    "prompt_tokens": 688,
+    "prompt_ms": 7626.339,
+    "predicted_ms": 5243.476
+   },
+   "contact_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "19.5",
+   "outcome": "1",
+   "truth_outcome": "1",
+   "t_change": 94.08,
+   "delivery": {
+    "id": 11,
+    "t_start": 89.04,
+    "t_end": 90.48,
+    "t_shot": 90.0,
+    "zoom": 0.549
+   },
+   "head_start_s": 1.1,
+   "frames_t": [
+    89.76,
+    90.0,
+    90.24,
+    91.48,
+    92.96
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 13067,
+    "prompt_tokens": 688,
+    "prompt_ms": 7418.793,
+    "predicted_ms": 5178.78
+   },
+   "contact_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "none"
+   }
+  },
+  {
+   "over": "19.6",
+   "outcome": "4",
+   "truth_outcome": "4",
+   "t_change": 102.72,
+   "delivery": {
+    "id": 12,
+    "t_start": 95.52,
+    "t_end": 99.6,
+    "t_shot": 99.36,
+    "zoom": 0.586
+   },
+   "head_start_s": 0.62,
+   "frames_t": [
+    99.12,
+    99.36,
+    99.6,
+    100.6,
+    102.08
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 13010,
+    "prompt_tokens": 691,
+    "prompt_ms": 7599.908,
+    "predicted_ms": 5037.042
+   },
+   "contact_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "none"
+   }
+  }
+ ]
+}

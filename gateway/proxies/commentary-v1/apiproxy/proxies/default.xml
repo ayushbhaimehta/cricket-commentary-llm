@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  The order of the steps of POST /lines, and why:
+
+   1. path and method       before the token check, which would answer 403 for a path that is in no API product
+   2. limit per address     stops a flood of bad tokens before it costs signature checks. It belongs to no client
+   3. access token          every counter below belongs to a client, and only the token proves which client it is.
+                            The other way round a stranger could use up somebody else's allowance
+   4. limit per client      spike arrest, the cheapest limit, in front of everything that costs work
+   5. size, type, schema    a call that cannot succeed must not use up the plan
+   6. token budget          only looked at here, nothing is added
+   7. request quota         last, because this check also counts: a call refused above costs the client no request
+   8. backend
+   9. tokens are counted    in the response flow, which is reached only by a good answer. A refused or failed call ends in the error
+                            flow and never gets there, so it cannot cost tokens
+
+  Failed answers are not charged. The application may have spent tokens before it answers 502, 503 or 504, and it reports them. The
+  client does not pay for them: it got nothing, the failure is ours, and it will probably send the ball again. They are not lost:
+  they are in the log (targets/lines.xml), and llm-v1 has counted them against the budget of the application. Nobody can use this
+  to work for free, because every such call still counts as a request.
+
+  What this does not prevent: calls that run at the same time all pass step 6 before the first of them is counted in step 9. A client
+  can go over its budget by the calls it has in flight, which spike arrest and the request quota keep small.
+-->
+<ProxyEndpoint name="default">
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>FC-RequestId</Name>
+      </Step>
+    </Request>
+    <Response/>
+  </PreFlow>
+  <Flows>
+    <Flow name="lines">
+      <Condition>(proxy.pathsuffix MatchesPath "/lines") and (request.verb = "POST")</Condition>
+      <Request>
+        <Step>
+          <Name>AM-LinesSettings</Name>
+        </Step>
+        <Step>
+          <Name>SA-LinesAddress</Name>
+        </Step>
+        <Step>
+          <Name>KVM-PublicKey</Name>
+        </Step>
+        <Step>
+          <Name>VJWT-Commentary</Name>
+        </Step>
+        <Step>
+          <Name>RF-InvalidToken</Name>
+          <Condition>(jwt.VJWT-Commentary.decoded.claim.exp = null) or (jwt.VJWT-Commentary.decoded.claim.grant = null)</Condition>
+        </Step>
+        <Step>
+          <Name>OA-VerifyToken</Name>
+        </Step>
+        <Step>
+          <Name>RF-InvalidToken</Name>
+          <Condition>(jwt.VJWT-Commentary.decoded.claim.sub != client_id) or (jwt.VJWT-Commentary.decoded.claim.client_id != client_id)</Condition>
+        </Step>
+        <Step>
+          <Name>RF-InsufficientScope</Name>
+          <Condition>Not (jwt.VJWT-Commentary.decoded.claim.scope ~~ "(^|.* )commentary[.]write( .*|$)")</Condition>
+        </Step>
+        <Step>
+          <Name>SA-Client</Name>
+        </Step>
+        <Step>
+          <Name>JS-BodySize</Name>
+        </Step>
+        <Step>
+          <Name>RF-BodyTooLarge</Name>
+          <Condition>gateway.request.too_large = "true"</Condition>
+        </Step>
+        <!-- OASValidation checks a body only if the type is exactly application/json and lets everything else through unread. So:
+             refuse other types, and write the accepted one in the form it knows. -->
+        <Step>
+          <Name>RF-NotJson</Name>
+          <Condition>Not (request.header.Content-Type ~~ "(?i)^application/json *(; *charset=utf-8 *)?$")</Condition>
+        </Step>
+        <Step>
+          <Name>AM-JsonContentType</Name>
+        </Step>
+        <Step>
+          <Name>OAS-Request</Name>
+        </Step>
+        <Step>
+          <Name>LTQ-Enforce</Name>
+        </Step>
+        <Step>
+          <Name>Q-Requests</Name>
+        </Step>
+      </Request>
+      <Response>
+        <Step>
+          <Name>RF-BadAnswer</Name>
+          <Condition>Not (response.header.Content-Type ~~ "(?i)^application/json.*")</Condition>
+        </Step>
+        <Step>
+          <Name>AM-ReadUsage</Name>
+        </Step>
+        <!-- No tokens when the application had to use its fixed wording without any model. -->
+        <Step>
+          <Name>LTQ-Count</Name>
+          <Condition>gateway.log.total_tokens ~~ "^[1-9][0-9]{0,8}$"</Condition>
+        </Step>
+      </Response>
+    </Flow>
+    <Flow name="health">
+      <Condition>(proxy.pathsuffix MatchesPath "/health") and (request.verb = "GET")</Condition>
+      <Request>
+        <Step>
+          <Name>AM-HealthSettings</Name>
+        </Step>
+        <Step>
+          <Name>SA-Address</Name>
+        </Step>
+      </Request>
+      <Response>
+        <Step>
+          <Name>AM-ReadHealth</Name>
+        </Step>
+        <Step>
+          <Name>RF-BadAnswer</Name>
+          <Condition>Not (gateway.health.status ~~ "^(ok|degraded)$")</Condition>
+        </Step>
+        <Step>
+          <Name>AM-HealthAnswer</Name>
+        </Step>
+      </Response>
+    </Flow>
+    <Flow name="lines-other-method">
+      <Condition>proxy.pathsuffix MatchesPath "/lines"</Condition>
+      <Request>
+        <Step>
+          <Name>RF-PostOnly</Name>
+        </Step>
+      </Request>
+      <Response/>
+    </Flow>
+    <Flow name="health-other-method">
+      <Condition>proxy.pathsuffix MatchesPath "/health"</Condition>
+      <Request>
+        <Step>
+          <Name>RF-GetOnly</Name>
+        </Step>
+      </Request>
+      <Response/>
+    </Flow>
+    <!-- Must stay last: it has no condition and catches every other path. -->
+    <Flow name="everything-else">
+      <Request>
+        <Step>
+          <Name>RF-NotFound</Name>
+        </Step>
+      </Request>
+      <Response/>
+    </Flow>
+  </Flows>
+  <PostFlow name="PostFlow">
+    <Request/>
+    <Response>
+      <Step>
+        <Name>AM-ClientHeaders</Name>
+      </Step>
+      <Step>
+        <Name>AM-Guardrail</Name>
+        <Condition>gateway.answer.guardrail ~~ "^[a-z_]{1,20}$"</Condition>
+      </Step>
+    </Response>
+  </PostFlow>
+  <PostClientFlow>
+    <Response>
+      <!-- A monitor asks every few seconds; only a failed health check is worth an entry. -->
+      <Step>
+        <Name>FC-Log</Name>
+        <Condition>(gateway.log.operation != "health") or (gateway.error.code != null)</Condition>
+      </Step>
+    </Response>
+  </PostClientFlow>
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPProxyConnection>
+    <BasePath>/commentary/v1</BasePath>
+  </HTTPProxyConnection>
+  <!-- Both routes have a condition and there is no default one. Should a change to the flows above ever let another path through, it
+       still finds no way to the backend. -->
+  <RouteRule name="lines">
+    <Condition>(proxy.pathsuffix MatchesPath "/lines") and (request.verb = "POST")</Condition>
+    <TargetEndpoint>lines</TargetEndpoint>
+  </RouteRule>
+  <RouteRule name="health">
+    <Condition>(proxy.pathsuffix MatchesPath "/health") and (request.verb = "GET")</Condition>
+    <TargetEndpoint>health</TargetEndpoint>
+  </RouteRule>
+</ProxyEndpoint>

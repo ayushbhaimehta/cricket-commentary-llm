@@ -1,0 +1,318 @@
+{
+  "base-q4-cpu": {
+    "overall": {
+      "n": 194,
+      "errors": 9,
+      "rate": 0.04639175257731959,
+      "ci95": [
+        0.024595725023438427,
+        0.0858037056321972
+      ]
+    },
+    "by_kind": {
+      "non-striker out": {
+        "n": 118,
+        "errors": 3,
+        "rate": 0.025423728813559324,
+        "ci95": [
+          0.00868335709742743,
+          0.07209036878929763
+        ]
+      },
+      "not a boundary": {
+        "n": 35,
+        "errors": 6,
+        "rate": 0.17142857142857143,
+        "ci95": [
+          0.08102529944856719,
+          0.3268260763958882
+        ]
+      },
+      "striker out after runs": {
+        "n": 41,
+        "errors": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08567044886890744
+        ]
+      }
+    },
+    "error_types": {
+      "boundary:non_boundary_not_explained": 2,
+      "runs:run_count_not_mentioned": 2,
+      "wicket:wrong_player_out": 2,
+      "wicket:invented_dismissal": 1,
+      "runs:invented_noball": 1,
+      "wicket:type_not_mentioned": 1
+    },
+    "examples": [
+      {
+        "id": "1310168-0-3-6",
+        "kind": "not a boundary",
+        "text": "Defensive push to middle, 4 runs - T Bharaj edges it to short third man, runs safely.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      },
+      {
+        "id": "951323-1-6-3",
+        "kind": "not a boundary",
+        "text": "Full delivery to leg stump \u2014 Machan edges it to mid-wicket for 4 runs.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      },
+      {
+        "id": "501234-0-13-0",
+        "kind": "not a boundary",
+        "text": "Bhatia bowls a sharp 84.6 km/h delivery \u2014 batter edges it to long-on, runs safely to 5.",
+        "errors": [
+          "runs:run_count_not_mentioned"
+        ]
+      },
+      {
+        "id": "226380-0-27-3",
+        "kind": "not a boundary",
+        "text": "Hogg delivers a good length - batter edges it to long-on, runs safely to 5.",
+        "errors": [
+          "runs:run_count_not_mentioned"
+        ]
+      },
+      {
+        "id": "463144-1-14-0",
+        "kind": "not a boundary",
+        "text": "Amla edges the ball to the boundary, but it's not a four \u2013 five runs scored via run-out or overthrows.",
+        "errors": [
+          "wicket:invented_dismissal"
+        ]
+      }
+    ]
+  },
+  "ft-q4-cpu": {
+    "overall": {
+      "n": 194,
+      "errors": 8,
+      "rate": 0.041237113402061855,
+      "ci95": [
+        0.021040909953778306,
+        0.07924942332294409
+      ]
+    },
+    "by_kind": {
+      "non-striker out": {
+        "n": 118,
+        "errors": 1,
+        "rate": 0.00847457627118644,
+        "ci95": [
+          0.0014975019757751395,
+          0.04644671412119009
+        ]
+      },
+      "not a boundary": {
+        "n": 35,
+        "errors": 7,
+        "rate": 0.2,
+        "ci95": [
+          0.10042319445900802,
+          0.35891936609462516
+        ]
+      },
+      "striker out after runs": {
+        "n": 41,
+        "errors": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08567044886890744
+        ]
+      }
+    },
+    "error_types": {
+      "boundary:non_boundary_not_explained": 7,
+      "wicket:type_not_mentioned": 1
+    },
+    "examples": [
+      {
+        "id": "1310168-0-3-6",
+        "kind": "not a boundary",
+        "text": "Bharaj defends the good length delivery and manages to squeeze four runs from the shot.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      },
+      {
+        "id": "1426086-1-1-0",
+        "kind": "not a boundary",
+        "text": "Ameen hooks that bouncer from Henry and manages to find the gap for four runs.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      },
+      {
+        "id": "226380-1-19-2",
+        "kind": "not a boundary",
+        "text": "Vaas bowls a bouncer, and Clarke manages to find the gap for four runs.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      },
+      {
+        "id": "64814-1-2-0",
+        "kind": "not a boundary",
+        "text": "Tuffey delivers at 135.5 km/h and the batter manages to find the gap for four runs.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      },
+      {
+        "id": "64900-1-12-3",
+        "kind": "not a boundary",
+        "text": "Taylor pulls that delivery and manages to find the gap for four runs.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      }
+    ]
+  },
+  "ft-v2-q4-cpu": {
+    "overall": {
+      "n": 194,
+      "errors": 1,
+      "rate": 0.005154639175257732,
+      "ci95": [
+        0.0009104772116707155,
+        0.02861617441265905
+      ]
+    },
+    "by_kind": {
+      "non-striker out": {
+        "n": 118,
+        "errors": 1,
+        "rate": 0.00847457627118644,
+        "ci95": [
+          0.0014975019757751395,
+          0.04644671412119009
+        ]
+      },
+      "not a boundary": {
+        "n": 35,
+        "errors": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.09890426758938868
+        ]
+      },
+      "striker out after runs": {
+        "n": 41,
+        "errors": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08567044886890744
+        ]
+      }
+    },
+    "error_types": {
+      "wicket:wrong_player_out": 1
+    },
+    "examples": [
+      {
+        "id": "668953-0-3-2",
+        "kind": "non-striker out",
+        "text": "Haque is run out! The non-striker Mominul Haque is out, and that's a big wicket for the bowler.",
+        "errors": [
+          "wicket:wrong_player_out"
+        ]
+      }
+    ]
+  },
+  "teacher-q4-cpu": {
+    "overall": {
+      "n": 194,
+      "errors": 8,
+      "rate": 0.041237113402061855,
+      "ci95": [
+        0.021040909953778306,
+        0.07924942332294409
+      ]
+    },
+    "by_kind": {
+      "non-striker out": {
+        "n": 118,
+        "errors": 1,
+        "rate": 0.00847457627118644,
+        "ci95": [
+          0.0014975019757751395,
+          0.04644671412119009
+        ]
+      },
+      "not a boundary": {
+        "n": 35,
+        "errors": 2,
+        "rate": 0.05714285714285714,
+        "ci95": [
+          0.015812829614043955,
+          0.1860738073937003
+        ]
+      },
+      "striker out after runs": {
+        "n": 41,
+        "errors": 5,
+        "rate": 0.12195121951219512,
+        "ci95": [
+          0.053232579973408245,
+          0.25544507648844866
+        ]
+      }
+    },
+    "error_types": {
+      "wicket:wrong_player_out": 6,
+      "runs:run_count_not_mentioned": 1,
+      "boundary:non_boundary_not_explained": 1
+    },
+    "examples": [
+      {
+        "id": "1072314-0-0-0",
+        "kind": "not a boundary",
+        "text": "A single run is taken, followed by three more runs from the running of the batters.",
+        "errors": [
+          "runs:run_count_not_mentioned"
+        ]
+      },
+      {
+        "id": "226380-1-19-2",
+        "kind": "not a boundary",
+        "text": "Clarke manages to find the gap for four runs through the off side after the bouncer from Vaas.",
+        "errors": [
+          "boundary:non_boundary_not_explained"
+        ]
+      },
+      {
+        "id": "439497-1-13-0",
+        "kind": "striker out after runs",
+        "text": "The batter nudges to leg for a single, but the non-striker is run out after that one run.",
+        "errors": [
+          "wicket:wrong_player_out"
+        ]
+      },
+      {
+        "id": "1426086-0-19-5",
+        "kind": "striker out after runs",
+        "text": "Alleyne attempts to run after a single, but the non-striker is run out.",
+        "errors": [
+          "wicket:wrong_player_out"
+        ]
+      },
+      {
+        "id": "936143-1-47-0",
+        "kind": "striker out after runs",
+        "text": "The batter nudges to leg, they take one, but the non-striker is run out!",
+        "errors": [
+          "wicket:wrong_player_out"
+        ]
+      }
+    ]
+  }
+}

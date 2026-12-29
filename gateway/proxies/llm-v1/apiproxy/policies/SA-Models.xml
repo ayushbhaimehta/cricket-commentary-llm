@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- GET /models has a limit of its own: the application uses it as a health check, and many checks must not use up what SA-Service
+     leaves for chat. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-Models">
+  <DisplayName>SA-Models</DisplayName>
+  <Identifier ref="verifyapikey.VA-ServiceKey.client_id"/>
+  <Rate>10ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

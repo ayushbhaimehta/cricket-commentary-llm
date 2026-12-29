@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Bursts, per client. It is also the only limit on initialize and the other session messages, which no API product can name. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-Client">
+  <DisplayName>SA-Client</DisplayName>
+  <Identifier ref="client_id"/>
+  <Rate>10ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

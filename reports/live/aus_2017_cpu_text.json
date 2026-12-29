@@ -1,0 +1,168 @@
+{
+ "video": "Relive an unbelievable final two overs _ Australia v Sri Lanka _ T20I Series 2016-17.mp4",
+ "start": 0.0,
+ "end": null,
+ "speed": 1.0,
+ "frames_sent": 469,
+ "summary": {
+  "balls": 12,
+  "lines": 12,
+  "line_after_board_s": {
+   "median": 10.57,
+   "p90": 13.57,
+   "max": 15.08
+  },
+  "vision_answers": 0,
+  "vision_read_before_board": 0,
+  "vision_used_in_line": 0,
+  "rephrased": 5,
+  "ocr_ms_median": 72.0,
+  "frames_dropped_by_server": 79
+ },
+ "balls": [
+  {
+   "id": 1,
+   "kind": "ball",
+   "over": "18.1",
+   "outcome": "dot",
+   "t_change": 6.48,
+   "called_after_s": 1.3,
+   "line": "Henriques delivers at 118.4 km/h, and Gunarathne manages to just defend that one, resulting in a dot ball.",
+   "line_after_s": 13.57,
+   "text_model_ms": 8284,
+   "rephrased": false
+  },
+  {
+   "id": 2,
+   "kind": "ball",
+   "over": "18.2",
+   "outcome": "6",
+   "t_change": 13.0,
+   "called_after_s": 3.27,
+   "line": "Henriques bowls a searing 125.5 km/h and Gunarathne absolutely smashes it over the boundary for six!",
+   "line_after_s": 6.99,
+   "text_model_ms": 3695,
+   "rephrased": false
+  },
+  {
+   "id": 3,
+   "kind": "ball",
+   "over": "18.3",
+   "outcome": "6",
+   "t_change": 20.76,
+   "called_after_s": 4.02,
+   "line": "Henriques delivers at 126 km/h, and Gunarathne sends it soaring over the boundary for a massive six.",
+   "line_after_s": 12.69,
+   "text_model_ms": 4675,
+   "rephrased": true
+  },
+  {
+   "id": 4,
+   "kind": "ball",
+   "over": "18.4",
+   "outcome": "6",
+   "t_change": 29.76,
+   "called_after_s": 4.73,
+   "line": "Henriques bowls 124.5 km/h and Gunarathne sends it soaring over the boundary for six.",
+   "line_after_s": 9.52,
+   "text_model_ms": 4781,
+   "rephrased": true
+  },
+  {
+   "id": 5,
+   "kind": "ball",
+   "over": "18.5",
+   "outcome": "dot",
+   "t_change": 39.24,
+   "called_after_s": 1.26,
+   "line": "Henriques delivers at 120.4 km/h, and Gunarathne manages to defend the ball for a dot.",
+   "line_after_s": 6.46,
+   "text_model_ms": 5195,
+   "rephrased": false
+  },
+  {
+   "id": 6,
+   "kind": "ball",
+   "over": "18.6",
+   "outcome": "4",
+   "t_change": 46.0,
+   "called_after_s": 1.25,
+   "line": "Henriques is beaten, Gunarathne smashes that one to the boundary for a massive four!",
+   "line_after_s": 3.56,
+   "text_model_ms": 2299,
+   "rephrased": false
+  },
+  {
+   "id": 7,
+   "kind": "ball",
+   "over": "19.1",
+   "outcome": "wicket",
+   "t_change": 54.24,
+   "called_after_s": 4.26,
+   "line": "Tye strikes at 113 and Kulasekara is out! That's a crucial wicket for Australia.",
+   "line_after_s": 10.57,
+   "text_model_ms": 2343,
+   "rephrased": false
+  },
+  {
+   "id": 8,
+   "kind": "ball",
+   "over": "19.2",
+   "outcome": "4",
+   "t_change": 64.48,
+   "called_after_s": 3.01,
+   "line": "Tye delivers at 135 km/h and the batter finds the boundary for a crisp four.",
+   "line_after_s": 5.05,
+   "text_model_ms": 2038,
+   "rephrased": false
+  },
+  {
+   "id": 9,
+   "kind": "ball",
+   "over": "19.3",
+   "outcome": "6",
+   "t_change": 74.48,
+   "called_after_s": 6.54,
+   "line": "Tye bowls at 116 km/h and Gunarathne launches it over the boundary for a massive six.",
+   "line_after_s": 15.08,
+   "text_model_ms": 4573,
+   "rephrased": true
+  },
+  {
+   "id": 10,
+   "kind": "ball",
+   "over": "19.4",
+   "outcome": "1",
+   "t_change": 86.76,
+   "called_after_s": 4.01,
+   "line": "Gunarathne gets a quick single off the 133.5 km/h delivery from Tye.",
+   "line_after_s": 6.15,
+   "text_model_ms": 2132,
+   "rephrased": false
+  },
+  {
+   "id": 11,
+   "kind": "ball",
+   "over": "19.5",
+   "outcome": "1",
+   "t_change": 94.0,
+   "called_after_s": 4.26,
+   "line": "Malinga gets a single from the delivery, taking the single to end the over.",
+   "line_after_s": 11.91,
+   "text_model_ms": 3677,
+   "rephrased": true
+  },
+  {
+   "id": 12,
+   "kind": "ball",
+   "over": "19.6",
+   "outcome": "4",
+   "t_change": 103.0,
+   "called_after_s": 6.41,
+   "line": "Tye delivers at 132.3 km/h and Gunarathne finds the boundary for four.",
+   "line_after_s": 10.74,
+   "text_model_ms": 4313,
+   "rephrased": true
+  }
+ ]
+}

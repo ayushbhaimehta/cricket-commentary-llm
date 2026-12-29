@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="false" enabled="true" name="AM-NewRequestId">
+  <DisplayName>AM-NewRequestId</DisplayName>
+  <AssignVariable>
+    <Name>gateway.request.id</Name>
+    <Template>{createUuid()}</Template>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</AssignMessage>

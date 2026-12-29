@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="true" enabled="true" name="AM-RetryAfter">
+  <DisplayName>AM-RetryAfter</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="Retry-After">{gateway.error.retry_after:60}</Header>
+    </Headers>
+  </Set>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

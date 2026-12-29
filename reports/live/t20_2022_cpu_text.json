@@ -1,0 +1,180 @@
+{
+ "video": "videoplayback.mp4",
+ "start": 600.0,
+ "end": 1260.0,
+ "speed": 1.0,
+ "frames_sent": 2641,
+ "summary": {
+  "balls": 13,
+  "lines": 13,
+  "line_after_board_s": {
+   "median": 3.93,
+   "p90": 10.96,
+   "max": 13.01
+  },
+  "vision_answers": 0,
+  "vision_read_before_board": 0,
+  "vision_used_in_line": 0,
+  "rephrased": 1,
+  "ocr_ms_median": 23.0,
+  "frames_dropped_by_server": 21
+ },
+ "balls": [
+  {
+   "id": 1,
+   "kind": "ball",
+   "over": "2.1",
+   "outcome": "dot",
+   "t_change": 632.265,
+   "called_after_s": 1.34,
+   "line": "A dot ball from the bowler, keeping the scoreboard ticking over with no runs scored.",
+   "line_after_s": 3.41,
+   "text_model_ms": 2062,
+   "rephrased": false
+  },
+  {
+   "id": 2,
+   "kind": "ball",
+   "over": "2.2",
+   "outcome": "dot",
+   "t_change": 657.257,
+   "called_after_s": 1.25,
+   "line": "A sharp 100 km/h delivery from the bowler results in a dot ball, keeping the scoreboard ticking over.",
+   "line_after_s": 6.86,
+   "text_model_ms": 2597,
+   "rephrased": false
+  },
+  {
+   "id": 3,
+   "kind": "ball",
+   "over": "2.3",
+   "outcome": "dot",
+   "t_change": 678.011,
+   "called_after_s": 1.33,
+   "line": "The batter defends the 102 km/h delivery, and it's a dot ball, no run scored.",
+   "line_after_s": 3.67,
+   "text_model_ms": 2335,
+   "rephrased": false
+  },
+  {
+   "id": 4,
+   "kind": "ball",
+   "over": "2.4",
+   "outcome": "1",
+   "t_change": 701.234,
+   "called_after_s": 1.3,
+   "line": "The batter gets a quick single off the 96 km/h delivery, taking a single run.",
+   "line_after_s": 3.38,
+   "text_model_ms": 2072,
+   "rephrased": false
+  },
+  {
+   "id": 5,
+   "kind": "ball",
+   "over": "2.5",
+   "outcome": "1",
+   "t_change": 732.265,
+   "called_after_s": 1.26,
+   "line": "The batter takes a single run from the delivery, a nice little nudge to get to one.",
+   "line_after_s": 4.81,
+   "text_model_ms": 3541,
+   "rephrased": true
+  },
+  {
+   "id": 6,
+   "kind": "ball",
+   "over": "2.6",
+   "outcome": "6",
+   "t_change": 761.494,
+   "called_after_s": 1.3,
+   "line": "That's a massive six over the boundary, the batter absolutely smashes that 100 km/h delivery!",
+   "line_after_s": 3.93,
+   "text_model_ms": 2627,
+   "rephrased": false
+  },
+  {
+   "id": 7,
+   "kind": "correction",
+   "over": "3.1",
+   "outcome": "2",
+   "t_change": 826.492,
+   "called_after_s": 5.3,
+   "line": "The batter takes a quick single, running two runs off the 139 km/h delivery.",
+   "line_after_s": 7.15,
+   "text_model_ms": 1845,
+   "rephrased": false
+  },
+  {
+   "id": 8,
+   "kind": "ball",
+   "over": "3.2",
+   "outcome": "wide",
+   "t_change": 834.734,
+   "called_after_s": 6.03,
+   "line": "A wide delivery from the bowler, giving the batting side an extra run.",
+   "line_after_s": 10.96,
+   "text_model_ms": 1924,
+   "rephrased": false
+  },
+  {
+   "id": 9,
+   "kind": "ball",
+   "over": "3.2",
+   "outcome": "1",
+   "t_change": 865.498,
+   "called_after_s": 1.29,
+   "line": "The batter nudges it away for a single run off the 140 km/h delivery.",
+   "line_after_s": 3.57,
+   "text_model_ms": 2271,
+   "rephrased": false
+  },
+  {
+   "id": 10,
+   "kind": "ball",
+   "over": "3.3",
+   "outcome": "dot",
+   "t_change": 915.748,
+   "called_after_s": 1.26,
+   "line": "A sharp delivery from the bowler and the batter manages to keep it down, resulting in a dot ball.",
+   "line_after_s": 3.78,
+   "text_model_ms": 2511,
+   "rephrased": false
+  },
+  {
+   "id": 11,
+   "kind": "ball",
+   "over": "3.4",
+   "outcome": "wicket",
+   "t_change": 951.984,
+   "called_after_s": 1.29,
+   "line": "A wicket falls as the batter is dismissed, ending the innings with a crucial breakthrough.",
+   "line_after_s": 3.28,
+   "text_model_ms": 1976,
+   "rephrased": false
+  },
+  {
+   "id": 14,
+   "kind": "ball",
+   "over": "3.6",
+   "outcome": "1",
+   "t_change": 1092.491,
+   "called_after_s": 8.03,
+   "line": "A single run is taken as the batter guides the ball away from the bowler.",
+   "line_after_s": 13.01,
+   "text_model_ms": 1967,
+   "rephrased": false
+  },
+  {
+   "id": 15,
+   "kind": "ball",
+   "over": "4.1",
+   "outcome": "6",
+   "t_change": 1209.008,
+   "called_after_s": 1.34,
+   "line": "Een bowls a searing 128 km/h and the batter absolutely smashes it over the boundary for six!",
+   "line_after_s": 4.06,
+   "text_model_ms": 2718,
+   "rephrased": false
+  }
+ ]
+}

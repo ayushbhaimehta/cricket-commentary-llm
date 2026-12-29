@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy name="oauth-v1">
+  <DisplayName>Access tokens v1</DisplayName>
+  <Description>OAuth 2.0 client credentials: client id and secret in, signed access token (JWT, 30 minutes) out.</Description>
+</APIProxy>

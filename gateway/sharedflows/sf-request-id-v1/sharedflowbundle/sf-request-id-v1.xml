@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Gives every request one id, so a client, the gateway log and the application log can talk about the same call.
+
+  Call it first in the request PreFlow of a ProxyEndpoint. No parameters.
+
+  Reads:  request.header.X-Request-Id. Kept if it is 1 to 64 letters, digits, dots, dashes or underscores. Anything else is
+          replaced: the id is written into logs and answers, so it must not carry line breaks, markup or a page of text.
+  Sets:   gateway.request.id
+          the request header X-Request-Id to the same value, for the backend
+
+  It does not touch the response: a proxy returns the id itself, and sf-errors-v1 does so for errors.
+-->
+<SharedFlowBundle name="sf-request-id-v1">
+  <DisplayName>Request id v1</DisplayName>
+  <Description>Keeps a well-formed X-Request-Id or creates one.</Description>
+</SharedFlowBundle>

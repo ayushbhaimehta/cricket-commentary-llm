@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Apigee's own limit is 10 MB. The longest valid event is under 1 KB as plain text and about 6 KB if every character is written as
+     an escape sequence. -->
+<Javascript continueOnError="false" enabled="true" timeLimit="200" name="JS-BodySize">
+  <DisplayName>JS-BodySize</DisplayName>
+  <Properties>
+    <Property name="maxBytes">8192</Property>
+  </Properties>
+  <ResourceURL>jsc://body-size.js</ResourceURL>
+</Javascript>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Nothing of the caller goes to Gemini or the backup model except the body. The path is written out in targets/, so the caller's path
+     and query must not be added to it. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-VertexRequest">
+  <DisplayName>AM-VertexRequest</DisplayName>
+  <Remove>
+    <Headers/>
+    <QueryParams/>
+  </Remove>
+  <Set>
+    <Headers>
+      <Header name="Content-Type">application/json</Header>
+      <Header name="Accept">application/json</Header>
+    </Headers>
+  </Set>
+  <AssignVariable>
+    <Name>target.copy.pathsuffix</Name>
+    <Value>false</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>target.copy.queryparams</Name>
+    <Value>false</Value>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

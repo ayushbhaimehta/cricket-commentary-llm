@@ -1,0 +1,163 @@
+# CPU serving stack: llama.cpp model server (GGUF) + FastAPI contract API.
+#   GGUF_FILE=cricket-commentary-qwen3-4b-Q4_K_M.gguf docker compose up --build
+# API on http://localhost:8000 (POST /v1/commentary, GET /health); model server on :8081.
+services:
+  teacher:
+    profiles: [distill]
+    image: ghcr.io/ggml-org/llama.cpp:server-b12808
+    command:
+      - -m
+      - /models/gemma-4-E4B-it-Q4_0.gguf
+      - --alias
+      - gemma-4-E4B-it
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8082"
+      - --ctx-size
+      - "4096"
+      - --parallel
+      - "${TEACHER_SLOTS:-2}"
+      - --threads
+      - "${LLM_THREADS:-8}"
+      # Leave RAM for the GGUF weights during long CPU runs.
+      - --cache-ram
+      - "256"
+      - --reasoning
+      - "off"
+      - --no-webui
+    volumes:
+      - ./models:/models:ro
+    ports:
+      - "127.0.0.1:8082:8082"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8082/health"]
+      interval: 5s
+      timeout: 3s
+      start_period: 90s
+      retries: 12
+
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server-b12808   # llama.cpp build b12808 (2026-11-27), same build that wrote the GGUF
+    command:
+      - -m
+      - /models/${GGUF_FILE:-cricket-commentary-qwen3-4b-Q4_K_M.gguf}
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8081"
+      - --ctx-size
+      - "2048"        # 2 slots x 1024 tokens; a request is ~140 prompt + ~40 output tokens
+      - --parallel
+      - "2"
+      - --threads
+      - "${LLM_THREADS:-8}"   # physical cores; decode is memory-bandwidth bound
+      - --alias
+      - cricket-commentary
+    volumes:
+      - ./models:/models:ro
+    ports:
+      - "8081:8081"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8081/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 60
+
+  # Vision model for the Studio: reads the shot and how a wicket fell from each delivery's frames.
+  #   docker compose --profile vision up -d vision     (then the studio finds it at http://vision:8083)
+  vision:
+    profiles: [vision]
+    image: ghcr.io/ggml-org/llama.cpp:server-b12808
+    command:
+      - -m
+      - /models/${VISION_GGUF:-Qwen3VL-2B-Instruct-Q4_K_M.gguf}
+      - --mmproj
+      - /models/${VISION_MMPROJ:-mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf}
+      - --alias
+      - vision
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8083"
+      - --ctx-size
+      - "${VISION_CTX:-4096}"   # 5 frames x ~150 image tokens + ~150 prompt tokens fits easily
+      - --parallel
+      - "1"
+      - --threads
+      - "${VISION_THREADS:-8}"
+      - --image-max-tokens
+      - "${VISION_IMAGE_TOKENS:-256}"
+      - --reasoning
+      - "off"
+      - --no-webui
+    volumes:
+      - ./models:/models:ro
+    ports:
+      - "127.0.0.1:8083:8083"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8083/health"]
+      interval: 5s
+      timeout: 3s
+      start_period: 60s
+      retries: 24
+
+  api:
+    build: .
+    environment:
+      COMMENTARY_BACKEND: openai
+      LLM_BASE_URL: http://llm:8081/v1
+      LLM_MODEL: cricket-commentary
+      MODEL_LABEL: ${MODEL_LABEL:-cricket-commentary-qwen3-4b-q4_k_m}
+      GUARDRAIL: "on"
+      HOST: 0.0.0.0
+      PORT: "8000"
+    ports:
+      - "8000:8000"
+    depends_on:
+      llm:
+        condition: service_healthy
+
+  # A commentary dataset from a broadcast you hold the rights to, with its video and audio as separate files in
+  # data/broadcast/ (never committed). Whisper models are cached in models/hf. See docs/RUNBOOK.md §9.
+  #   docker compose --profile dataset run --rm dataset /broadcast/match.mp4 /broadcast/match.m4a --preset icc-2019 --out /broadcast/match_ds
+  dataset:
+    profiles: [dataset]
+    build:
+      context: .
+      dockerfile: Dockerfile.studio
+      args:
+        EXTRAS: studio,transcribe
+    entrypoint: ["python", "-m", "commentary.data.broadcast"]
+    environment:
+      PYTHONPATH: /app/src
+      HF_HOME: /models/hf
+    volumes:
+      - ./data/broadcast:/broadcast
+      - ./src:/app/src:ro
+      - ./models:/models
+
+  # Web studio (http://localhost:8090): upload a clip, or share a screen with a live broadcast.
+  # Reads the scoreboard with OCR, turns changes into ball events, and calls `api` for each line.
+  studio:
+    build:
+      context: .
+      dockerfile: Dockerfile.studio
+    environment:
+      COMMENTARY_API: http://api:8000
+      # used only while the `vision` service is up (docker compose --profile vision up -d vision)
+      VISION_API: ${VISION_API:-http://vision:8083}
+      VISION_BUDGET_S: ${VISION_BUDGET_S:-8}
+      # which answers go into the lines (e.g. "shot,wicket_type"); empty: shown next to each line, not used
+      VISION_FIELDS: ${VISION_FIELDS:-}
+      STUDIO_DATA: /data
+      PYTHONPATH: /app/src
+      OMP_THREAD_LIMIT: "1"   # one core for Tesseract, the rest stay with the model
+    volumes:
+      - ./data/studio:/data
+      - ./src:/app/src:ro   # code is read from the repo, so edits apply on restart without a rebuild
+    ports:
+      - "127.0.0.1:8090:8090"
+    depends_on:
+      api:
+        condition: service_started

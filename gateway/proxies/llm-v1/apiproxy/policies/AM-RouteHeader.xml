@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Who really wrote the answer: own, vertex, vertex-failover or backup-failover. Set, not added, from a variable only this proxy writes. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-RouteHeader">
+  <DisplayName>AM-RouteHeader</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="X-LLM-Route">{llm.route}</Header>
+    </Headers>
+  </Set>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</AssignMessage>

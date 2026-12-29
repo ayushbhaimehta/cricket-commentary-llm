@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Turns every fault into the error shape and status table of gateway/DESIGN.md:
+
+      {"error": {"code": "...", "message": "...", "request_id": "..."}}
+
+  HOW TO CALL IT
+  As the last step of a DefaultFaultRule with AlwaysEnforce = true, in the ProxyEndpoint AND in every TargetEndpoint: Apigee looks
+  for fault rules only in the endpoint where the error happened. No FaultRules next to it are needed.
+
+  YOUR OWN ERROR
+  A RaiseFault policy sets the variable gateway.error.code (FaultResponse / AssignVariable) to a code of the design. Status,
+  message and headers come from here; each code has exactly one status, so a status cannot be passed. Without that variable the
+  fault is recognised by fault.name and error.status.code.
+
+      gateway.error.code              one of the codes in resources/jsc/errors.js; an unknown one becomes upstream_error
+      gateway.error.message           optional, replaces the standard message. Goes to the client, so no internal names in it,
+                                      and nothing copied from a backend
+      gateway.error.retry_after       optional, whole seconds, for a 429
+      gateway.error.allow             for a 405: the methods that do work, for the Allow header
+      gateway.error.www_authenticate  optional, for a 401: replaces the standard WWW-Authenticate header
+      gateway.error.fault             optional, a short reason for the log only; without it the log gets Apigee's fault.name
+
+  THE OTHER SHAPE, for a token endpoint only
+  Set the variable gateway.error.shape to "oauth" at the start of the flow that gives out tokens. Its errors then have the body of
+  RFC 6749 section 5.2, which OAuth libraries read. Status, headers and log do not change; the request id is in X-Request-Id.
+
+      {"error": "invalid_client", "error_description": "..."}
+
+      invalid_client            every 401
+      invalid_request           every other 4xx, unless the RaiseFault also sets gateway.error.oauth_error, for example to
+                                unsupported_grant_type or invalid_scope
+      temporarily_unavailable   429 and 503
+      server_error              502 and 504
+
+  PARAMETERS of the FlowCallout, all optional
+      auth_kind             what a 401 is about: "token" (default), "client" or "api_key". Several fault names, such as
+                            DeveloperStatusNotActive, come from both the token check and the API key check
+      request_quota_policy  name of the Quota policy, default Q-Requests
+      token_quota_policy    name of the LLMTokenQuota policy that enforces, default LTQ-Enforce
+                            Both only to find ratelimit.NAME.expiry.time for Retry-After. That variable is not valid for
+                            type="rollingwindow", so do not use that type
+
+  READS   gateway.request.id (sf-request-id-v1), fault.name, fault.reason, error.status.code, and the variables above
+
+  SETS    the status, headers and body of the error answer. All headers that were on it before are dropped: with a backend error
+          they are the backend's.
+          For sf-log-v1: gateway.error.code, gateway.error.status, gateway.error.fault and
+          gateway.error.backend_status (only if the backend answered with an error)
+
+  WHAT A BACKEND'S ERROR BECOMES
+      400, 413, 422       400 invalid_request         the caller's data did not please the backend
+      other 4xx           502 upstream_error          e.g. 401 from Cloud Run: our sign-in is wrong, not the caller's
+      429, 503            503 upstream_unavailable    the backend is full, the caller is within its own limits
+      504, no answer      504 upstream_timeout
+      other 5xx           502 upstream_error
+  A fault inside the gateway itself (a missing key value map entry, a script error) also becomes 502 upstream_error, because the
+  design has no code for it. The fault name in the log tells the two apart.
+-->
+<SharedFlowBundle name="sf-errors-v1">
+  <DisplayName>Errors v1</DisplayName>
+  <Description>One error shape for every fault, with Retry-After on every 429.</Description>
+</SharedFlowBundle>

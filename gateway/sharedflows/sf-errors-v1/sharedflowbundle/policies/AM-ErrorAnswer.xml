@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- No AssignTo: in the error flow the policy then works on the error message, which is what the client gets.
+     Remove comes first: after a backend error the headers are the backend's own. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-ErrorAnswer">
+  <DisplayName>AM-ErrorAnswer</DisplayName>
+  <Remove>
+    <Headers/>
+  </Remove>
+  <Set>
+    <Headers>
+      <Header name="X-Request-Id">{firstnonnull(gateway.request.id,messageid)}</Header>
+      <Header name="Cache-Control">no-store</Header>
+    </Headers>
+    <Payload contentType="application/json">{"error":{"code":"{gateway.error.code:upstream_error}","message":"{escapeJSON(gateway.error.message)}","request_id":"{firstnonnull(gateway.request.id,messageid)}"}}</Payload>
+    <StatusCode>{gateway.error.status:502}</StatusCode>
+  </Set>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The fields of RFC 6749 section 5.1 and nothing else. createNew: without a target there is no response yet. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-TokenAnswer">
+  <DisplayName>AM-TokenAnswer</DisplayName>
+  <AssignTo createNew="true" transport="http" type="response"/>
+  <Set>
+    <Headers>
+      <Header name="Cache-Control">no-store</Header>
+      <Header name="Pragma">no-cache</Header>
+      <Header name="X-Request-Id">{gateway.request.id}</Header>
+    </Headers>
+    <Payload contentType="application/json">{"access_token":"{private.commentary_token}","token_type":"Bearer","expires_in":{oauthv2accesstoken.OA-GenerateToken.expires_in:1800},"scope":"{oauthv2accesstoken.OA-GenerateToken.scope}"}</Payload>
+    <StatusCode>200</StatusCode>
+  </Set>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

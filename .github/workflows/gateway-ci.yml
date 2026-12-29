@@ -1,0 +1,191 @@
+# Checks the API gateway without any cloud: no secrets, no sign-in, nothing is deployed.
+name: gateway-ci
+
+on:
+  push:
+    paths: &paths
+      - "gateway/**"
+      - "infra/**"
+      - "src/commentary/serve/**"
+      - "src/commentary/schema.py" # the OpenAPI file is made from it
+      - "scripts/export_openapi.py"
+      - "tests/test_api.py"
+      - "tests/test_openapi_export.py"
+      - "pyproject.toml"
+      - ".github/workflows/gateway-*.yml"
+  pull_request:
+    paths: *paths
+  # gateway-deploy.yml runs the same checks before it deploys.
+  workflow_call:
+
+permissions:
+  contents: read
+
+# github.workflow is the caller's name inside a deployment, so a push cannot cancel the checks of a running deployment.
+concurrency:
+  group: gateway-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  PYTHON_VERSION: "3.13"
+
+jobs:
+  bundles:
+    name: Bundles, scripts and workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      ACTIONLINT_VERSION: 1.7.12
+      ACTIONLINT_SHA256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: gateway/tools/requirements.txt
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+      - run: pip install -r gateway/tools/requirements.txt
+      - name: Check the bundles
+        run: python gateway/tools/build.py check
+      - name: Pack them twice and compare
+        run: |
+          python gateway/tools/build.py bundle --out build/one --server https://api.example.com
+          python gateway/tools/build.py bundle --out build/two --server https://api.example.com
+          diff -r build/one build/two
+      - name: Test the proxies' JavaScript
+        run: node --test gateway/tests/js/*js # .js and .mjs
+      - name: Test the build and deploy scripts
+        run: python -m pytest gateway/tests/test_tools.py gateway/tests/test_helpers.py gateway/tests/test_cloud_tools.py gateway/tests/test_trial_project.py
+      - name: Shellcheck
+        run: shellcheck --severity=warning gateway/tools/deploy.sh gateway/tools/lint.sh
+      - name: Actionlint
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/actionlint.tar.gz" \
+            "https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}/actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz"
+          echo "$ACTIONLINT_SHA256  $RUNNER_TEMP/actionlint.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/actionlint.tar.gz" -C "$RUNNER_TEMP" actionlint
+          "$RUNNER_TEMP/actionlint" -color .github/workflows/gateway-ci.yml .github/workflows/gateway-deploy.yml
+
+  apigeelint:
+    name: Apigeelint
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      APIGEELINT_VERSION: 2.85.1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: gateway/tools/requirements-deploy.txt
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.npm
+          key: npm-apigeelint-${{ env.APIGEELINT_VERSION }}-${{ runner.os }}
+      # The file of the deploy job, so that a wrong hash is found here and not there.
+      - run: |
+          pip install --require-hashes --only-binary=:all: --no-deps -r gateway/tools/requirements-deploy.txt
+      - run: npm install --global --ignore-scripts "apigeelint@$APIGEELINT_VERSION"
+      - run: python gateway/tools/build.py bundle --out build/bundles --server https://api.example.com
+      - run: bash gateway/tools/lint.sh build/bundles
+
+  api:
+    name: Commentary API and its OpenAPI file
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e ".[dev,mcp]"
+      - name: The committed OpenAPI file is the one the app describes
+        run: python scripts/export_openapi.py --check
+      - run: python -m pytest tests/test_api.py tests/test_openapi_export.py gateway/tests/test_local_mcp.py
+      - name: The bundles get the same OpenAPI file as the exporter makes
+        run: python -m pytest gateway/tests/test_tools.py -k openapi
+
+  emulator:
+    name: Gateway in the Apigee emulator
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      APIGEE_EMULATOR_IMAGE: gcr.io/apigee-release/hybrid/apigee-emulator:2.0.4
+      APIGEE_EMULATOR_DIGEST: sha256:42bbf1f1f66e78d0afb97e8eb0cbb4966053f2ea1a62bc0758bcb5766bc36993
+      GATEWAY_WORKSPACE: build/local
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: gateway/tools/requirements.txt
+      - run: pip install -r gateway/tools/requirements.txt
+      # The image is not cached: restoring some gigabytes takes as long as pulling them. The digest keeps the tag from moving.
+      - name: Get the emulator
+        run: |
+          docker pull --quiet "${APIGEE_EMULATOR_IMAGE%:*}@$APIGEE_EMULATOR_DIGEST"
+          docker tag "${APIGEE_EMULATOR_IMAGE%:*}@$APIGEE_EMULATOR_DIGEST" "$APIGEE_EMULATOR_IMAGE"
+      - name: Make the local copy of the bundles
+        run: |
+          python gateway/tools/build.py local --out "$GATEWAY_WORKSPACE" | tee changes.txt
+          { echo '```'; cat changes.txt; echo '```'; } >>"$GITHUB_STEP_SUMMARY"
+      - run: python gateway/tests/emulator.py start
+      - run: python -m pytest gateway/tests --ignore=gateway/tests/test_tools.py --ignore=gateway/tests/test_cloud_tools.py --emulator=require
+      # Resetting the emulator does not clear the cached backup selection.
+      - name: Exercise the trial products with a fresh emulator
+        run: |
+          python gateway/tests/emulator.py stop
+          python gateway/tools/build.py local --own-backup --out "$GATEWAY_WORKSPACE"
+          python gateway/tests/emulator.py start
+          python -m pytest gateway/tests/test_own_backup.py --emulator=require --backup=own
+      - name: Emulator log
+        if: failure()
+        run: python gateway/tests/emulator.py logs
+      - name: Stop the emulator
+        if: always()
+        run: python gateway/tests/emulator.py stop
+
+  terraform:
+    name: Terraform
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: infra/terraform
+    env:
+      TF_IN_AUTOMATION: "true"
+      TF_PLUGIN_CACHE_DIR: ${{ github.workspace }}/.terraform-plugins
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
+        with:
+          terraform_version: 1.17.3
+          terraform_wrapper: false
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .terraform-plugins
+          key: terraform-${{ runner.os }}-${{ hashFiles('infra/terraform/versions.tf', 'infra/terraform/.terraform.lock.hcl') }}
+      - run: terraform fmt -check -recursive -diff
+      - run: mkdir -p "$TF_PLUGIN_CACHE_DIR" && terraform init -backend=false -input=false -lockfile=readonly
+      - run: terraform validate
+      - run: terraform test

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The backup when it is a second model of our own and not Gemini, see KVM-GatewayConfig. Only failovers arrive here: nobody can ask
+     for this model by name. The same steps as for Gemini, but another sign-in, another path and no thinking to switch off. -->
+<TargetEndpoint name="backup">
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>AM-VertexRequest</Name>
+      </Step>
+      <Step>
+        <Name>JS-BackupRequest</Name>
+      </Step>
+    </Request>
+    <Response>
+      <Step>
+        <Name>JS-ReadVertexAnswer</Name>
+      </Step>
+      <Step>
+        <Name>RF-Refuse</Name>
+        <Condition>gateway.error.code != null</Condition>
+      </Step>
+    </Response>
+  </PreFlow>
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPTargetConnection>
+    <Authentication>
+      <GoogleIDToken>
+        <Audience ref="config.backup_llm_audience"/>
+      </GoogleIDToken>
+    </Authentication>
+    <!-- Slower than Gemini, so it gets more time: 20 s when the own model fails at once. After a timeout of the own model the
+         api.timeout in proxies/default.xml leaves it about 11 s. -->
+    <Properties>
+      <Property name="connect.timeout.millis">3000</Property>
+      <Property name="io.timeout.millis">20000</Property>
+    </Properties>
+    <LoadBalancer>
+      <Server name="backup-llm"/>
+      <RetryEnabled>false</RetryEnabled>
+    </LoadBalancer>
+    <Path>/v1/chat/completions</Path>
+  </HTTPTargetConnection>
+</TargetEndpoint>

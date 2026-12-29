@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Writes one Cloud Logging entry per request: who called, what happened, how long it took, how many tokens. Metadata only: never a
+  prompt, a commentary line, a player's name, a header, a query string, a path chosen by the client, a token or a key.
+
+  HOW TO CALL IT
+  As a step in the PostClientFlow of the ProxyEndpoint. That flow runs after the answer has left, for good answers and for errors, so
+  one call covers both and costs the client no time. Apigee allows only MessageLogging and ServiceCallout there, also inside a
+  shared flow, so this one must never get another kind of policy. No parameters.
+
+  READS   all optional; a missing name becomes an empty text, a missing number 0. Names go into JSON as they are, so they must not
+          contain quotes, backslashes or line breaks
+      gateway.request.id                                       from sf-request-id-v1
+      gateway.error.code, .fault, .backend_status              from sf-errors-v1
+      gateway.log.operation     short fixed name of the operation, e.g. "lines"
+      gateway.log.app           name of the calling app. Default: developer.app.name, which a token check sets by itself. After an
+                                API key check copy verifyapikey.POLICY.developer.app.name into it
+      gateway.log.product       the same with apiproduct.name
+      gateway.log.model         the model that wrote the answer
+      gateway.log.route         own, vertex or vertex-failover
+      gateway.log.prompt_tokens, gateway.log.completion_tokens, gateway.log.total_tokens    whole numbers, written as numbers: any
+                                other text would make the entry invalid JSON, and Apigee would drop it
+
+  Never copy the client id into one of these: for Apigee the client id and the API key are the same string.
+
+  WHERE   log "apigee-gateway" of the project of the Apigee organisation (both have the same name). The service account the shared
+          flow is deployed with needs roles/logging.logWriter.
+  Times are milliseconds since 1970. Total time = client_end_ms - client_start_ms, backend time = target_end_ms - target_start_ms.
+-->
+<SharedFlowBundle name="sf-log-v1">
+  <DisplayName>Log v1</DisplayName>
+  <Description>One Cloud Logging entry per request, metadata only.</Description>
+</SharedFlowBundle>

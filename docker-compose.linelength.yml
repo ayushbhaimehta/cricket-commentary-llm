@@ -1,0 +1,16 @@
+# Line and length in the Studio, from the sibling cricket-vision repo (shown next to the lines only).
+#   docker compose -f docker-compose.yml -f docker-compose.linelength.yml up -d --build --no-deps studio
+# (--no-deps leaves the running model and API alone)
+# Needs ../cricket-vision (or CRICVISION_DIR) with one calibration per camera end in data/real/calib. Those files
+# hold a frame of the broadcast, so they stay local and are never committed. Live, the page sends ~25 frames a
+# second while this is on (4 without it).
+services:
+  studio:
+    environment:
+      PYTHONPATH: /app/src:/opt/cricvision/src
+      LINE_CALIBS: ${LINE_CALIBS:-/calib/aus_over18.json,/calib/aus_over19.json}
+      BATTER_HAND: ${BATTER_HAND:-R}
+      CRICVISION_WORKERS: ${CRICVISION_WORKERS:-6}   # leaves cores for the commentary model
+    volumes:
+      - ${CRICVISION_DIR:-../cricket-vision}/src:/opt/cricvision/src:ro
+      - ${CRICVISION_DIR:-../cricket-vision}/data/real/calib:/calib:ro

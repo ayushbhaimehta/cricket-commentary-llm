@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<RaiseFault continueOnError="false" enabled="true" name="RF-NotJson">
+  <DisplayName>RF-NotJson</DisplayName>
+  <FaultResponse>
+    <AssignVariable>
+      <Name>gateway.error.code</Name>
+      <Value>invalid_request</Value>
+    </AssignVariable>
+    <AssignVariable>
+      <Name>gateway.error.message</Name>
+      <Value>Send the ball as JSON, with the header Content-Type: application/json.</Value>
+    </AssignVariable>
+    <Set>
+      <StatusCode>400</StatusCode>
+    </Set>
+  </FaultResponse>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</RaiseFault>

@@ -1,0 +1,467 @@
+# Technical lines, in the order a live text feed uses: length, line, stroke, direction, result. "== group | results" opens a group; one line each.
+# {D} the delivery (full outside off)   {B} the same as a thing (a full ball outside off)   {P} where it went (towards cover)
+# {V} {Vs} {Vd} the stroke as a verb (drive, drives, driven)   {S} as a thing (a drive)   {N} its name (drive)   {F} its full name (a cover drive)
+# [ ... ] is left out when its slot is not known. "@full" needs a full ball. A line claims nothing beyond its group and slots. No jokes, no filler, no word of doubt.
+== stroke | 0
+[{D}, ]{bat} {Vs}[ {P}]. No run.
+[{D}, ]{Vd}[ {P}] by {bat}. No run.
+[{D}. ]{bat} {Vs}[ {P}], no run.
+[{D}, ]and {bat} {Vs}[ {P}]. No run.
+{bat} {Vs} {B}[ {P}]. No run.
+[{D}, ]{bat} {Vs}[ {P}] but there's no run.
+[{D}, ]{Vd}[ {P}]. No run.
+[{D} to {bat}, ]{Vd}[ {P}]. No run.
+[{D}, ]{bat} {Vs}[ {P}].
+== stroke | 1
+[{D}, ]{bat} {Vs}[ {P}] for one.
+[{D}, ]{bat} {Vs}[ {P}] for a single.
+[{D}, ]and {bat} {Vs}[ {P}] for one.
+[{D}. ]{bat} {Vs}[ {P}] and takes one.
+{bat} {Vs} {B}[ {P}] for one.
+[{D}, ]{Vd}[ {P}] by {bat} for a single.
+[{D}, ]and {bat} {Vs} a single[ {P}].
+[{D} to {bat}, ]{Vd}[ {P}] for one.
+[{D}, ]{Vd}[ {P}] for a single.
+[{D}, ]{bat} {Vs}[ {P}], and they run one.
+[{D}, ]{bat} takes a single[ {P}] with the {N}.
+== stroke | 2,3
+[{D}, ]{bat} {Vs}[ {P}] for {runs}.
+[{D}, ]and {bat} {Vs}[ {P}] for {runs}.
+{bat} {Vs} {B}[ {P}] for {runs}.
+[{D}. ]{bat} {Vs}[ {P}], and they run {runs}.
+[{D}, ]{Vd}[ {P}] for {runs}.
+[{D}, ]{bat} takes {runs}[ {P}] with the {N}.
+== stroke | 4
+[{D}, ]{bat} {Vs}[ {P}] for four.
+[{D}, ]and {bat} {Vs}[ {P}] for four.
+{bat} {Vs} {B}[ {P}] for four.
+[{D}. ]{bat} {Vs}[ {P}], and that's four.
+Four! {bat} {Vs} {B}[ {P}].
+[{D}, ]{Vd}[ {P}] for four.
+[{D}, ]{bat} gets four[ {P}] with the {N}.
+[{D}, ]and {bat} {Vs}[ {P}]. Four runs.
+[{D} to {bat}, ]{Vd}[ {P}] for four.
+== stroke | 6
+[{D}, ]{bat} {Vs}[ {P}] for six!
+Six! {bat} {Vs} {B}[ {P}].
+[{D}, ]and {bat} {Vs}[ {P}] for six!
+[{D}, ]{Vd}[ {P}] for six!
+{bat} {Vs} {B}[ {P}] for six!
+== defend | 0
+[{D}, ]{bat} defends[ {P}].
+[{D}, ]and {bat} defends[ {P}].
+[{D}, ]defended[ {P}] by {bat}.
+[{D}, ]{bat} blocks it[ {P}].
+[{D}, ]blocked[ {P}].
+[{D}, ]defended[ {P}].
+{bat} defends {B}[ {P}].
+[{D}. ]{bat} defends[ {P}], no run.
+{bat} blocks {B}[ {P}].
+[{D}, ]and {bat} keeps it out.
+[{D} to {bat}, ]defended[ {P}].
+== leave | 0
+[{D}, ]{bat} leaves it.
+[{D}, ]left alone by {bat}.
+[{D}, ]left alone.
+[{D}, ]{bat} lets it go.
+{bat} leaves {B}.
+[{D}, ]{bat} shoulders arms.
+[{D}, ]and {bat} leaves it alone.
+[{D}, ]{bat} offers no shot.
+[{D} to {bat}, ]left alone.
+== soft | 0
+[{D}, ]{bat} plays a defensive shot[ {P}]. No run.
+[{D}, ]a defensive shot from {bat}[ {P}]. No run.
+{bat} plays {B} defensively[ {P}]. No run.
+[{D}, ]played defensively[ {P}] by {bat}. No run.
+[{D}, ]and {bat} plays it defensively[ {P}]. No run.
+[{D} to {bat}, ]played defensively[ {P}]. No run.
+[{D}, ]a defensive shot[ {P}]. No run.
+== soft | 1
+[{D}, ]{bat} plays it defensively[ {P}] for one.
+[{D}, ]played defensively[ {P}] for one.
+[{D}, ]a defensive shot from {bat}[ {P}], and they take one.
+== soft | 2,3
+[{D}, ]{bat} plays it defensively[ {P}] and they get {runs}.
+== straight bat | 0
+[{D}, ]{bat} plays it[ {P}] with a straight bat.
+[{D}, ]and {bat} plays it[ {P}] with a straight bat. No run.
+[{D}, ]straight bat from {bat}[, {P}]. No run.
+{bat} plays {B}[ {P}] with a straight bat.
+[{D}, ]played[ {P}] with a straight bat. No run.
+== straight bat | 1
+[{D}, ]{bat} plays it[ {P}] with a straight bat for one.
+[{D}, ]and {bat} takes one[ {P}] with a straight bat.
+[{D}, ]played[ {P}] with a straight bat for one.
+== straight bat | 2,3
+[{D}, ]played with a straight bat[ {P}] by {bat} for {runs}.
+[{D}, ]{bat} plays it[ {P}] with a straight bat for {runs}.
+== straight bat | 4
+[{D}, ]played with a straight bat[ {P}] by {bat} for four.
+[{D}, ]{bat} plays it[ {P}] with a straight bat, and it's four.
+== push or drive | 0
+[{D}, ]{bat} strokes it[ {P}]. No run.
+[{D}, ]and {bat} strokes it[ {P}]. No run.
+{bat} strokes {B}[ {P}]. No run.
+[{D}, ]pushed or driven[ {P}] by {bat}. No run.
+[{D}, ]stroked[ {P}]. No run.
+== push or drive | 1
+[{D}, ]stroked[ {P}] for one.
+[{D}, ]{bat} strokes it[ {P}] for one.
+[{D}, ]and {bat} strokes it[ {P}] for a single.
+{bat} strokes {B}[ {P}] for one.
+[{D}, ]pushed or driven[ {P}] by {bat} for one.
+== push or drive | 2,3
+[{D}, ]{bat} strokes it[ {P}] for {runs}.
+[{D}, ]stroked[ {P}] by {bat} for {runs}.
+== push or drive | 4
+[{D}, ]{bat} strokes it[ {P}] for four.
+[{D}, ]stroked[ {P}] by {bat} for four.
+== none | 0
+[{D}, ]{bat} plays it {P}. No run.
+[{D}, ]and {bat} plays it {P}. No run.
+{bat} plays {B} {P}. No run.
+[{D}, ]played {P} by {bat}. No run.
+{D} to {bat}, no run.
+{D} from {bowl}, no run.
+{D}. No run.
+[{D} to {bat}, ]played {P}. No run.
+[{D}, ]played {P}. No run.
+== none | 1
+[{D}, ]{bat} plays it {P} for one.
+[{D}, ]and {bat} takes one {P}.
+{bat} plays {B} {P} for one.
+[{D}, ]{bat} plays it {P} for a single.
+{D}, and {bat} takes one.
+{D} to {bat}, one run.
+[{D}, ]played {P} for one.
+{D}, one run.
+== none | 2,3
+[{D}, ]played {P} for {runs}.
+{D}, and they run {runs}.
+[{D}, ]played {P} by {bat} for {runs}.
+[{D}, ]{bat} plays it {P} for {runs}.
+{bat} plays {B} {P} for {runs}.
+{D}, and {bat} takes {runs}.
+[{D}, ]hit {P} by {bat}, and they run {runs}.
+== none | 4
+[{D}, ]{bat} hits it {P} for four.
+[{D}, ]and {bat} hits it {P} for four.
+{bat} hits {B} {P} for four.
+{D}, and {bat} hits it for four.
+Four! {bat} hits {B} {P}.
+[{D}, ]hit {P} for four.
+{D}, hit for four.
+== none | 6
+[{D}, ]hit {P} for six!
+{D}, and it goes for six!
+[{D}, ]{bat} hits it {P} for six!
+Six! {bat} hits {B} {P}.
+[{D}, ]hit {P} by {bat} for six!
+{D}, and {bat} hits it for six!
+Six to {bat}, {P}.
+== bare | 0
+No run.
+{bowl} to {bat}, no run.
+No run.
+No run to {bat}.
+== bare | 1
+One run.
+A single to {bat}.
+{bat} takes one.
+One run to {bat}.
+{bowl} to {bat}, one run.
+They take a single.
+== bare | 2,3
+{runs} runs to {bat}.
+They run {runs}.
+{bowl} to {bat}, {runs} runs.
+{bat} takes {runs}.
+== bare | 4
+Four runs.
+Four runs to {bat}.
+Four! {bat} finds the boundary.
+{bat} hits {bowl} for four.
+{bowl} to {bat}, four runs.
+A boundary for {bat}.
+== bare | 6
+Six runs!
+Six runs to {bat}!
+Six! {bat} clears the boundary.
+{bat} hits {bowl} for six!
+{bowl} to {bat}, six runs.
+== missed | 0
+[{D}, ]{bat} plays and misses.
+[{D}, ]and {bat} is beaten.
+[{D}, ]past {bat}'s bat.
+{bowl} beats {bat} with {B}.
+{bat} plays at {B} and misses.
+[{D}, ]beaten! No run.
+== shotmissed | 0
+[{D}, ]{bat} goes for the {N} and misses.
+[{D}, ]{bat} misses with the {N}.
+{bat} tries to {V} {B} and misses.
+{bowl} beats {bat}, who goes for the {N}.
+[{D}, ]beaten on the {N}. No run.
+== false | 0
+[{D}, ]{bat} is not in control of the stroke. No run.
+[{D}, ]a false shot from {bat}[ {P}]. No run.
+[{D}, ]and {bat} isn't in control of it. No run.
+[{D}, ]a false shot[ {P}]. No run.
+== false | 1,2,3
+[{D}, ]a false shot from {bat}[, {P}], for {runs}.
+[{D}, ]{bat} isn't in control but gets {runs}[ {P}].
+== false | 4
+[{D}, ]a false shot from {bat}[, {P}], but it goes for four.
+[{D}, ]{bat} isn't in control, but it's four[ {P}].
+== falseshot | 0
+[{D}, ]{bat} {Vs}[ {P}], not in control. No run.
+[{D}, ]{bat} goes for the {N} and isn't in control. No run.
+[{D}, ]a false shot, going for the {N}. No run.
+== falseshot | 1,2,3
+[{D}, ]{bat} {Vs}[ {P}], not in control, for {runs}.
+[{D}, ]{bat} goes for the {N}, isn't in control, and gets {runs}[ {P}].
+[{D}, ]a false shot, going for the {N}, for {runs}.
+== falseshot | 4
+[{D}, ]{bat} {Vs}[ {P}], not in control, but it goes for four.
+[{D}, ]{bat} goes for the {N}, isn't in control, and still gets four[ {P}].
+[{D}, ]a false shot, going for the {N}, but it goes for four.
+== attackshot | 0
+[{D}, ]{bat} attacks with the {N}[, {P}]. No run.
+[{D}, ]{bat} looks to attack and {Vs}[ {P}]. No run.
+== attackshot | 1,2,3
+[{D}, ]{bat} attacks with the {N}[, {P}], for {runs}.
+[{D}, ]{bat} looks to attack and {Vs}[ {P}] for {runs}.
+== again | 0
+[{D}, ]{bat} {Vs} again[, {P}]. No run.
+[{D}, ]another {N} from {bat}[ {P}]. No run.
+[{D}, ]{Vd} again by {bat}[, {P}]. No run.
+[{D}, ]another {N}[ {P}]. No run.
+== again | 1
+[{D}, ]{bat} {Vs} again[, {P}], for one.
+[{D}, ]another {N} from {bat}[ {P}] for one.
+[{D}, ]{Vd} again by {bat}[, {P}], for a single.
+== again | 2,3
+[{D}, ]{bat} {Vs} again[, {P}], for {runs}.
+[{D}, ]another {N} from {bat}[ {P}] for {runs}.
+== again | 4
+[{D}, ]{bat} {Vs} again[, {P}], for four.
+[{D}, ]another {N} from {bat}[ {P}] for four.
+[{D}, ]{Vd} again by {bat}[, {P}], for four.
+== again | 6
+[{D}, ]{bat} {Vs} again[, {P}], for six!
+[{D}, ]another {N} from {bat}[ {P}] for six!
+== wide | wide
+Wide from {bowl}.
+Wide.
+Wide, one extra to {team}.
+{bowl} bowls a wide.
+== wides | wides
+{runs} wides.
+{runs} wides from {bowl}.
+== noball | noball
+No-ball from {bowl}.
+No-ball, one extra to {team}.
+== noballrun | noballrun
+No-ball from {bowl}, and runs off the bat: {runs} in all.
+No-ball, and {bat} scores off it. {runs} in all.
+== bye | bye
+One bye.
+A bye to {team}.
+== byes | byes
+{runs} byes.
+{runs} byes to {team}.
+== legbye | legbye
+One leg bye.
+A leg bye to {team}.
+Leg bye, one run.
+== legbyes | legbyes
+{runs} leg byes.
+{runs} leg byes to {team}.
+== unbatted | unbatted
+{runs} in extras, nothing off the bat.
+Extras, {runs} in all, none off the bat.
+== extra | extra
+An extra to {team}.
+{runs} in extras to {team}.
+== bowled | wicket
+[{D}, ]and {bat} is bowled by {bowl} for {out_runs}!
+Bowled! {bowl} gets {bat} for {out_runs} with {B}.
+Bowled! {bat} is out to {bowl} for {out_runs}.
+[{D}, ]{bat} goes for the {N} and is bowled by {bowl} for {out_runs}.
+Bowled! {bat} goes for the {N} and is out for {out_runs}.
+{bat} is bowled for {out_runs} by {B} from {bowl}.
+== caught | wicket
+[{D}, ]and {bat} is caught off {bowl} for {out_runs}!
+Caught! {bat} is out to {bowl} for {out_runs}.
+[{D}, ]{bat} goes for the {N} and is caught off {bowl} for {out_runs}.
+[{D}, ]{bat} plays the {N} and is caught for {out_runs}. {bowl} has the wicket.
+{bat} is caught for {out_runs} off {B} from {bowl}.
+Caught! {bat} goes for the {N} off {bowl} and is out for {out_runs}.
+== caught_bowled | wicket
+[{D}, ]and {bat} is caught and bowled by {bowl} for {out_runs}!
+Caught and bowled! {bowl} gets {bat} for {out_runs}.
+[{D}, ]{bat} goes for the {N} and is caught and bowled by {bowl} for {out_runs}.
+== lbw | wicket
+[{D}, ]and {bat} is lbw to {bowl} for {out_runs}!
+Lbw! {bowl} gets {bat} for {out_runs} with {B}.
+Lbw! {bat} is out to {bowl} for {out_runs}.
+[{D}, ]{bat} goes for the {N} and is lbw to {bowl} for {out_runs}.
+== stumped | wicket
+[{D}, ]and {bat} is stumped off {bowl} for {out_runs}!
+Stumped! {bat} is out to {bowl} for {out_runs}.
+[{D}, ]{bat} goes for the {N} and is stumped off {bowl} for {out_runs}.
+== run_out | wicket
+Run out! {bat} goes for {out_runs}.
+{bat} is run out for {out_runs}.
+# the board does not say how a batter got out, so the bowler gets no credit: it may be a run out
+== out | wicket
+[{D}, ]and {bat} is out for {out_runs}!
+Wicket! {bat} goes for {out_runs}.
+Wicket! {bat} is out for {out_runs}.
+[{D}, ]{bat} goes for the {N} and is out for {out_runs}.
+{bat} is out for {out_runs}.
+== noname | wicket
+Wicket!
+That's a wicket!
+[{D}, ]and it is a wicket!
+[{D}, ]and it brings a wicket!
+# nobody knows which batter is out, but the stroke was seen; true whether they hit it or missed it
+== nonameshot | wicket
+[{D}, ]the batter goes for the {N}, and it is a wicket!
+[{D}, ]the batter goes for the {N} and a wicket falls!
+Wicket! [{D}, ]and the batter went for the {N}.
+== tag bat_mark 50 | *
+Fifty for {bat}, off {bat_balls} balls.
+That's fifty for {bat}, from {bat_balls} balls.
+Fifty for {bat}.
+== tag bat_mark 100 | *
+A hundred for {bat}, off {bat_balls} balls!
+That's a hundred for {bat}, from {bat_balls} balls!
+A hundred for {bat}!
+== tag free_hit | *
+That was the free hit.
+== tag nineties | *
+{bat} moves to {bat_runs}.
+== tag stand_mark | *
+The partnership passes {stand}.
+{stand} up for this pair.
+== tag team_mark | *
+{team_mark} up for {team}.
+{team} reach {team_mark}.
+== tag last_ball | *
+{over_runs} off the over, {team} {score}.
+== tag maiden | *
+Maiden over, {team} {score}.
+== tag change new | *
+{bowl} comes into the attack.
+{bowl} to bowl.
+== tag change back | *
+{bowl} is back in the attack.
+{bowl} returns.
+== tag short_of 100 | *
+{bat} falls {short} short of a hundred.
+== tag short_of 50 | *
+{bat} falls {short} short of a fifty.
+== tag stand | *
+It ends a partnership of {stand}.
+The stand ends at {stand}.
+== tag bowler_wickets 2 | *
+A second wicket for {bowl}.
+== tag bowler_wickets 3 | *
+A third wicket for {bowl}.
+== tag bowler_wickets 4 | *
+A fourth wicket for {bowl}.
+== tag bowler_wickets 5 | *
+Five wickets for {bowl}!
+== tag score | *
+{team} are {score}.
+{team} {score}.
+== ran4 | ran4
+Four runs, all run, to {bat}.
+Four runs, all of them run.
+[{D}, ]and {bat} gets four, all run[ {P}].
+== ran6 | ran6
+Six runs, but not over the rope.
+Six runs to {bat}, not over the rope.
+== tag maidenw | *
+Wicket maiden from {bowl}, {team} {score}.
+== named | 0
+[{D}, ]{bat} plays {F}. No run.
+[{D}, ]and {bat} plays {F}. No run.
+[{D}, ]{F} from {bat}. No run.
+{bat} plays {F} off {B}. No run.
+[{D}, ]{F} from {bat} but there's no run.
+[{D}, ]{F}. No run.
+== named | 1
+[{D}, ]{F} from {bat} for one.
+[{D}, ]{bat} plays {F} for a single.
+[{D}, ]and {bat} takes one with {F}.
+{bat} plays {F} off {B} for one.
+[{D}, ]and {bat} plays {F} for one.
+[{D}, ]{F} for one.
+== named | 2,3
+[{D}, ]{F} from {bat} for {runs}.
+[{D}, ]{bat} plays {F} for {runs}.
+[{D}, ]and {bat} takes {runs} with {F}.
+{bat} plays {F} off {B} for {runs}.
+[{D}, ]{F} for {runs}.
+== named | 4
+[{D}, ]{F} from {bat} for four.
+[{D}, ]{bat} plays {F} for four.
+[{D}, ]and {bat} gets four with {F}.
+Four! {bat} plays {F} off {B}.
+{bat} plays {F} off {B} for four.
+[{D}, ]and {bat} hits {F} for four.
+[{D}, ]{F} for four.
+== named | 6
+[{D}, ]{bat} hits {F} for six!
+[{D}, ]and {bat} hits {F} for six!
+Six! {bat} hits {F} off {B}.
+[{D}, ]{F} for six!
+== defend | 1
+[{D}, ]{bat} defends[ {P}] for one.
+[{D}, ]and {bat} defends[ {P}] for a single.
+[{D}, ]defended[ {P}] by {bat} for one.
+[{D}, ]a defensive shot from {bat}[ {P}], and they take one.
+[{D}, ]defended[ {P}] for a single.
+== defend | 2,3
+[{D}, ]{bat} defends[ {P}] and they run {runs}.
+[{D}, ]defended[ {P}] for {runs}.
+== edge | 0
+[{D}, ]{bat} edges it[ {P}]. No run.
+[{D}, ]edged by {bat}[ {P}]. No run.
+[{D}, ]edged[ {P}]. No run.
+{bat} edges {B}[ {P}]. No run.
+== edge | 1,2,3
+[{D}, ]{bat} edges it[ {P}] for {runs}.
+[{D}, ]edged by {bat}[ {P}] for {runs}.
+[{D}, ]edged[ {P}] for {runs}.
+== edge | 4
+[{D}, ]{bat} edges it[ {P}] for four.
+[{D}, ]edged by {bat}[ {P}] for four.
+[{D}, ]edged[ {P}] for four.
+== edgeshot | 0
+[{D}, ]{bat} goes for the {N} and edges it[ {P}]. No run.
+[{D}, ]edged by {bat}[ {P}], going for the {N}. No run.
+[{D}, ]edged, going for the {N}. No run.
+== edgeshot | 1,2,3
+[{D}, ]{bat} goes for the {N} and edges it[ {P}] for {runs}.
+[{D}, ]edged by {bat}, going for the {N}, for {runs}.
+[{D}, ]edged, going for the {N}, for {runs}.
+== edgeshot | 4
+[{D}, ]{bat} goes for the {N} and edges it[ {P}] for four.
+[{D}, ]edged by {bat}, going for the {N}, for four.
+[{D}, ]edged, going for the {N}, for four.
+== defendmissed | 0
+[{D}, ]{bat} plays a defensive shot and misses.
+[{D}, ]and {bat} is beaten on the defensive shot.
+{bowl} beats {bat}'s defensive shot with {B}.
+[{D}, ]beaten on the defensive shot. No run.
+== falsedefend | 0
+[{D}, ]{bat} plays a defensive shot, not in control. No run.
+[{D}, ]a defensive shot from {bat}, not in control. No run.
+[{D}, ]a defensive shot, not in control. No run.
+== falsedefend | 1,2,3
+[{D}, ]a defensive shot from {bat}, not in control, for {runs}.
+[{D}, ]a defensive shot, not in control, for {runs}.

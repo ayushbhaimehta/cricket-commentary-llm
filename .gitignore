@@ -1,0 +1,35 @@
+# secrets
+.env
+*.key
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# data and models (large / regenerable). Small processed artifacts are tracked under data/processed/README.md only.
+data/raw/
+data/processed/*.jsonl
+data/processed/*.parquet
+data/processed_v11/*.jsonl
+data/processed_v11/bowler_types.json
+models/
+*.gguf
+bin/
+data/studio/
+
+# notebooks scratch
+.ipynb_checkpoints/
+outputs/
+
+# Hugging Face download metadata (snapshot_download local_dir)
+.cache/
+
+# broadcast video/audio and the datasets built from them: never committed
+data/broadcast/
+# keys of the demo clients, written by gateway/tools/make_apps.py
+gateway-apps*.env

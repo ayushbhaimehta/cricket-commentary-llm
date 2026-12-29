@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cricket-commentary-llm"
+version = "0.1.0"
+description = "Fine-tuned small LLM that turns a structured cricket ball event into one line of commentary"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "pydantic>=2.6",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "httpx>=0.27",
+  "python-dotenv>=1.0",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.30,<2"]
+teacher = ["anthropic>=2.0"]
+train = ["torch", "transformers", "trl", "peft", "datasets", "accelerate", "huggingface_hub"]
+dev = ["pytest>=8", "python-multipart>=0.0.9", "pyyaml>=6", "jsonschema>=4.20"]
+studio = ["opencv-python-headless>=4.9", "numpy>=1.26", "pytesseract>=0.3.10", "python-multipart>=0.0.9"]
+# line and length from the sibling cricket-vision repo (studio/linelength.py), which is mounted, not installed
+linelength = ["scipy>=1.11", "pyyaml>=6"]
+# speech to text with word times, for datasets built from broadcasts (data/broadcast.py)
+transcribe = ["faster-whisper>=1.1"]
+
+[project.scripts]
+commentary-serve = "commentary.serve.app:main"
+commentary-studio = "commentary.studio.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"commentary.studio" = ["static/*", "*.npz"]
+"commentary.matchwriter" = ["*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

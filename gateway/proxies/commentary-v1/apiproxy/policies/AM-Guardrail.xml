@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- How the line passed the fact check: pass, retry, fallback, backend_error or off. Read by AM-ReadUsage. -->
+<AssignMessage continueOnError="true" enabled="true" name="AM-Guardrail">
+  <DisplayName>AM-Guardrail</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="X-Guardrail">{gateway.answer.guardrail}</Header>
+    </Headers>
+  </Set>
+  <AssignTo createNew="false" transport="http" type="response">response</AssignTo>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

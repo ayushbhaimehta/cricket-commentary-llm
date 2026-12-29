@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="false" enabled="true" name="AM-ReadHealth">
+  <DisplayName>AM-ReadHealth</DisplayName>
+  <AssignVariable>
+    <Name>gateway.health.status</Name>
+    <Template>{jsonPath('$.status',response.content)}</Template>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

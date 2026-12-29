@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Reads the MCP method and the tool name from the body: "tools/list", "tools/call/create_commentary_line". The token check
+     compares that with the API products of the caller. -->
+<ParsePayload continueOnError="false" enabled="true" name="PP-Mcp">
+  <DisplayName>PP-Mcp</DisplayName>
+  <Source>request</Source>
+  <PayloadType>JSON-RPC-2.0</PayloadType>
+  <Protocol>MCP</Protocol>
+</ParsePayload>

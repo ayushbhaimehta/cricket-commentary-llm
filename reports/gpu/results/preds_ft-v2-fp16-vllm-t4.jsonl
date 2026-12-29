@@ -1,0 +1,600 @@
+{"id": "501255-1-4-3", "text": "Lee delivers a sharp yorker at 137.7 km/h, and Pomersbach manages to dig it out for a solid dot ball.", "latency_ms": 1198.5, "output_tokens": 32, "input_tokens": 149}
+{"id": "419157-0-10-2", "text": "Steyn delivers another one, and Rayudu manages to just defend it, resulting in a dot ball.", "latency_ms": 862.9, "output_tokens": 23, "input_tokens": 135}
+{"id": "1492891-0-9-1", "text": "Mandy punches that one through the off side for a single run.", "latency_ms": 580.2, "output_tokens": 15, "input_tokens": 142}
+{"id": "501224-1-1-4", "text": "Harbhajan Singh bowls a yorker and Dhawan is run out after nudging it to the leg side.", "latency_ms": 914.4, "output_tokens": 24, "input_tokens": 151}
+{"id": "919613-0-2-1", "text": "Panyangara delivers a full 134.4 km/h down leg, and Stirling manages to defend it for a dot ball.", "latency_ms": 1161.7, "output_tokens": 31, "input_tokens": 146}
+{"id": "798379-1-3-0", "text": "Brunt punches that one through the off side and manages to sneak three runs from the delivery.", "latency_ms": 778.3, "output_tokens": 20, "input_tokens": 139}
+{"id": "1383071-1-10-0", "text": "Balbirnie takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 845.0, "output_tokens": 22, "input_tokens": 128}
+{"id": "1216544-1-8-0", "text": "Ali bowls full at 80.5 km/h and Gaikwad absolutely swings, sending that slog sweep soaring over the boundary for six!", "latency_ms": 1181.7, "output_tokens": 31, "input_tokens": 152}
+{"id": "65034-0-43-2", "text": "Harmison delivers a full length ball, and Karthik manages to defend it, resulting in a dot ball.", "latency_ms": 961.5, "output_tokens": 25, "input_tokens": 146}
+{"id": "1178405-0-19-0", "text": "Oh, a no-ball from Kumar! That's an extra run, and the next delivery will be a free hit!", "latency_ms": 968.0, "output_tokens": 25, "input_tokens": 157}
+{"id": "1466426-0-40-5", "text": "Dwarshuis leaves that delivery alone, and Kuldeep Yadav manages to keep the scoreboard ticking over with a dot ball.", "latency_ms": 1030.9, "output_tokens": 27, "input_tokens": 137}
+{"id": "501234-1-6-0", "text": "Chawla bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 673.1, "output_tokens": 17, "input_tokens": 138}
+{"id": "1536410-0-3-0", "text": "The batter connects beautifully with the 130 km/h delivery, sending it sailing to the boundary for a four.", "latency_ms": 964.4, "output_tokens": 25, "input_tokens": 140}
+{"id": "64900-1-4-3", "text": "McGrath delivers a sharp yorker, and Matsikenyeri manages to just nudge it for a dot ball.", "latency_ms": 1003.5, "output_tokens": 26, "input_tokens": 150}
+{"id": "1243935-0-2-4", "text": "Oh, a no-ball from Ismail! That's an extra run, and the next delivery will be a free hit!", "latency_ms": 997.9, "output_tokens": 26, "input_tokens": 144}
+{"id": "548323-0-17-4", "text": "Sharma attempts a lofted drive off the short ball, but the batter is caught.", "latency_ms": 751.3, "output_tokens": 19, "input_tokens": 149}
+{"id": "829783-0-15-3", "text": "Pandya manages to get Mathews caught off the delivery.", "latency_ms": 564.4, "output_tokens": 14, "input_tokens": 136}
+{"id": "1487703-0-10-4", "text": "Uwase gets a quick single off that delivery, taking a single to finish the over.", "latency_ms": 778.8, "output_tokens": 20, "input_tokens": 130}
+{"id": "1178405-1-11-1", "text": "Paul delivers a sharp yorker at 141.7 km/h, and Williamson manages to just nudge it for a dot ball.", "latency_ms": 1150.3, "output_tokens": 30, "input_tokens": 152}
+{"id": "1254101-1-17-1", "text": "Bharat manages to find a gap with that late cut, taking two runs from Avesh Khan.", "latency_ms": 894.3, "output_tokens": 23, "input_tokens": 148}
+{"id": "664299-1-25-0", "text": "Lee takes a single off the good length delivery, getting a quick run away.", "latency_ms": 674.1, "output_tokens": 17, "input_tokens": 132}
+{"id": "1476994-0-13-4", "text": "Prendergast drives straight through the line and manages to sneak two runs from the delivery.", "latency_ms": 780.9, "output_tokens": 20, "input_tokens": 136}
+{"id": "1249235-0-14-4", "text": "Villiers delivers at 85.5 km/h outside off, and the batter manages to keep the score down with a dot ball.", "latency_ms": 1142.2, "output_tokens": 30, "input_tokens": 136}
+{"id": "1197523-0-2-2", "text": "The batter connects beautifully with the 130.1 km/h delivery, sending it sailing for a massive four.", "latency_ms": 965.7, "output_tokens": 25, "input_tokens": 144}
+{"id": "548354-0-15-1", "text": "Chawla delivers, and the batter manages to squeeze out three runs from that one.", "latency_ms": 746.8, "output_tokens": 19, "input_tokens": 133}
+{"id": "1453915-0-17-4", "text": "Thakur swings hard at 128.5 km/h and launches it over the boundary for a massive six!", "latency_ms": 1005.4, "output_tokens": 26, "input_tokens": 145}
+{"id": "1254077-1-11-6", "text": "Avesh Khan delivers a good length ball down leg, and the batter manages to sneak a single run.", "latency_ms": 895.2, "output_tokens": 23, "input_tokens": 141}
+{"id": "951419-1-15-3", "text": "Beams delivers, and Matthews is caught. That's a wicket for the West Indies.", "latency_ms": 785.1, "output_tokens": 20, "input_tokens": 131}
+{"id": "1216544-1-0-4", "text": "Gaikwad nudges the delivery for a single run off Sundar.", "latency_ms": 680.6, "output_tokens": 17, "input_tokens": 147}
+{"id": "1459384-1-2-2", "text": "Motlanka punches the ball through the off side for two runs.", "latency_ms": 607.8, "output_tokens": 15, "input_tokens": 141}
+{"id": "1422133-0-8-1", "text": "The bowler delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 751.4, "output_tokens": 19, "input_tokens": 136}
+{"id": "1527254-1-16-1", "text": "Brits nudges the ball for a single run off the off stump.", "latency_ms": 640.1, "output_tokens": 16, "input_tokens": 131}
+{"id": "1494124-0-4-1", "text": "Irera bowls full at 93.7 km/h and Molapo is given out lbw.", "latency_ms": 865.6, "output_tokens": 22, "input_tokens": 148}
+{"id": "594901-0-46-4", "text": "Goswami delivers a good length ball, and Kaushalya is run out.", "latency_ms": 791.5, "output_tokens": 20, "input_tokens": 146}
+{"id": "1399143-1-15-7", "text": "Ul Abidin takes a single off the 148.6 km/h delivery from Shafeeq.", "latency_ms": 940.4, "output_tokens": 24, "input_tokens": 137}
+{"id": "1262346-1-11-2", "text": "Mustafizur Rahman delivers a good length ball, and Nissanka manages to defend it, resulting in a dot ball.", "latency_ms": 1052.0, "output_tokens": 27, "input_tokens": 145}
+{"id": "1490414-1-31-4", "text": "Green absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 830.2, "output_tokens": 21, "input_tokens": 132}
+{"id": "1286901-1-32-1", "text": "Sandhu delivers a good length and Nigar Sultana is caught.", "latency_ms": 649.6, "output_tokens": 16, "input_tokens": 135}
+{"id": "1462924-0-4-5", "text": "Akayezu bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 725.8, "output_tokens": 18, "input_tokens": 136}
+{"id": "1331385-0-4-1", "text": "The batter is out LBW after the delivery to the leg stump.", "latency_ms": 615.7, "output_tokens": 15, "input_tokens": 131}
+{"id": "1425065-1-9-0", "text": "Fahima Khatun takes a quick single off the delivery, adding two runs to the total.", "latency_ms": 873.0, "output_tokens": 22, "input_tokens": 129}
+{"id": "598048-0-11-4", "text": "White defends the 132.3 km/h delivery and manages to sneak a single run.", "latency_ms": 845.5, "output_tokens": 21, "input_tokens": 148}
+{"id": "501240-1-17-3", "text": "Hussey takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 875.1, "output_tokens": 22, "input_tokens": 132}
+{"id": "597924-1-21-4", "text": "Charles defends the down leg delivery, keeping the scoreboard ticking over with a solid dot ball.", "latency_ms": 764.0, "output_tokens": 19, "input_tokens": 128}
+{"id": "1531695-1-9-0", "text": "Airee flicks that full delivery down leg and manages to squeeze two runs from it.", "latency_ms": 812.8, "output_tokens": 20, "input_tokens": 145}
+{"id": "1254077-1-15-2", "text": "Avesh Khan bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 746.5, "output_tokens": 18, "input_tokens": 138}
+{"id": "1453916-0-0-4", "text": "Koda delivers a good length ball, and the batter manages to keep it down for a dot ball.", "latency_ms": 885.8, "output_tokens": 22, "input_tokens": 127}
+{"id": "1540323-1-5-4", "text": "Wijesinghe delivers a good length ball, and the batter chooses to leave it, resulting in a dot ball.", "latency_ms": 1044.5, "output_tokens": 26, "input_tokens": 143}
+{"id": "645635-0-24-2", "text": "Bravo bowls a bouncer at 142.2 km/h, and the batter absolutely smashes it over the boundary for six!", "latency_ms": 1208.0, "output_tokens": 30, "input_tokens": 143}
+{"id": "1082637-0-5-4", "text": "Amla connects beautifully with the straight drive, sending the ball racing to the boundary for a four.", "latency_ms": 913.3, "output_tokens": 22, "input_tokens": 142}
+{"id": "1419915-1-12-0", "text": "Mahesh delivers, Saldanha defends the ball, and it's another dot ball to keep the pressure on.", "latency_ms": 1027.4, "output_tokens": 25, "input_tokens": 143}
+{"id": "1490881-1-5-1", "text": "Mir bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 636.3, "output_tokens": 15, "input_tokens": 135}
+{"id": "1487703-0-16-3", "text": "Ishimwe takes a single, then another, running two runs off Malino's good length delivery.", "latency_ms": 964.2, "output_tokens": 23, "input_tokens": 131}
+{"id": "1270836-1-5-4", "text": "Mustafizur Rahman delivers to the off stump, and Marsh manages to just defend, resulting in a dot ball.", "latency_ms": 1046.8, "output_tokens": 25, "input_tokens": 128}
+{"id": "1540541-1-32-1", "text": "The batter drives that full delivery from Sana and manages to squeeze out a single run.", "latency_ms": 808.7, "output_tokens": 19, "input_tokens": 143}
+{"id": "1082593-1-0-3", "text": "Kumar delivers, and Gambhir manages to see that one through for a solid dot ball.", "latency_ms": 868.4, "output_tokens": 20, "input_tokens": 131}
+{"id": "913657-1-25-1", "text": "Ali bowls a delivery that doesn't move an inch, resulting in a solid dot ball.", "latency_ms": 826.9, "output_tokens": 19, "input_tokens": 129}
+{"id": "1419919-0-6-4", "text": "Toguchi-Quinn delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 949.4, "output_tokens": 22, "input_tokens": 133}
+{"id": "1082593-0-19-5", "text": "Boult delivers, and Raina finds the boundary with a well-placed shot for four.", "latency_ms": 908.4, "output_tokens": 21, "input_tokens": 138}
+{"id": "1478907-0-3-2", "text": "Ellis bowls full at 134 km/h, and Gill absolutely smashes that square drive for a massive four!", "latency_ms": 1106.5, "output_tokens": 26, "input_tokens": 145}
+{"id": "923327-1-34-1", "text": "The batter is stumped after charging down the pitch.", "latency_ms": 549.4, "output_tokens": 12, "input_tokens": 139}
+{"id": "1377005-1-12-4", "text": "Zahoor Khan delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 887.2, "output_tokens": 20, "input_tokens": 132}
+{"id": "501240-1-16-6", "text": "The batter nudges the delivery for two runs off Menaria.", "latency_ms": 645.4, "output_tokens": 14, "input_tokens": 146}
+{"id": "980955-1-17-1", "text": "Stoinis delivers a good length ball, and Faulkner manages to find the boundary for four.", "latency_ms": 970.0, "output_tokens": 22, "input_tokens": 149}
+{"id": "1359541-0-3-0", "text": "Gaikwad takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 1026.9, "output_tokens": 23, "input_tokens": 131}
+{"id": "271466-0-12-5", "text": "Blair bowls a searing yorker and Maroof is clean bowled. That's a massive wicket for South Africa.", "latency_ms": 1233.9, "output_tokens": 28, "input_tokens": 144}
+{"id": "1554573-1-17-1", "text": "Tyagi bowls a short delivery, and Adam absolutely smashes it over the boundary for a massive six!", "latency_ms": 997.2, "output_tokens": 22, "input_tokens": 142}
+{"id": "1404393-1-6-1", "text": "Burl delivers another dot ball, keeping the scoreboard ticking over for Namibia.", "latency_ms": 772.4, "output_tokens": 17, "input_tokens": 130}
+{"id": "1420532-1-32-4", "text": "Rajbanshi delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 906.3, "output_tokens": 21, "input_tokens": 134}
+{"id": "1476994-0-16-1", "text": "The batter is caught and bowled by the bowler, ending his innings.", "latency_ms": 750.4, "output_tokens": 17, "input_tokens": 133}
+{"id": "548323-1-1-1", "text": "Gambhir absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 985.7, "output_tokens": 23, "input_tokens": 134}
+{"id": "1513831-0-4-4", "text": "Suttisan takes a single off the good length delivery, getting a quick run away.", "latency_ms": 838.8, "output_tokens": 19, "input_tokens": 136}
+{"id": "1472524-0-4-0", "text": "Hardie bowls full, and the batter flicks it away for a boundary, four runs scored.", "latency_ms": 929.1, "output_tokens": 21, "input_tokens": 134}
+{"id": "357962-1-34-2", "text": "Sultana bowls outside off, and the batter absolutely smashes it to the boundary for a massive four!", "latency_ms": 1019.0, "output_tokens": 23, "input_tokens": 136}
+{"id": "1172165-1-15-0", "text": "Cross delivers a short ball, and Sharma is run out.", "latency_ms": 596.5, "output_tokens": 13, "input_tokens": 135}
+{"id": "1478411-1-1-0", "text": "Sequeira bowls a wide delivery outside off, giving the batting side an extra run.", "latency_ms": 854.3, "output_tokens": 19, "input_tokens": 143}
+{"id": "1082644-1-2-3", "text": "Southee bowls a wide delivery outside off, giving the batting side an extra run.", "latency_ms": 870.3, "output_tokens": 19, "input_tokens": 143}
+{"id": "1183545-0-15-3", "text": "The bowler delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 879.5, "output_tokens": 19, "input_tokens": 129}
+{"id": "1304104-1-4-4", "text": "A wide delivery from Boult gives the batting side an extra run.", "latency_ms": 704.0, "output_tokens": 15, "input_tokens": 134}
+{"id": "501224-0-5-0", "text": "Sharma delivers full at 124.4 km/h, and Jacobs is caught after attempting a flick.", "latency_ms": 1112.4, "output_tokens": 24, "input_tokens": 144}
+{"id": "1199513-0-1-3", "text": "Ahsan Abbasi gets a single off the square drive from Raza, taking a quick single.", "latency_ms": 1027.6, "output_tokens": 22, "input_tokens": 138}
+{"id": "501240-1-8-1", "text": "The batter flicks the yorker and manages to squeeze two runs from the delivery.", "latency_ms": 862.9, "output_tokens": 18, "input_tokens": 141}
+{"id": "1059195-1-16-3", "text": "Beaumont drives that full delivery from Weerakkody and manages to squeeze out a single run.", "latency_ms": 1030.0, "output_tokens": 22, "input_tokens": 144}
+{"id": "226380-1-47-2", "text": "Hopes takes a single, then another, running two runs off the good length delivery from Bandara.", "latency_ms": 1040.5, "output_tokens": 22, "input_tokens": 131}
+{"id": "1320978-0-9-5", "text": "A wide delivery from Bruce, giving the batting side an extra run.", "latency_ms": 730.9, "output_tokens": 15, "input_tokens": 137}
+{"id": "1426283-0-1-1", "text": "Siraj delivers, and Gill manages to find the boundary for a four.", "latency_ms": 769.6, "output_tokens": 16, "input_tokens": 138}
+{"id": "1185190-1-2-3", "text": "That's a massive six over the boundary! The batter absolutely smashes it for six!", "latency_ms": 918.9, "output_tokens": 19, "input_tokens": 131}
+{"id": "1359536-1-18-1", "text": "Markande hooks that short delivery from Sharma and it races away for a boundary, four runs!", "latency_ms": 970.0, "output_tokens": 20, "input_tokens": 148}
+{"id": "1272095-0-0-2", "text": "Mahedi Hasan delivers to the off stump, and the batter manages to find the boundary for four.", "latency_ms": 1022.2, "output_tokens": 21, "input_tokens": 128}
+{"id": "1427423-0-23-1", "text": "Dhingra takes a single off the delivery from Araa, getting a quick run to the non-striker.", "latency_ms": 1259.2, "output_tokens": 26, "input_tokens": 133}
+{"id": "548331-1-7-4", "text": "Gayle punches that one through the off side and manages to sneak two runs from the delivery.", "latency_ms": 983.4, "output_tokens": 20, "input_tokens": 144}
+{"id": "1496545-1-13-5", "text": "A wide delivery from the bowler, giving the batting side an extra run.", "latency_ms": 850.8, "output_tokens": 17, "input_tokens": 139}
+{"id": "1355841-1-9-10", "text": "Phoup Srey Pheak delivers to the off stump, and Vinu Kumar manages to dig it out for a solid dot ball.", "latency_ms": 1415.6, "output_tokens": 29, "input_tokens": 136}
+{"id": "951323-1-7-5", "text": "Machan absolutely smashes that one over the boundary for a massive six!", "latency_ms": 868.6, "output_tokens": 17, "input_tokens": 141}
+{"id": "592268-1-13-5", "text": "Varaiya delivers another dot ball, keeping the scoreboard ticking over for Canada.", "latency_ms": 873.6, "output_tokens": 17, "input_tokens": 135}
+{"id": "522249-0-18-4", "text": "Mahmudullah delivers another dot ball, keeping the scoreboard ticking over for Zimbabwe.", "latency_ms": 927.8, "output_tokens": 18, "input_tokens": 132}
+{"id": "336010-0-1-2", "text": "Khan delivers at 147.6 km/h and Hodge leaves it alone, resulting in a dot ball.", "latency_ms": 1296.7, "output_tokens": 26, "input_tokens": 144}
+{"id": "1082593-1-11-3", "text": "Gambhir takes a single off the 87.4 km/h delivery from Jakati.", "latency_ms": 1085.2, "output_tokens": 21, "input_tokens": 138}
+{"id": "1433374-1-3-4", "text": "Buttler defends the 136 km/h delivery, but somehow manages to find the boundary for four.", "latency_ms": 1258.1, "output_tokens": 24, "input_tokens": 147}
+{"id": "598048-1-8-5", "text": "De Villiers connects with the full delivery and manages to find a gap for two runs.", "latency_ms": 992.1, "output_tokens": 19, "input_tokens": 147}
+{"id": "433596-0-31-5", "text": "Hussey gets a single off the full delivery from Afridi, taking a quick single to the right.", "latency_ms": 1217.9, "output_tokens": 23, "input_tokens": 143}
+{"id": "1254101-1-11-4", "text": "Patel bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 864.4, "output_tokens": 16, "input_tokens": 136}
+{"id": "1527254-0-16-1", "text": "De Klerk bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 959.2, "output_tokens": 18, "input_tokens": 147}
+{"id": "645639-0-0-4", "text": "Shehzad plays and misses that delivery, keeping the scoreboard ticking over with a dot ball.", "latency_ms": 1069.6, "output_tokens": 20, "input_tokens": 145}
+{"id": "1453915-1-12-5", "text": "Farhath takes a single off the good length delivery from Senamontree.", "latency_ms": 974.9, "output_tokens": 18, "input_tokens": 142}
+{"id": "1343780-0-6-2", "text": "Thakor delivers a good length ball down leg, and Bulele manages to miss it completely, resulting in a dot ball.", "latency_ms": 1494.1, "output_tokens": 28, "input_tokens": 148}
+{"id": "1499795-1-9-6", "text": "Aoina delivers a short ball, and Doriga pulls it hard to smack a boundary for four.", "latency_ms": 1249.6, "output_tokens": 23, "input_tokens": 146}
+{"id": "1529302-0-4-3", "text": "Patel digs it out for two runs off the 141.6 km/h yorker from Yadav!", "latency_ms": 1348.5, "output_tokens": 25, "input_tokens": 148}
+{"id": "419112-1-3-6", "text": "Sreesanth bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 934.9, "output_tokens": 17, "input_tokens": 139}
+{"id": "1254093-0-9-2", "text": "Coulter-Nile delivers a full length ball down leg, and Phillips manages to defend it for a dot ball.", "latency_ms": 1360.3, "output_tokens": 25, "input_tokens": 139}
+{"id": "1393328-0-5-5", "text": "Issa bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 882.7, "output_tokens": 16, "input_tokens": 138}
+{"id": "1126723-0-15-0", "text": "Sciver takes advantage of the outside off and smashes it to the boundary for a lovely four.", "latency_ms": 1143.1, "output_tokens": 21, "input_tokens": 132}
+{"id": "1419932-1-2-4", "text": "Ainna Hashim delivers a short ball at 129 km/h, and the batter manages to duck under it for a dot ball.", "latency_ms": 1636.3, "output_tokens": 31, "input_tokens": 147}
+{"id": "1138191-1-10-1", "text": "A dot ball here, no run scored off the delivery.", "latency_ms": 719.7, "output_tokens": 13, "input_tokens": 130}
+{"id": "1320977-1-1-5", "text": "Junaid Khan bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 927.0, "output_tokens": 17, "input_tokens": 134}
+{"id": "548343-1-3-0", "text": "Badrinath punches that delivery and manages to sneak a single run.", "latency_ms": 871.0, "output_tokens": 16, "input_tokens": 145}
+{"id": "1427422-0-12-8", "text": "Oh, a no-ball from the bowler, and McNally is facing a free hit on the next delivery!", "latency_ms": 1270.4, "output_tokens": 24, "input_tokens": 149}
+{"id": "1419919-0-7-7", "text": "Kato delivers, and Sun Meng Yao manages to just nudge it into the field for a solid dot ball.", "latency_ms": 1271.6, "output_tokens": 24, "input_tokens": 138}
+{"id": "64874-0-5-0", "text": "Gilchrist attempts a slog sweep but is caught, resulting in a wicket.", "latency_ms": 891.6, "output_tokens": 17, "input_tokens": 134}
+{"id": "1438091-0-6-5", "text": "The batter is caught off the delivery, resulting in a wicket for the Czech Republic.", "latency_ms": 1004.4, "output_tokens": 19, "input_tokens": 131}
+{"id": "1399148-1-8-4", "text": "Rathod delivers a good length ball and Shaof Hassan is stumped.", "latency_ms": 903.8, "output_tokens": 17, "input_tokens": 137}
+{"id": "1252069-0-32-4", "text": "A single run is taken as the batter guides the ball away from the bowler.", "latency_ms": 938.6, "output_tokens": 18, "input_tokens": 129}
+{"id": "1254062-1-19-3", "text": "Boult delivers a good length and Cummins is clean bowled.", "latency_ms": 845.7, "output_tokens": 16, "input_tokens": 151}
+{"id": "1536650-1-18-1", "text": "Sahar delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 965.8, "output_tokens": 19, "input_tokens": 134}
+{"id": "792295-1-39-6", "text": "The batter finds the boundary with that delivery, sending the ball sailing for a four.", "latency_ms": 918.2, "output_tokens": 18, "input_tokens": 133}
+{"id": "548323-1-12-0", "text": "Chawla bowls a middle delivery and Bisla is clean bowled.", "latency_ms": 820.1, "output_tokens": 16, "input_tokens": 145}
+{"id": "1534051-0-7-4", "text": "A single run is taken as the batter guides the ball away from the bowler.", "latency_ms": 923.1, "output_tokens": 18, "input_tokens": 126}
+{"id": "1429396-1-8-0", "text": "Asha bowls full at 85.7 km/h and the batter is given out lbw.", "latency_ms": 1103.4, "output_tokens": 22, "input_tokens": 144}
+{"id": "1237124-1-13-1", "text": "Malan pulls that short delivery over the boundary for a massive six!", "latency_ms": 768.6, "output_tokens": 15, "input_tokens": 137}
+{"id": "560924-0-32-1", "text": "Nethula delivers a good length ball, and Gayle manages to find the boundary for four.", "latency_ms": 1051.5, "output_tokens": 21, "input_tokens": 145}
+{"id": "919617-1-18-3", "text": "Nyumbu delivers, and Balbirnie finds the boundary for a four.", "latency_ms": 856.9, "output_tokens": 17, "input_tokens": 135}
+{"id": "501265-0-3-3", "text": "Faulkner bowls a delivery to the off stump and clean bowled DA Warner.", "latency_ms": 955.7, "output_tokens": 19, "input_tokens": 133}
+{"id": "1359536-1-1-2", "text": "Dayal bowls a wide delivery outside off, giving the batting side an extra run.", "latency_ms": 901.5, "output_tokens": 18, "input_tokens": 149}
+{"id": "1438095-1-6-5", "text": "A wide delivery from the bowler, giving the batting side an extra run.", "latency_ms": 847.7, "output_tokens": 17, "input_tokens": 146}
+{"id": "1529268-1-10-4", "text": "Narine delivers a good length ball, and Gill chooses to leave it, resulting in a dot ball.", "latency_ms": 1079.7, "output_tokens": 22, "input_tokens": 151}
+{"id": "366709-0-29-0", "text": "Southee delivers a short ball at 137.7 km/h, and the batter manages to get no run off it.", "latency_ms": 1398.0, "output_tokens": 29, "input_tokens": 141}
+{"id": "1421079-0-16-3", "text": "Afzal Khan delivers a good length ball, and Dickinson manages to find the boundary for four.", "latency_ms": 1025.4, "output_tokens": 21, "input_tokens": 146}
+{"id": "664299-0-29-3", "text": "The batter defends the full delivery at 86.9 km/h, resulting in a solid dot ball.", "latency_ms": 1123.8, "output_tokens": 23, "input_tokens": 143}
+{"id": "597929-1-13-1", "text": "The bowler delivers a short ball at 138.6 km/h, and the batter manages to keep it down for a dot ball.", "latency_ms": 1471.8, "output_tokens": 31, "input_tokens": 137}
+{"id": "1422128-0-1-5", "text": "That's a massive six over the boundary, the batter absolutely smashes that short delivery!", "latency_ms": 926.9, "output_tokens": 19, "input_tokens": 146}
+{"id": "1082634-1-15-0", "text": "Tahir delivers a good length ball, and Yuvraj Singh manages to find a gap for two runs.", "latency_ms": 1101.3, "output_tokens": 23, "input_tokens": 146}
+{"id": "548330-1-10-1", "text": "Smith takes a quick single off the delivery, adding two runs to the total.", "latency_ms": 839.7, "output_tokens": 17, "input_tokens": 130}
+{"id": "597924-0-49-5", "text": "Narine delivers a good length ball, and Kumar punches it hard to the boundary for four.", "latency_ms": 970.8, "output_tokens": 20, "input_tokens": 146}
+{"id": "1059195-0-9-4", "text": "Hansika flicks that delivery beautifully to find the boundary for a lovely four.", "latency_ms": 887.3, "output_tokens": 18, "input_tokens": 145}
+{"id": "1168512-0-12-1", "text": "Miraz delivers a short ball, and the batter pulls it hard to find the boundary for four.", "latency_ms": 1014.1, "output_tokens": 21, "input_tokens": 143}
+{"id": "980955-1-14-3", "text": "Stoinis delivers full at 90.6 km/h, and the batter manages to squeeze out a single run.", "latency_ms": 1236.6, "output_tokens": 26, "input_tokens": 145}
+{"id": "1490235-0-8-4", "text": "Kuldeep Yadav manages to get the wicket of Phillips, who is caught.", "latency_ms": 924.9, "output_tokens": 19, "input_tokens": 130}
+{"id": "1254059-1-7-0", "text": "The batter manages to squeeze out a single run off that short delivery.", "latency_ms": 733.9, "output_tokens": 15, "input_tokens": 136}
+{"id": "392213-1-6-1", "text": "Kumble delivers a full length ball at 92.3 km/h, and Carseldine manages to get to the end without scoring.", "latency_ms": 1427.3, "output_tokens": 30, "input_tokens": 144}
+{"id": "1539467-0-5-2", "text": "Baseer Khan manages to get Walid Ghauri caught.", "latency_ms": 689.0, "output_tokens": 14, "input_tokens": 132}
+{"id": "1404393-0-0-2", "text": "Smit bowls a delivery and the batter smashes it to the boundary for a massive four!", "latency_ms": 966.7, "output_tokens": 20, "input_tokens": 131}
+{"id": "522249-0-3-3", "text": "Taylor takes a single, then another, and finally a third, running hard off the good length delivery from Hossain.", "latency_ms": 1242.5, "output_tokens": 26, "input_tokens": 130}
+{"id": "635653-0-46-4", "text": "A wide delivery from Morris gives the batting side an extra run.", "latency_ms": 693.2, "output_tokens": 14, "input_tokens": 137}
+{"id": "754721-1-4-4", "text": "Watson defends the 140.7 km/h delivery down leg, keeping the scoreboard ticking over with a dot ball.", "latency_ms": 1269.4, "output_tokens": 27, "input_tokens": 142}
+{"id": "1428960-1-15-4", "text": "A single run is taken as Ilyas manages to find a gap in the bowling.", "latency_ms": 914.6, "output_tokens": 19, "input_tokens": 132}
+{"id": "1558573-0-0-1", "text": "Emch manages to find a way to the boundary, taking two runs from the bouncer.", "latency_ms": 960.4, "output_tokens": 20, "input_tokens": 133}
+{"id": "1304068-0-15-2", "text": "Uthappa swings hard at Hazlewood's 142.5 km/h delivery and launches it over the boundary for a massive six.", "latency_ms": 1453.0, "output_tokens": 31, "input_tokens": 157}
+{"id": "419112-0-1-0", "text": "Bopara takes a quick single, then another, and finally a third, getting three runs from the off stump delivery.", "latency_ms": 1223.6, "output_tokens": 26, "input_tokens": 129}
+{"id": "1178408-1-12-2", "text": "Hooda defends the full delivery from the bowler, keeping the scoreboard ticking over with a dot ball.", "latency_ms": 1101.7, "output_tokens": 23, "input_tokens": 140}
+{"id": "1463659-1-15-4", "text": "The bowler delivers a good length, and Muhammad Umar manages to see that one through for a dot ball.", "latency_ms": 1145.1, "output_tokens": 24, "input_tokens": 132}
+{"id": "598048-1-12-3", "text": "Henriques gets a single off the cover drive from Steyn, taking a quick single to finish the over.", "latency_ms": 1151.6, "output_tokens": 24, "input_tokens": 142}
+{"id": "1359480-0-18-4", "text": "Rayudu nudges the leg stump delivery for a single run.", "latency_ms": 688.3, "output_tokens": 14, "input_tokens": 134}
+{"id": "1299586-0-28-5", "text": "Singh gets a single off the full delivery from Mustafa, taking a quick single to the cover.", "latency_ms": 1063.5, "output_tokens": 22, "input_tokens": 144}
+{"id": "1422128-0-19-1", "text": "Starc delivers a short ball, and Kohli pulls it over the boundary for a massive six.", "latency_ms": 1004.7, "output_tokens": 21, "input_tokens": 154}
+{"id": "1029003-0-26-4", "text": "Root flicks that full delivery beautifully to find the boundary for a lovely four.", "latency_ms": 830.3, "output_tokens": 17, "input_tokens": 133}
+{"id": "1178423-0-5-2", "text": "Saha glances that delivery for a single, taking a quick single to get to one.", "latency_ms": 975.8, "output_tokens": 20, "input_tokens": 143}
+{"id": "1512753-0-8-4", "text": "Myburgh bowls a short delivery, and Farhan hooks it over the boundary for a massive six.", "latency_ms": 1019.6, "output_tokens": 21, "input_tokens": 150}
+{"id": "1487814-0-4-3", "text": "Fitchet glances that delivery beautifully off the leg stump for a boundary, four runs scored.", "latency_ms": 1022.5, "output_tokens": 21, "input_tokens": 149}
+{"id": "271466-1-6-3", "text": "Terblanche flicks that delivery for three runs off Iqbal.", "latency_ms": 792.3, "output_tokens": 16, "input_tokens": 142}
+{"id": "1304068-0-17-0", "text": "Dube swings hard at the good length delivery and launches it over the boundary for a massive six!", "latency_ms": 1030.6, "output_tokens": 21, "input_tokens": 142}
+{"id": "1277084-0-11-2", "text": "De Kock ducks under the short delivery, and the ball results in a dot ball.", "latency_ms": 935.0, "output_tokens": 19, "input_tokens": 146}
+{"id": "1462854-0-6-4", "text": "Liu bowls full at 95.3 km/h, and the batter is run out after a defensive push.", "latency_ms": 1204.6, "output_tokens": 25, "input_tokens": 143}
+{"id": "522249-0-8-1", "text": "Shafiul Islam delivers a good length ball, and Taylor manages to miss it completely, resulting in a dot ball.", "latency_ms": 1197.4, "output_tokens": 25, "input_tokens": 147}
+{"id": "426390-1-8-3", "text": "Harris bowls a middle delivery and Kieswetter is clean bowled.", "latency_ms": 829.9, "output_tokens": 17, "input_tokens": 128}
+{"id": "1361772-0-11-5", "text": "Faiz absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1086.8, "output_tokens": 22, "input_tokens": 133}
+{"id": "1476994-0-6-5", "text": "Sandhu bowls a wide delivery down leg, giving the batting side an extra run.", "latency_ms": 897.9, "output_tokens": 18, "input_tokens": 141}
+{"id": "419165-1-8-2", "text": "Nayar sweeps that delivery and manages to sneak a single run.", "latency_ms": 706.5, "output_tokens": 14, "input_tokens": 145}
+{"id": "636538-1-12-2", "text": "Ramdin connects beautifully with the full delivery, lofting it over the boundary for a massive six.", "latency_ms": 1038.1, "output_tokens": 21, "input_tokens": 150}
+{"id": "355993-1-10-4", "text": "Fletcher nudges the 136 km/h delivery and manages to find the boundary for four.", "latency_ms": 1082.3, "output_tokens": 22, "input_tokens": 147}
+{"id": "1486784-1-7-1", "text": "Khogiyani manages to get the batter caught off that delivery.", "latency_ms": 762.8, "output_tokens": 15, "input_tokens": 131}
+{"id": "1254059-0-11-2", "text": "Raina connects beautifully with the full delivery, lofting it over the boundary for a massive six.", "latency_ms": 1040.1, "output_tokens": 21, "input_tokens": 152}
+{"id": "1216544-1-2-4", "text": "Du Plessis takes a single, then another, running two runs off the full delivery from Sundar.", "latency_ms": 1155.1, "output_tokens": 23, "input_tokens": 139}
+{"id": "548331-0-18-1", "text": "Mandeep Singh takes a single, then another, and finally a third run off the full delivery from Khan.", "latency_ms": 1198.0, "output_tokens": 24, "input_tokens": 131}
+{"id": "1495462-0-15-0", "text": "Sohail Ahmed takes a single, then another, running two runs off the off stump delivery.", "latency_ms": 1057.7, "output_tokens": 21, "input_tokens": 127}
+{"id": "217648-1-43-0", "text": "Mills delivers, and Ewing manages to find the boundary for a four.", "latency_ms": 870.9, "output_tokens": 17, "input_tokens": 134}
+{"id": "1343684-1-43-2", "text": "Afzal Khan delivers a good length ball, and Sheikh manages to defend it, resulting in a dot ball.", "latency_ms": 1193.4, "output_tokens": 24, "input_tokens": 153}
+{"id": "875507-0-1-2", "text": "Amjad bowls full at 142.4 km/h and Khakurel is clean bowled.", "latency_ms": 1198.2, "output_tokens": 24, "input_tokens": 146}
+{"id": "951313-0-9-4", "text": "Raza pulls that short delivery and manages to squeeze two runs from the shot.", "latency_ms": 856.8, "output_tokens": 17, "input_tokens": 140}
+{"id": "1199524-1-7-4", "text": "Jenner takes a quick single off the delivery, adding two runs to the score.", "latency_ms": 963.4, "output_tokens": 19, "input_tokens": 126}
+{"id": "1481303-0-13-5", "text": "Patel launches that one over the boundary for a massive six off Johnson!", "latency_ms": 830.1, "output_tokens": 16, "input_tokens": 141}
+{"id": "1267311-0-2-5", "text": "De Silva takes a single off the good length delivery from Gasteratos.", "latency_ms": 836.3, "output_tokens": 16, "input_tokens": 139}
+{"id": "548343-1-1-1", "text": "Bhatt delivers a yorker, and the batter flicks it away for two runs.", "latency_ms": 972.4, "output_tokens": 19, "input_tokens": 142}
+{"id": "1254093-1-7-3", "text": "Sakariya bowls a short delivery outside off, but it's called a no-ball, resulting in an extra run and a free hit.", "latency_ms": 1494.4, "output_tokens": 30, "input_tokens": 144}
+{"id": "1438093-1-7-6", "text": "Krvaric defends the 141 km/h delivery and manages to squeeze out three runs.", "latency_ms": 1075.2, "output_tokens": 21, "input_tokens": 147}
+{"id": "1359536-1-6-0", "text": "Sharma manages to get Sanvir Singh caught off the delivery.", "latency_ms": 741.3, "output_tokens": 14, "input_tokens": 132}
+{"id": "907385-1-7-1", "text": "Taylor drives that full delivery straight down the ground for a single run.", "latency_ms": 786.3, "output_tokens": 15, "input_tokens": 140}
+{"id": "430508-1-44-5", "text": "Steyn delivers a short ball, and Matsikenyeri manages to find the boundary for four.", "latency_ms": 1128.7, "output_tokens": 22, "input_tokens": 145}
+{"id": "419112-0-18-0", "text": "Jayawardene absolutely smashes that one for a massive boundary, sending the ball racing to the boundary for four!", "latency_ms": 1207.1, "output_tokens": 24, "input_tokens": 142}
+{"id": "433596-0-45-3", "text": "A wide delivery from Afridi gives the batting side an extra run.", "latency_ms": 786.0, "output_tokens": 15, "input_tokens": 134}
+{"id": "1456123-0-3-1", "text": "Diviya nudges to leg, but she is run out! That's a wicket for the bowler.", "latency_ms": 1216.1, "output_tokens": 24, "input_tokens": 145}
+{"id": "1273147-0-1-1", "text": "Naveed Shahid bowls a wide delivery down leg, giving the batting side an extra run.", "latency_ms": 1061.6, "output_tokens": 21, "input_tokens": 143}
+{"id": "1481303-0-16-2", "text": "Codner bowls a no-ball, giving the batter an extra run and setting up a free hit for the next delivery.", "latency_ms": 1272.1, "output_tokens": 25, "input_tokens": 148}
+{"id": "1072314-0-22-2", "text": "Root pulls the delivery and manages to squeeze out a single run.", "latency_ms": 719.4, "output_tokens": 14, "input_tokens": 128}
+{"id": "1463659-1-19-0", "text": "Jawadullah delivers full at 130 km/h, and the batter edges it away to be caught.", "latency_ms": 1257.7, "output_tokens": 25, "input_tokens": 149}
+{"id": "1552778-1-3-2", "text": "Ratnayake bowls a wide outside off, but Hridoy manages to find the boundary for four.", "latency_ms": 1200.1, "output_tokens": 24, "input_tokens": 146}
+{"id": "259389-0-1-0", "text": "Mukuddem delivers a short ball, and Zuiderent manages to just defend it, resulting in a dot ball.", "latency_ms": 1298.9, "output_tokens": 26, "input_tokens": 141}
+{"id": "1529268-0-16-0", "text": "Sharma delivers a good length, and the batter manages to find the boundary with a late cut for four.", "latency_ms": 1146.9, "output_tokens": 23, "input_tokens": 151}
+{"id": "1327276-0-19-4", "text": "Rauf delivers, and Kohli is run out. That's a wicket for Pakistan.", "latency_ms": 1021.2, "output_tokens": 20, "input_tokens": 133}
+{"id": "1302350-1-42-4", "text": "Oh, a wide delivery from van Beek, giving the batting side an extra run!", "latency_ms": 960.4, "output_tokens": 19, "input_tokens": 135}
+{"id": "1457218-1-8-2", "text": "The batter nudges the delivery and manages to find the boundary for four runs.", "latency_ms": 859.8, "output_tokens": 17, "input_tokens": 142}
+{"id": "1492891-0-16-5", "text": "Limdawala bowls a short delivery, but Khan manages to find the boundary for a four.", "latency_ms": 1063.4, "output_tokens": 21, "input_tokens": 144}
+{"id": "1498212-0-14-3", "text": "Hunter absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1045.6, "output_tokens": 21, "input_tokens": 132}
+{"id": "1529268-1-19-1", "text": "Ramandeep Singh delivers a full one, and the batter is caught.", "latency_ms": 828.8, "output_tokens": 16, "input_tokens": 133}
+{"id": "1359480-1-3-7", "text": "Deshpande delivers, and Mayers finds the boundary with a well-placed shot for four.", "latency_ms": 1097.1, "output_tokens": 22, "input_tokens": 137}
+{"id": "1126719-0-19-1", "text": "Ecclestone delivers a good length ball, and van Niekerk manages to defend it, resulting in a dot ball.", "latency_ms": 1339.5, "output_tokens": 27, "input_tokens": 148}
+{"id": "1539512-0-10-3", "text": "Aarti Priya delivers another dot ball, keeping the scoreboard ticking over for Norway.", "latency_ms": 922.7, "output_tokens": 18, "input_tokens": 134}
+{"id": "392620-1-1-1", "text": "Hilfenhaus delivers a full 133 km/h outside off, and the batter manages to keep it down for a dot ball.", "latency_ms": 1487.8, "output_tokens": 30, "input_tokens": 137}
+{"id": "1540541-0-16-2", "text": "Vihanga bowls a short delivery down leg, and Ayesha Zafar absolutely smashes it over the boundary for six!", "latency_ms": 1377.5, "output_tokens": 28, "input_tokens": 139}
+{"id": "419112-0-2-1", "text": "The bowler delivers a short ball at 139.1 km/h, and Bisla manages to duck under it for a dot ball.", "latency_ms": 1520.0, "output_tokens": 31, "input_tokens": 150}
+{"id": "734035-0-4-4", "text": "Ashwin strikes at 89.5 km/h and Takawale is out LBW! What a brilliant dismissal!", "latency_ms": 1279.0, "output_tokens": 26, "input_tokens": 142}
+{"id": "954741-0-10-0", "text": "O'Brien takes a single off Maqsood's 145 km/h delivery, adding two runs to the total.", "latency_ms": 1317.5, "output_tokens": 27, "input_tokens": 136}
+{"id": "1487814-1-9-3", "text": "Jenner absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1147.7, "output_tokens": 23, "input_tokens": 135}
+{"id": "1178423-1-8-2", "text": "Khan delivers a good length ball, and Agarwal launches it over the boundary for a massive six.", "latency_ms": 1144.7, "output_tokens": 23, "input_tokens": 149}
+{"id": "1540323-1-0-0", "text": "Koralalage bowls a wide delivery outside off, giving the batting side an extra run.", "latency_ms": 980.4, "output_tokens": 20, "input_tokens": 143}
+{"id": "1237124-0-4-3", "text": "Jordan delivers a good length and de Kock is caught. That's a wicket for South Africa.", "latency_ms": 1100.6, "output_tokens": 22, "input_tokens": 137}
+{"id": "1343780-1-10-0", "text": "The bowler delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 956.8, "output_tokens": 19, "input_tokens": 132}
+{"id": "1136618-0-14-5", "text": "Archer bowls a bouncer, and Russell hooks it over the boundary for a massive six.", "latency_ms": 997.4, "output_tokens": 20, "input_tokens": 151}
+{"id": "1400038-1-5-1", "text": "Oza delivers a good length and Diergaardt edges it, caught! That's a wicket!", "latency_ms": 1131.1, "output_tokens": 23, "input_tokens": 148}
+{"id": "1243395-0-7-2", "text": "The batter connects with the late cut off 143.1 km/h and sends it sailing for a boundary, four runs.", "latency_ms": 1369.0, "output_tokens": 28, "input_tokens": 138}
+{"id": "1472524-0-19-1", "text": "Ellis delivers another dot ball, keeping the scoreboard ticking over for the West Indies.", "latency_ms": 905.1, "output_tokens": 18, "input_tokens": 131}
+{"id": "1273726-1-8-3", "text": "The bowler finds the line and WIA Fernando is clean bowled.", "latency_ms": 807.6, "output_tokens": 16, "input_tokens": 131}
+{"id": "1138191-0-19-2", "text": "Fletcher bowls a short delivery, but it's called a no-ball, resulting in an extra run and a free hit for the next ball.", "latency_ms": 1463.1, "output_tokens": 30, "input_tokens": 138}
+{"id": "1249235-1-0-3", "text": "A no-ball from Kerr, giving the batter an extra run and setting up a free hit for the next delivery.", "latency_ms": 1186.0, "output_tokens": 24, "input_tokens": 135}
+{"id": "914235-0-9-2", "text": "Marsh delivers a good length ball, and McCullum edges it away to be caught.", "latency_ms": 961.2, "output_tokens": 19, "input_tokens": 144}
+{"id": "1033369-1-9-0", "text": "Porterfield manages to find a way to the boundary, taking two runs from the bouncer.", "latency_ms": 1033.0, "output_tokens": 21, "input_tokens": 127}
+{"id": "1498215-1-3-4", "text": "A wide delivery from the bowler, giving the batting side an extra run.", "latency_ms": 850.2, "output_tokens": 17, "input_tokens": 135}
+{"id": "1289034-1-12-2", "text": "Satterthwaite takes a single off the short delivery from Sharma, getting a quick run away.", "latency_ms": 1072.2, "output_tokens": 22, "input_tokens": 138}
+{"id": "1422133-1-16-4", "text": "A wide delivery from the bowler, giving the batting side an extra run.", "latency_ms": 854.3, "output_tokens": 17, "input_tokens": 152}
+{"id": "1182917-1-4-3", "text": "Langiatu absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1133.4, "output_tokens": 23, "input_tokens": 134}
+{"id": "1449019-0-12-3", "text": "A wide delivery from Supriya gives the batting side an extra run.", "latency_ms": 812.5, "output_tokens": 16, "input_tokens": 140}
+{"id": "1535423-0-0-5", "text": "Sesay bowls a no-ball, giving Patel an extra run and a free hit on the next delivery.", "latency_ms": 1122.3, "output_tokens": 23, "input_tokens": 150}
+{"id": "682949-1-2-5", "text": "Hafeez delivers, and Anamul Haque manages to sneak a single run.", "latency_ms": 946.1, "output_tokens": 19, "input_tokens": 130}
+{"id": "312295-1-5-2", "text": "A wide delivery from Joyce, giving the batting side an extra run.", "latency_ms": 758.9, "output_tokens": 15, "input_tokens": 134}
+{"id": "1546388-0-17-2", "text": "Sandaruwan bowls full and Momand is clean bowled! That's a massive wicket for Austria!", "latency_ms": 1129.5, "output_tokens": 23, "input_tokens": 146}
+{"id": "1485778-0-11-5", "text": "A good length delivery from the bowler and Boochatham manages to just defend it, resulting in a dot ball.", "latency_ms": 1225.4, "output_tokens": 25, "input_tokens": 131}
+{"id": "1332496-0-14-1", "text": "Ramjani delivers at 85 km/h outside off, and Maphosa manages to defend the ball for a dot.", "latency_ms": 1307.6, "output_tokens": 27, "input_tokens": 144}
+{"id": "1233959-0-14-0", "text": "Sodhi bowls a delivery and Shadab Khan absolutely smashes it over the boundary for six!", "latency_ms": 1103.4, "output_tokens": 22, "input_tokens": 137}
+{"id": "1422128-1-3-5", "text": "Salt hooks at the short ball from Dayal and manages to squeeze out a single run.", "latency_ms": 951.7, "output_tokens": 19, "input_tokens": 146}
+{"id": "1359536-1-14-3", "text": "Sharma delivers full at 135 km/h, and Klaasen connects beautifully with the square drive to send it racing to the boundary for four.", "latency_ms": 1641.1, "output_tokens": 34, "input_tokens": 152}
+{"id": "1421079-1-6-5", "text": "Main delivers a good length ball, and Hameed manages to just defend it, resulting in a dot ball.", "latency_ms": 1171.6, "output_tokens": 24, "input_tokens": 138}
+{"id": "1438093-0-14-6", "text": "Kolcunova drives that good length delivery and manages to squeeze two runs from the shot.", "latency_ms": 1041.7, "output_tokens": 21, "input_tokens": 140}
+{"id": "1304068-1-1-3", "text": "Du Plessis takes a quick single, then another, and finally a third, adding three runs to the total.", "latency_ms": 1236.9, "output_tokens": 25, "input_tokens": 135}
+{"id": "548343-0-0-0", "text": "A wide delivery from the bowler, giving the batting side an extra run.", "latency_ms": 855.1, "output_tokens": 17, "input_tokens": 146}
+{"id": "951411-1-16-4", "text": "Elwiss delivers full at 92.2 km/h, and Asmavia Iqbal is given out lbw.", "latency_ms": 1353.1, "output_tokens": 28, "input_tokens": 148}
+{"id": "734035-1-15-1", "text": "Yuvraj Singh bowls a short delivery, and Dhoni absolutely smashes it over the boundary for six!", "latency_ms": 1129.7, "output_tokens": 23, "input_tokens": 149}
+{"id": "1321274-0-11-1", "text": "The batter leaves that 133.1 km/h delivery alone, resulting in a solid dot ball.", "latency_ms": 1126.0, "output_tokens": 23, "input_tokens": 143}
+{"id": "1277084-1-23-2", "text": "Maharaj delivers a yorker at 88.9 km/h, and the batter manages to just nudge it for a dot ball.", "latency_ms": 1473.3, "output_tokens": 31, "input_tokens": 149}
+{"id": "1483777-1-2-0", "text": "A wide delivery from Jacob, giving the batting side an extra run.", "latency_ms": 759.8, "output_tokens": 15, "input_tokens": 129}
+{"id": "548330-1-18-1", "text": "Bollinger strikes at the off stump and Smith is caught! That's a crucial wicket for the bowling side.", "latency_ms": 1216.6, "output_tokens": 25, "input_tokens": 133}
+{"id": "1427422-0-6-4", "text": "Sormus bowls a no-ball outside off, giving Caruana an extra run and a free hit on the next delivery.", "latency_ms": 1308.7, "output_tokens": 27, "input_tokens": 147}
+{"id": "668953-0-4-5", "text": "Southee bowls a no-ball, giving Anamul Haque an extra run and a free hit on the next delivery.", "latency_ms": 1314.6, "output_tokens": 27, "input_tokens": 156}
+{"id": "1289034-1-34-2", "text": "Down takes a quick single off the short ball from Bisht, adding two runs to the total.", "latency_ms": 1044.2, "output_tokens": 21, "input_tokens": 136}
+{"id": "214742-0-20-3", "text": "Chanderpaul pulls that short delivery from Nehra and manages to squeeze two runs from the shot.", "latency_ms": 1090.8, "output_tokens": 22, "input_tokens": 143}
+{"id": "951409-1-3-0", "text": "Dottin delivers at 131 km/h and Krishnamurthy is caught after a mistimed pull.", "latency_ms": 1232.2, "output_tokens": 25, "input_tokens": 147}
+{"id": "1513763-1-3-2", "text": "Win bowls a delivery and Pangestuti is clean bowled.", "latency_ms": 706.4, "output_tokens": 14, "input_tokens": 131}
+{"id": "1216537-1-0-5", "text": "Arshdeep Singh bowls a wide outside off, but Stokes manages to find the boundary for four.", "latency_ms": 1050.3, "output_tokens": 21, "input_tokens": 145}
+{"id": "1494767-0-19-1", "text": "Baig bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 789.6, "output_tokens": 16, "input_tokens": 135}
+{"id": "1215140-0-15-0", "text": "Aizaz Khan smashes that 84.5 km/h delivery to the boundary for a massive four!", "latency_ms": 1176.2, "output_tokens": 24, "input_tokens": 143}
+{"id": "1082593-1-6-4", "text": "Smith delivers full at 91.2 km/h, and Lynn sends it soaring over the boundary for a massive six.", "latency_ms": 1269.7, "output_tokens": 26, "input_tokens": 143}
+{"id": "1082634-1-9-5", "text": "Tahir delivers a good length ball at 90.8 km/h, and Yuvraj Singh manages to keep it down for a dot ball.", "latency_ms": 1541.5, "output_tokens": 32, "input_tokens": 147}
+{"id": "392213-0-16-3", "text": "Singh bowls a good length delivery and van der Merwe is clean bowled.", "latency_ms": 903.9, "output_tokens": 18, "input_tokens": 134}
+{"id": "1528338-0-4-1", "text": "Malino bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 808.2, "output_tokens": 16, "input_tokens": 137}
+{"id": "1082644-1-17-4", "text": "Pandya delivers, and Kuldeep Yadav manages to sneak a single run.", "latency_ms": 902.4, "output_tokens": 18, "input_tokens": 133}
+{"id": "1520971-0-11-2", "text": "Slebsager bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 891.1, "output_tokens": 18, "input_tokens": 136}
+{"id": "433596-1-25-0", "text": "Johnson delivers a short ball at 143 km/h, and the batter manages to get through it for a dot ball.", "latency_ms": 1327.9, "output_tokens": 27, "input_tokens": 138}
+{"id": "1168512-1-21-1", "text": "Mithun takes a single off the short delivery from Chase, getting a quick run away.", "latency_ms": 982.0, "output_tokens": 20, "input_tokens": 138}
+{"id": "1487655-1-9-0", "text": "Oh, a no-ball here, and the next delivery will be a free hit!", "latency_ms": 898.8, "output_tokens": 18, "input_tokens": 138}
+{"id": "1197523-1-17-2", "text": "Kami takes a single off the full delivery, getting a quick run away.", "latency_ms": 861.1, "output_tokens": 17, "input_tokens": 137}
+{"id": "1529302-1-4-0", "text": "Kamboj bowls a short delivery, and the batter absolutely smashes it over the boundary for six!", "latency_ms": 1136.8, "output_tokens": 23, "input_tokens": 135}
+{"id": "1178408-0-15-5", "text": "Sandeep Sharma delivers, and the batter manages to sneak a single run.", "latency_ms": 839.4, "output_tokens": 17, "input_tokens": 134}
+{"id": "1529784-0-3-5", "text": "Georgota delivers a good length ball, and Dirannehelage manages to miss it completely, resulting in a dot ball.", "latency_ms": 1320.8, "output_tokens": 27, "input_tokens": 147}
+{"id": "1243395-1-42-0", "text": "Kumar delivers a full length ball to Curran, and the batter manages to keep it down for a dot ball.", "latency_ms": 1226.6, "output_tokens": 25, "input_tokens": 130}
+{"id": "419157-0-16-2", "text": "Duminy manages to find a single off the short delivery from Pietersen.", "latency_ms": 903.8, "output_tokens": 18, "input_tokens": 147}
+{"id": "914235-1-8-0", "text": "Henry delivers a good length ball, and Smith defends it solidly, resulting in a dot ball.", "latency_ms": 1058.8, "output_tokens": 21, "input_tokens": 143}
+{"id": "1540541-1-8-1", "text": "Gunaratne absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1148.1, "output_tokens": 23, "input_tokens": 136}
+{"id": "1473508-0-3-2", "text": "Iyer drives that full delivery straight down the ground and manages to sneak two runs.", "latency_ms": 909.3, "output_tokens": 18, "input_tokens": 148}
+{"id": "258463-1-4-4", "text": "Prior launches that full delivery over the boundary for a massive six!", "latency_ms": 716.4, "output_tokens": 14, "input_tokens": 146}
+{"id": "598048-1-8-4", "text": "Perera delivers to the off stump, and Kohli manages to sneak a single run.", "latency_ms": 938.1, "output_tokens": 19, "input_tokens": 131}
+{"id": "829751-1-2-5", "text": "Malinga delivers a short ball, and Warner manages to find the boundary for four.", "latency_ms": 960.9, "output_tokens": 19, "input_tokens": 144}
+{"id": "1519136-1-14-0", "text": "Tucker nudges the good length delivery from Draca for a single run.", "latency_ms": 843.8, "output_tokens": 17, "input_tokens": 137}
+{"id": "1425065-0-12-4", "text": "Fahima Khatun strikes! Harris is caught off a good length delivery, that's a wicket for Bangladesh!", "latency_ms": 1280.6, "output_tokens": 26, "input_tokens": 133}
+{"id": "1453915-0-14-3", "text": "Coetzee nudges the good length delivery from Rizan for a single run.", "latency_ms": 963.8, "output_tokens": 19, "input_tokens": 141}
+{"id": "966747-0-16-0", "text": "Mustafa delivers a yorker, and Mathews is unable to reach it, resulting in an lbw dismissal.", "latency_ms": 1199.0, "output_tokens": 24, "input_tokens": 151}
+{"id": "439147-1-37-5", "text": "McLaren delivers at 86.2 km/h, and Ramdin manages to just defend that one, resulting in a dot ball.", "latency_ms": 1474.7, "output_tokens": 30, "input_tokens": 135}
+{"id": "1494139-1-11-1", "text": "Turay nudges the delivery for a single run off Bwanali.", "latency_ms": 823.7, "output_tokens": 16, "input_tokens": 144}
+{"id": "1399143-0-18-6", "text": "Mustafa bowls a delivery and Bhavsar is caught. That's a wicket for Kuwait.", "latency_ms": 1060.1, "output_tokens": 21, "input_tokens": 136}
+{"id": "1426283-1-13-0", "text": "Kohli takes a single off the outside off, adding two runs to the total.", "latency_ms": 975.8, "output_tokens": 19, "input_tokens": 130}
+{"id": "1549973-0-7-4", "text": "Baldie bowls a wide delivery outside off, giving the batting side an extra run.", "latency_ms": 964.6, "output_tokens": 19, "input_tokens": 143}
+{"id": "1403297-0-5-5", "text": "Uniyal punches the ball through the off side for two runs off Kaveri.", "latency_ms": 959.1, "output_tokens": 19, "input_tokens": 144}
+{"id": "954741-1-15-6", "text": "Sorensen bowls a good length delivery and Tariq absolutely smashes it over the boundary for six!", "latency_ms": 1178.7, "output_tokens": 24, "input_tokens": 150}
+{"id": "1286683-0-17-1", "text": "Muslar gets a quick single off the square drive, taking advantage of the loose delivery.", "latency_ms": 960.1, "output_tokens": 19, "input_tokens": 135}
+{"id": "548374-1-17-1", "text": "Rao gets a quick single off that delivery, taking the single run.", "latency_ms": 804.3, "output_tokens": 16, "input_tokens": 135}
+{"id": "1335785-0-15-2", "text": "Khatun delivers at 79.8 km/h, and Tippoch manages to see that one through for a solid dot ball.", "latency_ms": 1465.3, "output_tokens": 30, "input_tokens": 137}
+{"id": "1304052-0-3-3", "text": "Rahane takes a quick single off the delivery, adding two runs to the total.", "latency_ms": 961.8, "output_tokens": 19, "input_tokens": 132}
+{"id": "406192-1-22-1", "text": "Simmons takes a single, then another, running two runs off Hauritz's delivery.", "latency_ms": 1016.1, "output_tokens": 20, "input_tokens": 132}
+{"id": "548319-0-7-5", "text": "The batter cuts that short delivery and manages to squeeze out a single run.", "latency_ms": 823.6, "output_tokens": 16, "input_tokens": 138}
+{"id": "951411-0-15-5", "text": "Edwards absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1115.6, "output_tokens": 22, "input_tokens": 131}
+{"id": "548330-1-0-1", "text": "Bollinger delivers, and Uthappa manages to find the boundary for a four.", "latency_ms": 954.9, "output_tokens": 19, "input_tokens": 136}
+{"id": "548326-1-9-3", "text": "Mishra bowls full at 95.8 km/h, and the batter launches it over the boundary for a massive six.", "latency_ms": 1377.5, "output_tokens": 28, "input_tokens": 152}
+{"id": "548319-1-7-5", "text": "Mathews delivers full at 121.5 km/h, and Gilchrist is caught after lofting the drive.", "latency_ms": 1285.3, "output_tokens": 26, "input_tokens": 147}
+{"id": "244510-0-0-1", "text": "Asif delivers, and Uthappa manages to see that one through for a solid dot ball.", "latency_ms": 1060.7, "output_tokens": 21, "input_tokens": 129}
+{"id": "1526851-0-8-1", "text": "Agbomadzie drives that 130 km/h full delivery straight to the fielder, but no run is scored.", "latency_ms": 1385.3, "output_tokens": 28, "input_tokens": 151}
+{"id": "1216537-0-9-1", "text": "Tyagi bowls full at 135.5 km/h, and Rahul launches a massive scoop over the boundary for six.", "latency_ms": 1340.8, "output_tokens": 27, "input_tokens": 149}
+{"id": "533311-1-15-6", "text": "Greenway gets a single off the full delivery from Mackay, taking a quick single to the cover.", "latency_ms": 1118.8, "output_tokens": 22, "input_tokens": 142}
+{"id": "226380-1-40-0", "text": "Hopes sweeps that delivery and manages to find three runs between the wickets.", "latency_ms": 860.0, "output_tokens": 17, "input_tokens": 143}
+{"id": "954737-1-8-2", "text": "Amini manages to get the wicket of Wilson, who is caught.", "latency_ms": 809.7, "output_tokens": 16, "input_tokens": 132}
+{"id": "392620-0-2-4", "text": "Watson takes a single off the good length delivery from Akhtar.", "latency_ms": 758.7, "output_tokens": 15, "input_tokens": 125}
+{"id": "635653-1-15-3", "text": "Herath delivers a good length ball to Miller, and it results in a dot ball.", "latency_ms": 961.8, "output_tokens": 19, "input_tokens": 134}
+{"id": "1549211-0-9-5", "text": "Koncharoenkai takes a single off the good length delivery from Siaka.", "latency_ms": 913.7, "output_tokens": 18, "input_tokens": 130}
+{"id": "1178405-0-17-5", "text": "Rashid Khan bowls a full delivery and clean bowled Morris, sending him back to the pavilion.", "latency_ms": 1146.5, "output_tokens": 23, "input_tokens": 135}
+{"id": "1178423-1-10-0", "text": "Pooran swings hard at the short ball from Ahmed and launches it over the boundary for a massive six!", "latency_ms": 1100.8, "output_tokens": 22, "input_tokens": 152}
+{"id": "1082637-0-15-4", "text": "Amla connects beautifully with the 126.9 km/h delivery, lofting it over the boundary for a massive six.", "latency_ms": 1435.1, "output_tokens": 29, "input_tokens": 155}
+{"id": "1545671-0-1-3", "text": "Soukhiya bowls full at 139 km/h, and Ihsan launches that one over the boundary for a massive six!", "latency_ms": 1485.7, "output_tokens": 30, "input_tokens": 151}
+{"id": "1483068-1-6-4", "text": "Pavelic delivers a short ball, and Likitha Yadav is run out.", "latency_ms": 950.9, "output_tokens": 19, "input_tokens": 141}
+{"id": "1216544-1-11-2", "text": "Gaikwad drives that full delivery down leg and manages to squeeze out a single run.", "latency_ms": 1023.2, "output_tokens": 20, "input_tokens": 149}
+{"id": "357962-0-37-0", "text": "Raj punches that one down leg and manages to sneak a single run.", "latency_ms": 829.3, "output_tokens": 16, "input_tokens": 139}
+{"id": "903597-1-15-4", "text": "Duminy delivers, and Kohli finds the boundary with a well-placed shot for four.", "latency_ms": 1057.7, "output_tokens": 21, "input_tokens": 133}
+{"id": "226380-1-14-1", "text": "Perera delivers a good length ball, and the batter misses it completely, resulting in a dot ball.", "latency_ms": 1090.6, "output_tokens": 22, "input_tokens": 138}
+{"id": "1177022-0-11-5", "text": "Dar launches that one over the boundary for a massive six!", "latency_ms": 691.3, "output_tokens": 13, "input_tokens": 141}
+{"id": "829783-0-11-0", "text": "Singh takes a single off the 90.2 km/h delivery, getting a quick run away.", "latency_ms": 1166.0, "output_tokens": 23, "input_tokens": 137}
+{"id": "734035-0-15-2", "text": "Kohli nudges the delivery outside off and manages to sneak two runs from the shot.", "latency_ms": 1003.6, "output_tokens": 20, "input_tokens": 136}
+{"id": "1178423-0-13-3", "text": "Warner pulls that delivery from Mujeeb Ur Rahman and smashes it to the boundary for a massive four!", "latency_ms": 1215.2, "output_tokens": 24, "input_tokens": 146}
+{"id": "1072314-1-3-0", "text": "Curran bowls full at 146.5 km/h, and Warner flicks it away for a boundary, four runs scored.", "latency_ms": 1438.2, "output_tokens": 29, "input_tokens": 143}
+{"id": "1531695-1-4-3", "text": "Tanveer bowls a delivery and Bhurtel absolutely smashes it to the boundary for a massive four!", "latency_ms": 1149.1, "output_tokens": 23, "input_tokens": 140}
+{"id": "1082635-1-3-1", "text": "Bumrah manages to get Pant caught off the delivery.", "latency_ms": 673.9, "output_tokens": 13, "input_tokens": 134}
+{"id": "419112-0-7-2", "text": "Bisla defends the 129.2 km/h delivery and manages to sneak two runs from the shot.", "latency_ms": 1244.8, "output_tokens": 25, "input_tokens": 148}
+{"id": "598021-1-18-5", "text": "Mahmood delivers at 127.2 km/h and Perera sends it soaring over the boundary for a massive six.", "latency_ms": 1362.5, "output_tokens": 28, "input_tokens": 146}
+{"id": "335997-1-3-1", "text": "Jayasuriya connects beautifully with the full delivery, sending it sailing to the boundary for a four.", "latency_ms": 1102.4, "output_tokens": 22, "input_tokens": 150}
+{"id": "734019-1-17-0", "text": "Bailey drives straight at Unadkat and manages to squeeze out a single run.", "latency_ms": 913.0, "output_tokens": 18, "input_tokens": 149}
+{"id": "1308234-1-18-1", "text": "Ameen gets a single off the good length delivery from Delaney with that punch.", "latency_ms": 958.3, "output_tokens": 19, "input_tokens": 142}
+{"id": "682955-1-12-0", "text": "The batter connects with the full delivery from Mathews and manages to squeeze two runs from the shot.", "latency_ms": 1046.8, "output_tokens": 21, "input_tokens": 142}
+{"id": "1529302-0-1-5", "text": "Samson leaves that 135 km/h delivery alone, and it results in a dot ball.", "latency_ms": 1100.7, "output_tokens": 22, "input_tokens": 148}
+{"id": "1310168-0-10-4", "text": "Gallagher delivers down leg, and Shah manages to just defend, resulting in a dot ball.", "latency_ms": 1047.7, "output_tokens": 21, "input_tokens": 128}
+{"id": "336010-0-8-1", "text": "Kumble delivers a full length ball at 90.3 km/h, and Taibu manages to defend it, resulting in a dot ball.", "latency_ms": 1520.4, "output_tokens": 31, "input_tokens": 143}
+{"id": "1499024-1-5-0", "text": "Yusuf delivers another dot ball, keeping the scoreboard ticking over for Denmark.", "latency_ms": 864.4, "output_tokens": 17, "input_tokens": 133}
+{"id": "1359530-1-1-5", "text": "Buttler is run out off the off stump! That's a massive wicket for the bowler!", "latency_ms": 1152.8, "output_tokens": 23, "input_tokens": 132}
+{"id": "1534068-0-12-0", "text": "Dalgaard bowls a good length, Georgota nudges to leg, but he is run out!", "latency_ms": 1043.0, "output_tokens": 21, "input_tokens": 146}
+{"id": "817209-1-20-5", "text": "Sarkar takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 1089.8, "output_tokens": 22, "input_tokens": 133}
+{"id": "1478910-0-16-3", "text": "Zampa delivers a yorker and the batter is out LBW.", "latency_ms": 760.6, "output_tokens": 15, "input_tokens": 129}
+{"id": "1182917-0-3-5", "text": "Solman delivers, and Kanno manages to find the boundary for a four.", "latency_ms": 859.9, "output_tokens": 17, "input_tokens": 133}
+{"id": "573024-0-15-5", "text": "Sammy bowls a no-ball, giving the batter an extra run and setting up a free hit for the next delivery.", "latency_ms": 1245.4, "output_tokens": 25, "input_tokens": 138}
+{"id": "1454391-1-40-2", "text": "Yadav bowls a good length delivery and the batter is clean bowled.", "latency_ms": 854.2, "output_tokens": 17, "input_tokens": 146}
+{"id": "1082644-0-9-5", "text": "Rayudu nudges the ball for a single off the good length delivery from Kuldeep Yadav.", "latency_ms": 1043.8, "output_tokens": 21, "input_tokens": 145}
+{"id": "1483068-0-4-1", "text": "A wide delivery from Yadav, giving the batting side an extra run.", "latency_ms": 815.1, "output_tokens": 16, "input_tokens": 148}
+{"id": "1359541-0-7-2", "text": "Gaikwad punches the ball through the off side for two runs.", "latency_ms": 806.2, "output_tokens": 16, "input_tokens": 144}
+{"id": "1463659-1-8-4", "text": "Umar drives that full delivery straight through the off side for two runs.", "latency_ms": 820.0, "output_tokens": 16, "input_tokens": 142}
+{"id": "1254059-1-9-0", "text": "Ali delivers at 87.8 km/h and Dhawan sends it soaring over the boundary for a massive six.", "latency_ms": 1226.0, "output_tokens": 25, "input_tokens": 139}
+{"id": "548331-1-1-5", "text": "The batter mistimes the pull at the short ball and is caught.", "latency_ms": 767.2, "output_tokens": 15, "input_tokens": 137}
+{"id": "1444546-1-35-1", "text": "Overdijk nudges the delivery for a single run off Toua.", "latency_ms": 823.6, "output_tokens": 16, "input_tokens": 146}
+{"id": "1277082-1-43-0", "text": "Jansen delivers a good length ball, and the batter manages to defend it, resulting in a dot ball.", "latency_ms": 1146.6, "output_tokens": 23, "input_tokens": 141}
+{"id": "1495658-1-1-0", "text": "Singh glances that delivery beautifully off the leg stump to smack a lovely boundary for four.", "latency_ms": 1014.4, "output_tokens": 20, "input_tokens": 147}
+{"id": "1277082-0-46-4", "text": "Bavuma nudges the good length delivery from Bumrah for a single run.", "latency_ms": 968.5, "output_tokens": 19, "input_tokens": 140}
+{"id": "1082638-1-15-1", "text": "Shankar takes a quick single off the delivery, adding two runs to the total.", "latency_ms": 953.3, "output_tokens": 19, "input_tokens": 133}
+{"id": "1254101-1-19-0", "text": "Avesh Khan delivers a good length ball, and Maxwell manages to find the boundary for four.", "latency_ms": 1032.4, "output_tokens": 21, "input_tokens": 145}
+{"id": "1298167-0-12-0", "text": "Ferguson delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 924.1, "output_tokens": 18, "input_tokens": 130}
+{"id": "1349137-0-3-2", "text": "Miyaji bowls a no-ball, giving Manishimwe an extra run and a free hit on the next delivery.", "latency_ms": 1274.4, "output_tokens": 26, "input_tokens": 154}
+{"id": "1136618-1-4-6", "text": "Narine delivers a short ball, and Tripathi manages to squeeze out a single run.", "latency_ms": 995.0, "output_tokens": 20, "input_tokens": 140}
+{"id": "966747-1-19-0", "text": "Chameera bowls a no-ball, giving the batter an extra run and a free hit on the next delivery.", "latency_ms": 1191.2, "output_tokens": 24, "input_tokens": 154}
+{"id": "1426283-0-14-1", "text": "Siraj delivers a good length ball at 123.3 km/h, and the batter manages to keep it down for a dot ball.", "latency_ms": 1503.2, "output_tokens": 31, "input_tokens": 147}
+{"id": "1176436-1-7-5", "text": "Beaumont pulls that short delivery and manages to squeeze two runs from the shot.", "latency_ms": 906.2, "output_tokens": 18, "input_tokens": 138}
+{"id": "1216537-0-17-1", "text": "A wide delivery from the bowler, giving the batting side an extra run.", "latency_ms": 860.5, "output_tokens": 17, "input_tokens": 136}
+{"id": "1505125-1-2-0", "text": "Hosein delivers at 82 km/h, and Liton Das manages to defend the ball, resulting in a dot ball.", "latency_ms": 1382.8, "output_tokens": 28, "input_tokens": 137}
+{"id": "1286901-1-18-2", "text": "Hoque takes a single off the short delivery, getting a quick run away.", "latency_ms": 858.4, "output_tokens": 17, "input_tokens": 135}
+{"id": "300435-1-14-1", "text": "Collingwood manages to get Southee caught off the delivery.", "latency_ms": 757.6, "output_tokens": 15, "input_tokens": 134}
+{"id": "548326-0-11-0", "text": "Hogg delivers to the off stump, and Dhawan manages to defend the ball, resulting in a dot ball.", "latency_ms": 1183.8, "output_tokens": 24, "input_tokens": 137}
+{"id": "1454391-1-38-5", "text": "Kerr gets a single from the square drive off Sharma's delivery.", "latency_ms": 762.2, "output_tokens": 15, "input_tokens": 132}
+{"id": "548374-0-9-4", "text": "Russell delivers, and Chitnis manages to find the boundary for a four.", "latency_ms": 897.8, "output_tokens": 18, "input_tokens": 137}
+{"id": "1327276-1-8-3", "text": "Chahal manages to get Fakhar Zaman caught off the delivery.", "latency_ms": 863.7, "output_tokens": 17, "input_tokens": 133}
+{"id": "1082638-1-5-3", "text": "McClenaghan delivers a full 140.2 km/h, and Dhawan manages to defend it, resulting in a dot ball.", "latency_ms": 1477.9, "output_tokens": 30, "input_tokens": 148}
+{"id": "1190605-1-2-2", "text": "A wide delivery from Zwilling gives the batting side an extra run.", "latency_ms": 781.6, "output_tokens": 15, "input_tokens": 130}
+{"id": "419165-1-18-4", "text": "Morkel delivers a good length ball, and Pollard is run out.", "latency_ms": 866.8, "output_tokens": 17, "input_tokens": 147}
+{"id": "1453519-0-16-3", "text": "Bhurtel connects beautifully with the full delivery, sending it sailing for a massive four!", "latency_ms": 1001.7, "output_tokens": 20, "input_tokens": 153}
+{"id": "357962-0-41-4", "text": "Gunn delivers a full length ball to the off stump, and Sharma manages to defend it, resulting in a dot ball.", "latency_ms": 1286.3, "output_tokens": 26, "input_tokens": 129}
+{"id": "1082637-0-6-1", "text": "The batter takes a single, running two runs off the full delivery from the bowler.", "latency_ms": 970.9, "output_tokens": 19, "input_tokens": 136}
+{"id": "1558573-0-2-1", "text": "Salcedo delivers a full 141.5 km/h, and the batter manages to dig it out for a solid dot ball.", "latency_ms": 1475.0, "output_tokens": 30, "input_tokens": 139}
+{"id": "1473146-0-8-3", "text": "Taylor bowls a short delivery, and Jatinder Singh cuts it beautifully to the boundary for four.", "latency_ms": 1051.1, "output_tokens": 21, "input_tokens": 147}
+{"id": "1473449-0-0-3", "text": "Boult delivers a yorker at 141.1 km/h and Narine is clean bowled.", "latency_ms": 1249.0, "output_tokens": 25, "input_tokens": 147}
+{"id": "1421078-1-1-4", "text": "Main bowls a no-ball, giving Suri an extra run and a free hit on the next delivery.", "latency_ms": 1111.3, "output_tokens": 22, "input_tokens": 152}
+{"id": "1427423-0-36-0", "text": "Singh charges down the pitch, but the bowler gets him! He is stumped!", "latency_ms": 1008.6, "output_tokens": 20, "input_tokens": 151}
+{"id": "1359480-1-19-1", "text": "Deshpande bowls a no-ball, adding an extra run and setting up a free hit for the next delivery.", "latency_ms": 1244.1, "output_tokens": 25, "input_tokens": 144}
+{"id": "1178405-1-9-3", "text": "Paul bowls a no-ball, giving the batters an extra run and setting up a free hit for the next delivery.", "latency_ms": 1267.6, "output_tokens": 25, "input_tokens": 142}
+{"id": "1190605-1-1-3", "text": "Landheer delivers a full length ball, and the batter defends it solidly, resulting in a dot ball.", "latency_ms": 1226.6, "output_tokens": 24, "input_tokens": 135}
+{"id": "1355841-1-0-6", "text": "Sok Srey Maov bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 1029.9, "output_tokens": 20, "input_tokens": 142}
+{"id": "1082635-1-4-4", "text": "Harbhajan Singh delivers a good length ball, and Samuels manages to see it through for a dot ball.", "latency_ms": 1216.8, "output_tokens": 24, "input_tokens": 133}
+{"id": "419165-0-4-0", "text": "Malinga delivers a short ball at 139.7 km/h, and Vijay manages to find the boundary for four.", "latency_ms": 1455.0, "output_tokens": 29, "input_tokens": 145}
+{"id": "1359541-0-17-2", "text": "Dube swings hard at 131.7 km/h and launches it over the boundary for a massive six!", "latency_ms": 1250.1, "output_tokens": 25, "input_tokens": 149}
+{"id": "1476991-1-26-5", "text": "The batter connects with the full delivery from Tshuma and manages to squeeze out two runs.", "latency_ms": 1041.0, "output_tokens": 20, "input_tokens": 142}
+{"id": "1317489-1-33-5", "text": "Smith defends the down leg delivery, keeping the scoreboard ticking over with a dot ball.", "latency_ms": 937.2, "output_tokens": 18, "input_tokens": 132}
+{"id": "1320977-1-0-3", "text": "Doyle-Calle takes a single off the good length delivery from Khadim.", "latency_ms": 935.9, "output_tokens": 18, "input_tokens": 138}
+{"id": "1260095-0-21-3", "text": "Raj takes a single off the short delivery from Cross, getting a quick run away.", "latency_ms": 977.7, "output_tokens": 19, "input_tokens": 122}
+{"id": "419125-1-4-3", "text": "Oh, a no-ball from the bowler, giving Dhawan an extra run and a free hit on the next delivery.", "latency_ms": 1306.9, "output_tokens": 26, "input_tokens": 154}
+{"id": "1359530-0-16-1", "text": "Thakur takes a single off Chahal's good length delivery, getting a quick run away.", "latency_ms": 1125.2, "output_tokens": 22, "input_tokens": 144}
+{"id": "560924-1-11-4", "text": "Flynn mistimes the pull at 92.7 km/h and is caught.", "latency_ms": 982.2, "output_tokens": 19, "input_tokens": 141}
+{"id": "1082644-0-8-5", "text": "Rayudu pulls that short delivery from Rajpoot and manages to squeeze out a single run.", "latency_ms": 1037.7, "output_tokens": 20, "input_tokens": 143}
+{"id": "676531-1-42-0", "text": "Simmons swings hard at the full delivery and launches it over the boundary for a massive six.", "latency_ms": 1027.2, "output_tokens": 20, "input_tokens": 146}
+{"id": "1199524-1-11-0", "text": "Barkat bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 861.9, "output_tokens": 17, "input_tokens": 138}
+{"id": "1419932-0-11-0", "text": "Kato delivers another dot ball, keeping the scoreboard ticking over for Malaysia.", "latency_ms": 808.7, "output_tokens": 16, "input_tokens": 134}
+{"id": "1447478-1-3-2", "text": "Khan pulls that short delivery from Danu and smashes it to the boundary for a massive four!", "latency_ms": 1121.5, "output_tokens": 22, "input_tokens": 147}
+{"id": "1304104-1-4-0", "text": "Marsh takes advantage of the outside off and smashes it to the boundary for a lovely four.", "latency_ms": 1012.8, "output_tokens": 20, "input_tokens": 131}
+{"id": "1098206-0-28-3", "text": "Dhawan hooks that short delivery and manages to squeeze out a single run.", "latency_ms": 865.7, "output_tokens": 17, "input_tokens": 142}
+{"id": "1335785-1-0-0", "text": "Sultana sweeps that delivery and manages to find a single run.", "latency_ms": 775.5, "output_tokens": 15, "input_tokens": 140}
+{"id": "734019-0-16-1", "text": "Karthik manages to find a way to the boundary, taking two runs from the bouncer.", "latency_ms": 1046.6, "output_tokens": 21, "input_tokens": 135}
+{"id": "1456130-1-6-1", "text": "Zon Lin takes a single off the delivery from Jilani, getting a quick run away.", "latency_ms": 1071.6, "output_tokens": 21, "input_tokens": 129}
+{"id": "1426283-0-14-2", "text": "Miller hooks the bouncer and manages to squeeze out a single run.", "latency_ms": 785.3, "output_tokens": 15, "input_tokens": 146}
+{"id": "65235-0-44-1", "text": "Klusener bowls a no-ball, giving the batter an extra run and a free hit on the next delivery.", "latency_ms": 1201.6, "output_tokens": 24, "input_tokens": 155}
+{"id": "1254059-1-12-4", "text": "Ali bowls a delivery and Shaw absolutely smashes it over the boundary for a massive six!", "latency_ms": 968.1, "output_tokens": 19, "input_tokens": 137}
+{"id": "1318379-0-14-8", "text": "Udeh bowls a wide delivery down leg, giving the batting side an extra run.", "latency_ms": 953.9, "output_tokens": 19, "input_tokens": 141}
+{"id": "1545671-0-5-0", "text": "Momend delivers, and the batter finds the boundary for a four.", "latency_ms": 765.3, "output_tokens": 15, "input_tokens": 131}
+{"id": "1491712-0-48-0", "text": "The batter flicks the delivery and is caught.", "latency_ms": 573.0, "output_tokens": 11, "input_tokens": 142}
+{"id": "734035-0-4-2", "text": "A wide delivery from the bowler, and Zol chooses to leave it, resulting in a dot ball.", "latency_ms": 1133.1, "output_tokens": 23, "input_tokens": 145}
+{"id": "1473508-0-5-0", "text": "The batter is caught off the delivery, resulting in a wicket for the fielding side.", "latency_ms": 998.2, "output_tokens": 20, "input_tokens": 136}
+{"id": "1082637-1-3-3", "text": "Smith punches that 141.7 km/h delivery and it races away for a boundary, four runs!", "latency_ms": 1188.5, "output_tokens": 24, "input_tokens": 147}
+{"id": "1539584-0-6-6", "text": "A no-ball from the bowler, giving Aikenhead an extra run and a free hit on the next delivery.", "latency_ms": 1232.9, "output_tokens": 25, "input_tokens": 153}
+{"id": "548354-0-8-3", "text": "Mahmood delivers full at 127 km/h, and Dravid finds the boundary for a four.", "latency_ms": 1182.9, "output_tokens": 24, "input_tokens": 146}
+{"id": "65236-0-4-2", "text": "Oh, a no-ball from the bowler, and Wishart swings at the short delivery, but it's a free hit coming up!", "latency_ms": 1414.4, "output_tokens": 29, "input_tokens": 146}
+{"id": "1422133-1-18-4", "text": "Bishnoi delivers a full length ball at 89.4 km/h, and Siraj manages to keep it down for a dot ball.", "latency_ms": 1544.1, "output_tokens": 32, "input_tokens": 146}
+{"id": "1375852-1-12-1", "text": "The batter manages to squeeze out a single run off that short delivery.", "latency_ms": 754.9, "output_tokens": 15, "input_tokens": 136}
+{"id": "1321294-1-2-4", "text": "Rassol punches that delivery through the off side for a lovely boundary, four runs added to the score.", "latency_ms": 1120.3, "output_tokens": 23, "input_tokens": 148}
+{"id": "548331-1-17-5", "text": "Awana delivers a short ball and Gayle is caught. That's a wicket for the Kings XI Punjab.", "latency_ms": 1167.2, "output_tokens": 24, "input_tokens": 145}
+{"id": "951419-0-19-4", "text": "Osborne nudges to leg, but he is run out! What a brilliant piece of fielding!", "latency_ms": 1092.4, "output_tokens": 22, "input_tokens": 147}
+{"id": "1355841-1-9-4", "text": "Oh, a wide delivery from Pheak, giving the batting side an extra run!", "latency_ms": 935.7, "output_tokens": 19, "input_tokens": 136}
+{"id": "1488321-0-7-2", "text": "The batter is caught off the 83.7 km/h delivery.", "latency_ms": 796.7, "output_tokens": 16, "input_tokens": 133}
+{"id": "1254093-0-9-3", "text": "Coulter-Nile bowls a sharp delivery and Phillips is clean bowled.", "latency_ms": 844.7, "output_tokens": 17, "input_tokens": 141}
+{"id": "734019-1-15-1", "text": "Parnell bowls full at 142 km/h, and the batter connects beautifully to send it racing to the boundary for four.", "latency_ms": 1389.6, "output_tokens": 29, "input_tokens": 151}
+{"id": "1304104-0-5-2", "text": "Patel delivers a good length ball, and Ashwin punches it through for a boundary, four runs.", "latency_ms": 1073.6, "output_tokens": 22, "input_tokens": 147}
+{"id": "1473487-0-3-5", "text": "Farooqi delivers a full 135.4 km/h and Sharma manages to just defend it, resulting in a dot ball.", "latency_ms": 1399.4, "output_tokens": 29, "input_tokens": 145}
+{"id": "1281418-1-6-1", "text": "Dhururu manages to find a single off the bouncer from Maguire.", "latency_ms": 891.3, "output_tokens": 18, "input_tokens": 136}
+{"id": "1545671-0-10-4", "text": "Ali manages to find a single off the bouncer, taking one run to the score.", "latency_ms": 933.2, "output_tokens": 19, "input_tokens": 136}
+{"id": "1359480-0-3-1", "text": "Pandya delivers a good length ball, and Conway manages to miss it completely, resulting in a dot ball.", "latency_ms": 1166.4, "output_tokens": 24, "input_tokens": 149}
+{"id": "875507-0-13-3", "text": "The batter manages to find a single off the bouncer from Ahmed, taking one run.", "latency_ms": 933.9, "output_tokens": 19, "input_tokens": 140}
+{"id": "954735-1-1-2", "text": "Murtagh bowls a short delivery and the batter is caught after attempting a slog sweep.", "latency_ms": 937.8, "output_tokens": 19, "input_tokens": 147}
+{"id": "923327-1-9-5", "text": "The batter drives straight to the fielder, but no run is scored off the 86.3 km/h delivery.", "latency_ms": 1237.2, "output_tokens": 26, "input_tokens": 144}
+{"id": "419112-1-12-0", "text": "Uthappa pulls that short delivery over the boundary for a massive six.", "latency_ms": 790.0, "output_tokens": 16, "input_tokens": 153}
+{"id": "1254101-1-6-3", "text": "De Villiers absolutely smashes that 132.3 km/h delivery for a massive boundary, four runs!", "latency_ms": 1211.0, "output_tokens": 25, "input_tokens": 139}
+{"id": "749773-1-41-5", "text": "McClenaghan takes a single, then another, and finally a third, running hard off the full delivery from Duminy.", "latency_ms": 1271.7, "output_tokens": 26, "input_tokens": 139}
+{"id": "319143-0-6-1", "text": "Watson takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 1029.2, "output_tokens": 21, "input_tokens": 125}
+{"id": "649103-1-14-2", "text": "Tahir bowls a wide delivery outside off, giving the batting side an extra run.", "latency_ms": 894.8, "output_tokens": 18, "input_tokens": 148}
+{"id": "1415749-1-5-3", "text": "Buttler absolutely smashes that full delivery for a massive boundary, sending the ball racing to the boundary for four!", "latency_ms": 1208.5, "output_tokens": 25, "input_tokens": 141}
+{"id": "1289034-1-48-4", "text": "Down pulls at the short ball from Goswami and manages to squeeze out a single run.", "latency_ms": 995.5, "output_tokens": 20, "input_tokens": 140}
+{"id": "1216525-1-17-2", "text": "Udana bowls a good length delivery and the batter is clean bowled.", "latency_ms": 803.6, "output_tokens": 16, "input_tokens": 152}
+{"id": "1532640-0-3-5", "text": "Nash delivers a short ball at 140.5 km/h, and Jegannathan manages to duck under it for a dot ball.", "latency_ms": 1497.4, "output_tokens": 31, "input_tokens": 146}
+{"id": "1216544-0-11-4", "text": "The batter punches the ball through the off side and manages to sneak three runs from the delivery.", "latency_ms": 1001.3, "output_tokens": 20, "input_tokens": 139}
+{"id": "1528545-0-3-4", "text": "Forbes defends the full delivery at 126.6 km/h, keeping the scoreboard ticking over with a dot ball.", "latency_ms": 1330.4, "output_tokens": 27, "input_tokens": 143}
+{"id": "1438075-0-13-4", "text": "Paul bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 759.4, "output_tokens": 15, "input_tokens": 136}
+{"id": "1359536-0-2-1", "text": "Gill cuts that short delivery from Kumar and manages to squeeze out three runs.", "latency_ms": 855.5, "output_tokens": 17, "input_tokens": 145}
+{"id": "1082635-1-3-5", "text": "Bumrah delivers full at 129.1 km/h, and Nair connects beautifully to smash a lovely four.", "latency_ms": 1338.3, "output_tokens": 27, "input_tokens": 151}
+{"id": "217648-0-27-1", "text": "Utseya delivers another dot ball, keeping the scoreboard ticking over for New Zealand.", "latency_ms": 910.9, "output_tokens": 18, "input_tokens": 133}
+{"id": "1307297-0-30-1", "text": "Maxwell bowls a delivery that sails over the boundary for a massive six.", "latency_ms": 813.6, "output_tokens": 16, "input_tokens": 136}
+{"id": "1254101-0-5-5", "text": "Garton delivers at 135.1 km/h and Dhawan smashes it to the boundary for a massive four!", "latency_ms": 1340.6, "output_tokens": 27, "input_tokens": 147}
+{"id": "1496545-0-8-4", "text": "Devine plays a late cut off the 82.5 km/h delivery and finds the boundary for four.", "latency_ms": 1192.2, "output_tokens": 24, "input_tokens": 146}
+{"id": "1267324-0-0-3", "text": "The batter misses that 135.1 km/h delivery, and the ball results in a dot ball.", "latency_ms": 1203.8, "output_tokens": 24, "input_tokens": 140}
+{"id": "1426266-1-10-4", "text": "Bishnoi delivers another dot ball, keeping the scoreboard ticking over for the Knight Riders.", "latency_ms": 1007.9, "output_tokens": 20, "input_tokens": 139}
+{"id": "548331-0-19-0", "text": "A wicket falls as the batter is caught off the delivery.", "latency_ms": 722.9, "output_tokens": 14, "input_tokens": 135}
+{"id": "1440449-1-0-3", "text": "Paramitha delivers a full 136 km/h outside off, and Zangmo manages to dig it out for a solid dot ball.", "latency_ms": 1525.1, "output_tokens": 31, "input_tokens": 146}
+{"id": "1450200-1-6-6", "text": "Bhardwaj delivers a short ball, and Ostergaard is caught after a top-edged hook.", "latency_ms": 1197.7, "output_tokens": 24, "input_tokens": 149}
+{"id": "734035-0-13-5", "text": "The batter is caught off the delivery, resulting in a wicket.", "latency_ms": 775.5, "output_tokens": 15, "input_tokens": 133}
+{"id": "1433374-0-5-2", "text": "A single run is taken as the batter guides the ball away from the bowler.", "latency_ms": 906.3, "output_tokens": 18, "input_tokens": 126}
+{"id": "1216537-1-1-5", "text": "Shami bowls a short delivery, and Uthappa absolutely smashes it over the boundary for a massive six!", "latency_ms": 1198.8, "output_tokens": 24, "input_tokens": 152}
+{"id": "1343684-0-27-0", "text": "Sharafu takes a single off the full delivery from Bhurtel, getting a quick run away.", "latency_ms": 1110.9, "output_tokens": 22, "input_tokens": 140}
+{"id": "64833-0-9-2", "text": "Khaled Mahmud bowls a no-ball, giving Mohammad Hafeez an extra run and a free hit on the next delivery.", "latency_ms": 1352.2, "output_tokens": 27, "input_tokens": 150}
+{"id": "664299-0-13-4", "text": "Letsoalo bowls full at 90.3 km/h and Rumana Ahmed is clean bowled.", "latency_ms": 1157.2, "output_tokens": 23, "input_tokens": 147}
+{"id": "1082635-1-9-3", "text": "Sharma delivers a full length ball and Rabada is caught.", "latency_ms": 732.9, "output_tokens": 14, "input_tokens": 133}
+{"id": "355993-0-16-5", "text": "Taylor bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 767.2, "output_tokens": 15, "input_tokens": 139}
+{"id": "392213-1-7-0", "text": "Carseldine manages to find a gap with that late cut, taking three runs from the delivery.", "latency_ms": 1073.8, "output_tokens": 21, "input_tokens": 146}
+{"id": "1359500-0-8-4", "text": "Chahal bowls a delivery and Rahul absolutely smashes it over the boundary for a massive six!", "latency_ms": 1059.2, "output_tokens": 21, "input_tokens": 138}
+{"id": "1444549-0-3-5", "text": "Thomas delivers a short ball at 88.3 km/h, and the batter manages to find the boundary for four.", "latency_ms": 1299.5, "output_tokens": 26, "input_tokens": 141}
+{"id": "1426086-0-13-3", "text": "A wide delivery from Sana gives the batting side an extra run.", "latency_ms": 776.5, "output_tokens": 15, "input_tokens": 134}
+{"id": "598021-1-4-2", "text": "Vihari takes advantage of the loose delivery and manages to squeeze out three runs.", "latency_ms": 924.8, "output_tokens": 18, "input_tokens": 131}
+{"id": "1519148-0-12-0", "text": "Sonam strikes at 140 km/h and Ainna Hamizah Hashim is given out lbw.", "latency_ms": 1258.5, "output_tokens": 25, "input_tokens": 140}
+{"id": "1473487-1-8-4", "text": "Archer takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 1050.2, "output_tokens": 21, "input_tokens": 128}
+{"id": "1462858-0-9-1", "text": "Mwatile bowls a short delivery, and the umpire calls it a wide, giving the batting side an extra run.", "latency_ms": 1298.2, "output_tokens": 26, "input_tokens": 136}
+{"id": "1299586-1-28-1", "text": "Aravind swings hard at 141.5 km/h and launches it over the boundary for a massive six!", "latency_ms": 1302.6, "output_tokens": 26, "input_tokens": 145}
+{"id": "433596-0-38-0", "text": "The batter takes a single, then another, running two runs off the good length delivery from Razzaq.", "latency_ms": 1156.8, "output_tokens": 23, "input_tokens": 134}
+{"id": "1316647-0-21-2", "text": "Paul bowls a no-ball, giving Wolvaardt an extra run and a free hit on the next delivery.", "latency_ms": 1203.9, "output_tokens": 24, "input_tokens": 149}
+{"id": "1398296-1-0-11", "text": "Ura takes the short ball at 145.2 km/h and launches it over the boundary for a massive six.", "latency_ms": 1331.0, "output_tokens": 27, "input_tokens": 145}
+{"id": "1183545-0-2-5", "text": "Vlaeminck delivers a good length and the batter is caught.", "latency_ms": 760.2, "output_tokens": 15, "input_tokens": 138}
+{"id": "1320978-0-3-0", "text": "Fitzgerald bowls full at 148.1 km/h, and the batter connects beautifully to send it racing to the boundary for four.", "latency_ms": 1523.6, "output_tokens": 31, "input_tokens": 144}
+{"id": "1187023-0-46-0", "text": "Pollard swings hard at Shami's 136 km/h delivery and launches it over the boundary for a massive six!", "latency_ms": 1336.4, "output_tokens": 27, "input_tokens": 144}
+{"id": "1029003-1-39-1", "text": "Dockrell absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1102.7, "output_tokens": 22, "input_tokens": 133}
+{"id": "875491-0-5-1", "text": "A wide delivery from Mooney gives the batting side an extra run.", "latency_ms": 766.9, "output_tokens": 15, "input_tokens": 135}
+{"id": "1177022-1-0-4", "text": "The batter finds the boundary with that delivery, sending the ball sailing for a four.", "latency_ms": 908.8, "output_tokens": 18, "input_tokens": 129}
+{"id": "1488344-0-2-1", "text": "The batter hooks that 136.4 km/h delivery and manages to find the boundary for four.", "latency_ms": 1143.1, "output_tokens": 23, "input_tokens": 143}
+{"id": "1349137-0-15-2", "text": "Akayezu defends the 89.7 km/h delivery, keeping the scoreboard ticking over with a solid dot ball.", "latency_ms": 1320.9, "output_tokens": 27, "input_tokens": 141}
+{"id": "335348-0-3-3", "text": "Sangakkara takes advantage of the loose delivery and manages to squeeze out three runs.", "latency_ms": 933.0, "output_tokens": 19, "input_tokens": 128}
+{"id": "1420532-1-34-1", "text": "Rajbanshi bowls a delivery and Green is clean bowled.", "latency_ms": 820.9, "output_tokens": 16, "input_tokens": 140}
+{"id": "1082636-1-6-5", "text": "Choudhary delivers a good length ball, and de Grandhomme manages to defend it, resulting in a dot ball.", "latency_ms": 1285.8, "output_tokens": 26, "input_tokens": 154}
+{"id": "1515216-1-19-2", "text": "Kelly delivers, and Norris manages to find the boundary for a four.", "latency_ms": 762.5, "output_tokens": 15, "input_tokens": 134}
+{"id": "1453916-0-3-1", "text": "Banunaek bowls a no-ball outside off, giving Pradhan an extra run and a free hit on the next delivery.", "latency_ms": 1327.8, "output_tokens": 27, "input_tokens": 153}
+{"id": "239913-0-1-3", "text": "Mahwire bowls a no-ball, giving the batter an extra run and setting up a free hit for the next delivery.", "latency_ms": 1233.2, "output_tokens": 25, "input_tokens": 140}
+{"id": "598048-1-17-3", "text": "Sharma bowls full at 142.1 km/h, and the batter smashes it to the boundary for a massive four!", "latency_ms": 1420.6, "output_tokens": 29, "input_tokens": 151}
+{"id": "1473487-1-4-4", "text": "Bumrah delivers a good length and Hetmyer mistimes the pull, resulting in a catch.", "latency_ms": 1100.6, "output_tokens": 22, "input_tokens": 148}
+{"id": "1488321-1-12-3", "text": "Chadha takes a single off the short delivery from Rahayu, getting a quick run away.", "latency_ms": 1097.7, "output_tokens": 22, "input_tokens": 137}
+{"id": "954737-1-11-3", "text": "The batter digs out the full delivery, and it results in a dot ball.", "latency_ms": 865.7, "output_tokens": 17, "input_tokens": 133}
+{"id": "1136618-1-16-5", "text": "Klaasen drives straight through the line, taking a single to finish the over.", "latency_ms": 968.8, "output_tokens": 19, "input_tokens": 148}
+{"id": "1217741-1-1-5", "text": "Hoque delivers at 135.1 km/h, and the batter leaves it alone for a solid dot ball.", "latency_ms": 1282.7, "output_tokens": 26, "input_tokens": 140}
+{"id": "1267324-0-8-0", "text": "Taylor bowls a wide delivery outside off, giving the batting side an extra run.", "latency_ms": 873.1, "output_tokens": 17, "input_tokens": 133}
+{"id": "936139-0-28-4", "text": "Pretorius delivers at 96.9 km/h and Warner finds the boundary for a four.", "latency_ms": 1142.6, "output_tokens": 23, "input_tokens": 137}
+{"id": "1178423-1-10-4", "text": "Ahmed delivers, and Pooran is caught. That's a wicket for the bowler.", "latency_ms": 1046.0, "output_tokens": 21, "input_tokens": 135}
+{"id": "1456861-1-15-3", "text": "Soe delivers full at 94.5 km/h, and Bibi is run out.", "latency_ms": 1049.2, "output_tokens": 21, "input_tokens": 140}
+{"id": "1512753-0-13-0", "text": "A dot ball from the bowler keeps the scoreboard ticking over for Pakistan.", "latency_ms": 813.1, "output_tokens": 16, "input_tokens": 134}
+{"id": "1554978-0-10-2", "text": "Fletcher bowls a yorker and Mupachikwa is clean bowled.", "latency_ms": 937.6, "output_tokens": 18, "input_tokens": 141}
+{"id": "1332496-1-11-5", "text": "Nehonde delivers a good length ball, and Ali Shah defends it solidly, resulting in a dot ball.", "latency_ms": 1187.7, "output_tokens": 24, "input_tokens": 149}
+{"id": "1359541-0-11-2", "text": "Gaikwad connects beautifully with the full delivery, lofting it over the boundary for a massive six.", "latency_ms": 1138.3, "output_tokens": 23, "input_tokens": 156}
+{"id": "1473449-1-10-5", "text": "Yadav connects beautifully with the 149.3 km/h delivery, lofting it over the boundary for a massive six.", "latency_ms": 1424.7, "output_tokens": 29, "input_tokens": 153}
+{"id": "1359500-0-18-4", "text": "Pooran drives that full delivery from Holder and manages to squeeze out a single run.", "latency_ms": 924.9, "output_tokens": 18, "input_tokens": 144}
+{"id": "1510311-1-2-0", "text": "Bell strikes at 90.6 km/h and Koncharoenkai is caught! That's a wicket for Scotland!", "latency_ms": 1377.7, "output_tokens": 28, "input_tokens": 140}
+{"id": "1529268-0-4-5", "text": "Siraj bowls a bouncer, and the batter manages to squeeze out two runs.", "latency_ms": 929.2, "output_tokens": 18, "input_tokens": 138}
+{"id": "1161230-0-16-5", "text": "A single run is taken as the batter guides the ball away from the bowler.", "latency_ms": 914.1, "output_tokens": 18, "input_tokens": 127}
+{"id": "1172929-1-15-1", "text": "Oh, a no-ball from Magar! That's an extra run, and Omar will face a free hit next ball.", "latency_ms": 1332.0, "output_tokens": 26, "input_tokens": 140}
+{"id": "1412533-1-2-3", "text": "Koda bowls full at 141.6 km/h and Podosky launches a massive scoop over the boundary for six!", "latency_ms": 1384.1, "output_tokens": 28, "input_tokens": 148}
+{"id": "565813-0-46-4", "text": "Finn delivers a good length outside off, and Dhoni manages to find the boundary for four.", "latency_ms": 1068.8, "output_tokens": 21, "input_tokens": 133}
+{"id": "1426266-1-12-0", "text": "The batter glances that delivery and manages to sneak two runs from the bowling of Joseph.", "latency_ms": 968.9, "output_tokens": 19, "input_tokens": 143}
+{"id": "1302350-1-6-4", "text": "Klein delivers at 131.2 km/h, and Hope manages to just defend that one, resulting in a dot ball.", "latency_ms": 1456.1, "output_tokens": 29, "input_tokens": 132}
+{"id": "1535423-1-11-1", "text": "Sesay takes a quick single, then another, and finally a third, running hard off that short delivery.", "latency_ms": 1199.0, "output_tokens": 24, "input_tokens": 137}
+{"id": "792295-0-30-2", "text": "Mendis delivers a short ball at 91 km/h, and Sharma manages to defend it, resulting in a dot ball.", "latency_ms": 1382.1, "output_tokens": 28, "input_tokens": 145}
+{"id": "1526697-0-19-0", "text": "Essoun delivers a good length ball, and the batter manages to find a way to sneak two runs.", "latency_ms": 1108.3, "output_tokens": 22, "input_tokens": 136}
+{"id": "1438075-0-18-0", "text": "Robson delivers a good length, and the batter sends it soaring over the boundary for six.", "latency_ms": 1020.4, "output_tokens": 20, "input_tokens": 136}
+{"id": "335352-0-23-0", "text": "Ojha delivers a good length ball, and Raqibul Hasan manages to just defend it, resulting in a dot ball.", "latency_ms": 1333.8, "output_tokens": 27, "input_tokens": 143}
+{"id": "1327276-0-1-0", "text": "Rahul manages to find a single off the short delivery, taking one run.", "latency_ms": 913.5, "output_tokens": 18, "input_tokens": 133}
+{"id": "734035-0-9-2", "text": "That's a massive six over the boundary! The batter absolutely smashes it for six!", "latency_ms": 973.5, "output_tokens": 19, "input_tokens": 136}
+{"id": "419157-1-17-3", "text": "McLaren delivers a good length ball down leg, and Vinay Kumar manages to defend it for a dot ball.", "latency_ms": 1244.3, "output_tokens": 25, "input_tokens": 147}
+{"id": "566938-1-6-5", "text": "Briggs delivers full at 89.4 km/h, and Warner absolutely hammers it over the boundary for a massive six!", "latency_ms": 1377.6, "output_tokens": 28, "input_tokens": 143}
+{"id": "1304068-0-9-2", "text": "Uthappa takes a single off the good length delivery from Ahmed, getting a quick run away.", "latency_ms": 1053.9, "output_tokens": 21, "input_tokens": 142}
+{"id": "954741-1-7-3", "text": "Anwar takes a single off the outside off, getting a quick run away from Young.", "latency_ms": 934.8, "output_tokens": 19, "input_tokens": 127}
+{"id": "1176433-0-14-2", "text": "Marsh delivers a short ball and the batter is caught.", "latency_ms": 625.8, "output_tokens": 12, "input_tokens": 135}
+{"id": "392213-1-13-2", "text": "Pathan cuts that delivery beautifully, sending it sailing to the boundary for a lovely four.", "latency_ms": 960.8, "output_tokens": 19, "input_tokens": 145}
+{"id": "1033369-0-43-0", "text": "The batter sweeps the delivery and manages to find two runs between the wickets.", "latency_ms": 854.9, "output_tokens": 17, "input_tokens": 140}
+{"id": "1549525-0-17-2", "text": "Marumani takes a quick single off the delivery, adding two runs to the total.", "latency_ms": 948.6, "output_tokens": 19, "input_tokens": 131}
+{"id": "501240-1-5-2", "text": "Botha delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 922.8, "output_tokens": 18, "input_tokens": 134}
+{"id": "903597-1-28-5", "text": "Behardien delivers another dot ball, keeping the scoreboard ticking over for India.", "latency_ms": 871.2, "output_tokens": 17, "input_tokens": 133}
+{"id": "1216531-0-19-0", "text": "Shami delivers at 139.3 km/h and Morris connects beautifully with the drive to send it racing to the boundary for four.", "latency_ms": 1466.4, "output_tokens": 30, "input_tokens": 151}
+{"id": "1298151-1-11-5", "text": "Ackermann launches that full delivery over the boundary for a massive six!", "latency_ms": 773.5, "output_tokens": 15, "input_tokens": 148}
+{"id": "1529784-1-2-5", "text": "Dirannehelage bowls a wide delivery, giving the batting side an extra run.", "latency_ms": 915.2, "output_tokens": 18, "input_tokens": 136}
+{"id": "1359541-0-17-4", "text": "Ahmed bowls a no-ball, giving Conway an extra run and setting up a free hit for the next delivery.", "latency_ms": 1190.5, "output_tokens": 24, "input_tokens": 155}
+{"id": "734019-1-12-0", "text": "Saha glances that delivery away for three runs, keeping the scoreboard ticking over nicely.", "latency_ms": 958.0, "output_tokens": 19, "input_tokens": 135}
+{"id": "1426266-0-1-2", "text": "Arora delivers a good length ball, and Rahul manages to just defend it, resulting in a dot ball.", "latency_ms": 1152.0, "output_tokens": 23, "input_tokens": 140}
+{"id": "548354-0-15-5", "text": "Chawla delivers at 90.6 km/h and the batter mistimes the pull, resulting in a catch.", "latency_ms": 1278.7, "output_tokens": 26, "input_tokens": 145}
+{"id": "954741-1-1-3", "text": "Young bowls full at 131 km/h and the batter is caught after attempting a flick.", "latency_ms": 1048.2, "output_tokens": 21, "input_tokens": 141}
+{"id": "1558573-0-14-2", "text": "Oh, a no-ball from Salcedo! That's an extra run and a free hit is coming up for the next delivery.", "latency_ms": 1385.2, "output_tokens": 28, "input_tokens": 149}
+{"id": "1458411-1-12-3", "text": "Akter delivers another dot ball, keeping the scoreboard ticking over for Ireland.", "latency_ms": 809.0, "output_tokens": 16, "input_tokens": 134}
+{"id": "936143-1-41-0", "text": "Warner gets a single from the punch off the good length delivery.", "latency_ms": 766.9, "output_tokens": 15, "input_tokens": 140}
+{"id": "501224-1-4-0", "text": "Ahmed delivers at 129 km/h and Sangakkara smashes it to the boundary for a massive four!", "latency_ms": 1295.4, "output_tokens": 26, "input_tokens": 139}
+{"id": "1534051-1-5-4", "text": "Aneesh Kumar delivers another dot ball, keeping the scoreboard ticking over at a steady pace.", "latency_ms": 1002.5, "output_tokens": 20, "input_tokens": 132}
+{"id": "1438091-1-17-8", "text": "Oh, a no-ball from Romani! Kolcunova gets a free hit coming up, that's a big change in the rhythm.", "latency_ms": 1445.5, "output_tokens": 30, "input_tokens": 157}
+{"id": "919613-0-49-1", "text": "Wilson cuts that short delivery from Jongwe and manages to squeeze out a single run.", "latency_ms": 910.3, "output_tokens": 18, "input_tokens": 141}
+{"id": "65269-0-48-0", "text": "McGrath delivers at 140.7 km/h, and White defends the ball, resulting in a dot ball.", "latency_ms": 1332.5, "output_tokens": 27, "input_tokens": 139}
+{"id": "1359480-1-12-0", "text": "The batter punches the ball through the off side for a single run.", "latency_ms": 750.5, "output_tokens": 15, "input_tokens": 144}
+{"id": "1395032-1-4-1", "text": "Rathnayake is run out after a defensive push against McColl's delivery.", "latency_ms": 947.0, "output_tokens": 19, "input_tokens": 142}
+{"id": "1473449-0-3-4", "text": "Ashwani Kumar is beaten by the slog, and the batter sends it soaring over the boundary for six.", "latency_ms": 1133.6, "output_tokens": 23, "input_tokens": 141}
+{"id": "1358092-0-46-0", "text": "Aravind takes a single off the good length delivery, getting a quick run away.", "latency_ms": 932.2, "output_tokens": 19, "input_tokens": 128}
+{"id": "734021-0-19-3", "text": "Steyn delivers a good length ball, but Rana manages to find the boundary with a defensive push for four.", "latency_ms": 1210.6, "output_tokens": 25, "input_tokens": 153}
+{"id": "419157-0-7-5", "text": "Rayudu takes a single off the good length delivery, getting a quick run away.", "latency_ms": 878.3, "output_tokens": 18, "input_tokens": 139}
+{"id": "419125-0-16-6", "text": "Badrinath absolutely smashes that one for a boundary, sending the ball racing to the boundary for four!", "latency_ms": 1173.9, "output_tokens": 24, "input_tokens": 137}
+{"id": "1299586-1-44-5", "text": "Mustafa drives that full delivery from Khan and manages to squeeze out a single run.", "latency_ms": 894.2, "output_tokens": 18, "input_tokens": 143}
+{"id": "423787-1-14-0", "text": "McCullum delivers a good length and Hussey is caught. That's a wicket for New Zealand.", "latency_ms": 1134.3, "output_tokens": 23, "input_tokens": 131}
+{"id": "1447478-0-18-0", "text": "Murtaza delivers a good length ball to Aung, and the batter manages to keep it down for a dot ball.", "latency_ms": 1264.3, "output_tokens": 26, "input_tokens": 144}
+{"id": "1515216-0-4-5", "text": "Paul takes a quick single, then another, and finally a third, running hard off that short delivery.", "latency_ms": 1062.7, "output_tokens": 22, "input_tokens": 136}
+{"id": "1273737-1-9-0", "text": "Agar manages to get the batter caught off that delivery.", "latency_ms": 647.0, "output_tokens": 13, "input_tokens": 128}
+{"id": "1485940-1-2-4", "text": "McMullen delivers a short ball down leg, and Sah manages to defend it, resulting in a dot ball.", "latency_ms": 1186.6, "output_tokens": 24, "input_tokens": 135}
+{"id": "392620-1-33-1", "text": "Symonds delivers another dot ball, keeping the scoreboard ticking over for Pakistan.", "latency_ms": 798.8, "output_tokens": 16, "input_tokens": 132}
+{"id": "1529302-0-6-3", "text": "Sharma takes a quick single off the delivery, adding two runs to the total.", "latency_ms": 907.2, "output_tokens": 18, "input_tokens": 132}
+{"id": "392620-1-20-4", "text": "Akmal defends the full delivery at 90.7 km/h, keeping the scoreboard ticking over with a dot ball.", "latency_ms": 1264.2, "output_tokens": 26, "input_tokens": 143}
+{"id": "829751-1-4-5", "text": "The batter mistimes the pull at 142.7 km/h and is caught.", "latency_ms": 999.7, "output_tokens": 20, "input_tokens": 147}
+{"id": "548343-0-8-4", "text": "Ashwin delivers to the off stump, and the batter manages to keep the score down with a dot ball.", "latency_ms": 1123.6, "output_tokens": 23, "input_tokens": 131}
+{"id": "1425654-0-13-0", "text": "Rainey delivers a full ball at 86.8 km/h, and Chaiwai manages to get through it for a dot ball.", "latency_ms": 1508.7, "output_tokens": 31, "input_tokens": 142}
+{"id": "1528539-0-5-5", "text": "Dottin drives straight to the fielder, but no run is scored off the delivery from Iqbal.", "latency_ms": 1194.8, "output_tokens": 24, "input_tokens": 141}
+{"id": "1438095-0-4-7", "text": "A wide delivery from Kolcunova gives the batting side an extra run.", "latency_ms": 854.1, "output_tokens": 17, "input_tokens": 136}
+{"id": "1304052-0-3-5", "text": "Rahane nudges the delivery and manages to find the boundary for four.", "latency_ms": 845.0, "output_tokens": 17, "input_tokens": 152}
+{"id": "419112-1-11-5", "text": "Uthappa takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 1090.7, "output_tokens": 22, "input_tokens": 134}
+{"id": "426392-1-5-1", "text": "Hussey pulls that short delivery from Razzaq and smashes it to the boundary for a massive four!", "latency_ms": 1183.4, "output_tokens": 24, "input_tokens": 142}
+{"id": "1444947-0-5-2", "text": "Danikula defends the 145 km/h delivery to the leg stump, keeping the scoreboard ticking over with a dot ball.", "latency_ms": 1364.8, "output_tokens": 28, "input_tokens": 146}
+{"id": "1229824-1-2-4", "text": "Damarell takes advantage of the outside off and smashes it to the boundary for a four.", "latency_ms": 1046.7, "output_tokens": 21, "input_tokens": 142}
+{"id": "954743-0-15-1", "text": "Javed punches that good length delivery down leg and manages to sneak a single run.", "latency_ms": 895.6, "output_tokens": 18, "input_tokens": 136}
+{"id": "1456130-1-13-6", "text": "Dias delivers another dot ball, keeping the scoreboard ticking over for Myanmar.", "latency_ms": 804.8, "output_tokens": 16, "input_tokens": 130}
+{"id": "1082635-0-17-2", "text": "Pandya connects beautifully with the full delivery, lofting it over the boundary for a massive six.", "latency_ms": 1072.4, "output_tokens": 22, "input_tokens": 152}
+{"id": "1289034-0-32-2", "text": "Rowe bowls a short delivery and Raj is caught after a top-edged hook.", "latency_ms": 897.9, "output_tokens": 18, "input_tokens": 146}
+{"id": "406192-0-26-6", "text": "Ponting takes a single off the short delivery from Gayle, getting a quick run away.", "latency_ms": 970.1, "output_tokens": 20, "input_tokens": 126}
+{"id": "1082644-1-7-5", "text": "Pathan swings hard at the 90 km/h delivery and launches it over the boundary for a massive six.", "latency_ms": 1179.7, "output_tokens": 24, "input_tokens": 149}
+{"id": "1473449-1-1-5", "text": "Oh, a no-ball from Rana! Sharma is facing a free hit now after that extra run.", "latency_ms": 1092.0, "output_tokens": 22, "input_tokens": 137}
+{"id": "1419919-0-5-3", "text": "A wide delivery from Yasumoto, giving the batting side an extra run.", "latency_ms": 856.3, "output_tokens": 17, "input_tokens": 143}
+{"id": "734019-0-19-2", "text": "Shami manages to find a single off the delivery from Patel.", "latency_ms": 706.2, "output_tokens": 14, "input_tokens": 133}
+{"id": "1200182-1-40-0", "text": "S Ismail takes a single off the delivery from Bisht, adding one to the score.", "latency_ms": 1000.4, "output_tokens": 20, "input_tokens": 129}
+{"id": "1296031-0-16-3", "text": "Wetoto defends the 93.1 km/h delivery, but somehow manages to find the boundary for four.", "latency_ms": 1233.2, "output_tokens": 25, "input_tokens": 149}
+{"id": "1359536-0-19-3", "text": "Shanaka takes a single off the delivery, adding one run to the score.", "latency_ms": 896.8, "output_tokens": 18, "input_tokens": 133}
+{"id": "1422128-0-14-1", "text": "Patidar takes a single off the delivery, getting a quick run to the non-striker.", "latency_ms": 1049.4, "output_tokens": 21, "input_tokens": 134}
+{"id": "1307297-0-15-0", "text": "De Silva cuts that short delivery from Labuschagne and manages to sneak two runs away.", "latency_ms": 947.7, "output_tokens": 19, "input_tokens": 142}
+{"id": "1422133-1-6-6", "text": "The batter punches that delivery and manages to sneak a single run.", "latency_ms": 720.6, "output_tokens": 14, "input_tokens": 148}
+{"id": "1359530-1-10-3", "text": "The batter singles off Roy's full delivery, taking a single to get to one run.", "latency_ms": 949.8, "output_tokens": 19, "input_tokens": 138}
+{"id": "1472524-1-4-2", "text": "David connects beautifully with that 145.6 km/h delivery, lofting it over the boundary for a massive six.", "latency_ms": 1326.8, "output_tokens": 27, "input_tokens": 147}
+{"id": "1443778-0-9-0", "text": "Yousuf delivers at 132.5 km/h, and George manages to just defend that one, resulting in a dot ball.", "latency_ms": 1475.2, "output_tokens": 30, "input_tokens": 136}

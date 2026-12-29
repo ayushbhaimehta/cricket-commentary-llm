@@ -1,0 +1,12 @@
+# This profile still creates billable resources. See FREE_TRIAL.md before using it.
+# Set the project separately with TF_VAR_project_id. No project or billing identifiers here.
+backup_model                 = "own"
+model_file                   = "cricket-commentary-qwen3-4b-v2-Q4_K_M.gguf"
+backup_model_file            = "qwen3-4b-instruct-2507-base-Q4_K_M.gguf"
+llm_environment              = "prod"
+llm_gpu_enabled              = false
+llm_min_instances            = 0
+llm_max_instances            = 1
+commentary_api_max_instances = 1
+enable_api_hub               = false
+github_repository_id         = ""

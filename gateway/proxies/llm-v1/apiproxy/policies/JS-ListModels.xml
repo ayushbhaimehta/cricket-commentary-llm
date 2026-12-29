@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Javascript continueOnError="false" enabled="true" timeLimit="200" name="JS-ListModels">
+  <DisplayName>JS-ListModels</DisplayName>
+  <IncludeURL>jsc://common.js</IncludeURL>
+  <ResourceURL>jsc://list-models.js</ResourceURL>
+</Javascript>

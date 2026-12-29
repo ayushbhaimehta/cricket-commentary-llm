@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The header list starts again from nothing, so a header the backend adds one day (a debug host, a server version) does not reach the
+     client. Only our own values are put back; AM-Guardrail adds the one thing a client may see from the backend. For errors
+     sf-errors-v1 does the same.
+     No script, and no value here that can be missing, so nothing can fail after the line is written. continueOnError all the same:
+     the line is worth more than a clean header list. -->
+<AssignMessage continueOnError="true" enabled="true" name="AM-ClientHeaders">
+  <DisplayName>AM-ClientHeaders</DisplayName>
+  <Remove>
+    <Headers/>
+  </Remove>
+  <Set>
+    <Headers>
+      <Header name="Content-Type">application/json</Header>
+      <Header name="X-Request-Id">{gateway.request.id}</Header>
+    </Headers>
+  </Set>
+  <AssignTo createNew="false" transport="http" type="response">response</AssignTo>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

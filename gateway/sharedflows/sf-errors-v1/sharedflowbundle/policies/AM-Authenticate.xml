@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- HTTP asks for this header on every 401 (RFC 9110); RFC 6750 adds the reason for a bearer token. -->
+<AssignMessage continueOnError="true" enabled="true" name="AM-Authenticate">
+  <DisplayName>AM-Authenticate</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="WWW-Authenticate">{gateway.error.www_authenticate}</Header>
+    </Headers>
+  </Set>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

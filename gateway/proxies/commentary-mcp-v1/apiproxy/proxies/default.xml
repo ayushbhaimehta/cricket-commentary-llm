@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ProxyEndpoint name="default">
+  <!-- Where the limits apply. A tool call does not go to the backend from here. Google's MCP server turns it into an ordinary
+       POST https://HOST/commentary/v1/lines and passes the caller's headers on, so commentary-v1 sees the same access token and
+       counts the request and its tokens for that client, as for a direct call. Counting tools/call here too would charge an
+       agent twice; only tools/list and server/discover, which never reach commentary-v1, have a quota in this proxy. Should the
+       token ever not be passed on, commentary-v1 answers 401: there is no way around the limits here. -->
+  <PreFlow name="PreFlow">
+    <Request>
+      <Step>
+        <Name>FC-RequestId</Name>
+      </Step>
+      <Step>
+        <Name>RF-NotFound</Name>
+        <Condition>(proxy.pathsuffix != null) and (proxy.pathsuffix != "")</Condition>
+      </Step>
+      <Step>
+        <Name>RF-PostOnly</Name>
+        <Condition>request.verb != "POST"</Condition>
+      </Step>
+      <Step>
+        <Name>SA-Address</Name>
+      </Step>
+      <!-- The body is read before the token is checked, and it has to be: the check looks for an API product that covers this very
+           tool, and the tool's name is only in the body. SA-Address limits what a stranger can make us read. -->
+      <Step>
+        <Name>PP-Mcp</Name>
+      </Step>
+      <Step>
+        <Name>AM-LogOperation</Name>
+        <Condition>(parsepayload.PP-Mcp.operation = "tools/call/create_commentary_line") or (parsepayload.PP-Mcp.operation = "tools/list") or (parsepayload.PP-Mcp.operation = "server/discover")</Condition>
+      </Step>
+      <Step>
+        <Name>KVM-PublicKey</Name>
+      </Step>
+      <Step>
+        <Name>VJWT-Commentary</Name>
+      </Step>
+      <Step>
+        <Name>RF-InvalidToken</Name>
+        <Condition>(jwt.VJWT-Commentary.decoded.claim.exp = null) or (jwt.VJWT-Commentary.decoded.claim.grant = null)</Condition>
+      </Step>
+      <Step>
+        <Name>OA-VerifyToken</Name>
+      </Step>
+      <Step>
+        <Name>RF-InvalidToken</Name>
+        <Condition>(jwt.VJWT-Commentary.decoded.claim.sub != client_id) or (jwt.VJWT-Commentary.decoded.claim.client_id != client_id)</Condition>
+      </Step>
+      <Step>
+        <Name>RF-InsufficientScope</Name>
+        <Condition>Not (jwt.VJWT-Commentary.decoded.claim.scope ~~ "(^|.* )commentary[.]write( .*|$)")</Condition>
+      </Step>
+      <Step>
+        <Name>SA-Client</Name>
+      </Step>
+      <!-- Not for initialize and the like: an API product cannot name them, so there is no limit to read and Quota would fail. -->
+      <Step>
+        <Name>Q-ListCalls</Name>
+        <Condition>(parsepayload.PP-Mcp.operation = "tools/list") or (parsepayload.PP-Mcp.operation = "server/discover")</Condition>
+      </Step>
+    </Request>
+    <Response>
+      <Step>
+        <Name>AM-AnswerRequestId</Name>
+      </Step>
+    </Response>
+  </PreFlow>
+  <PostClientFlow name="PostClientFlow">
+    <Response>
+      <Step>
+        <Name>FC-Log</Name>
+      </Step>
+    </Response>
+  </PostClientFlow>
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <Step>
+      <Name>AM-McpChallenge</Name>
+      <Condition>(gateway.error.code = "invalid_token") or (gateway.error.code = "insufficient_scope")</Condition>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPProxyConnection>
+    <BasePath>/mcp/commentary/v1</BasePath>
+  </HTTPProxyConnection>
+  <RouteRule name="default">
+    <TargetEndpoint>default</TargetEndpoint>
+  </RouteRule>
+</ProxyEndpoint>

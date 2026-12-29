@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Before the token check, so a flood of made-up tokens does not cost a signature check each. Generous, because many honest clients
+     can share one address. It takes nothing from a client's plan. About the address see SA-Address. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-LinesAddress">
+  <DisplayName>SA-LinesAddress</DisplayName>
+  <Identifier ref="client.resolved.ip"/>
+  <Rate>50ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

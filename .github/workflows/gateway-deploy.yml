@@ -1,0 +1,106 @@
+# Deploys the gateway to Apigee. Started by hand only: Actions > gateway-deploy > Run workflow.
+#
+# What keeps it from running by accident or for somebody else:
+#   - workflow_dispatch is its only trigger, and GitHub allows it only to people with write access to this repository;
+#   - both jobs refuse every branch but the default one, and every fork;
+#   - the job waits for the reviewers of the GitHub environment (Settings > Environments > Required reviewers: set this up; on the
+#     Free, Pro and Team plans GitHub offers reviewers only for public repositories);
+#   - Google gives the sign-in only to this repository's id, this branch and these environments (infra/terraform/github.tf).
+#
+# Each GitHub environment, test and prod, needs these variables; the names in brackets are Terraform outputs:
+#   APIGEE_ORG (apigee_organization), APIGEE_HOST (host name in gateway_urls),
+#   APIGEE_RUNTIME_SERVICE_ACCOUNT (apigee_runtime_service_account),
+#   GCP_DEPLOYER_SERVICE_ACCOUNT (gateway_deployer_service_account), GCP_WORKLOAD_IDENTITY_PROVIDER (workload_identity_provider)
+# and may have the secrets SMOKE_CLIENT_ID and SMOKE_CLIENT_SECRET, an app of the product commentary-free (with the option mcp also
+# of commentary-mcp; the comment at the top of deploy.sh says how to begin).
+name: gateway-deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Where to deploy
+        type: choice
+        options: [test, prod]
+        required: true
+      mcp:
+        description: Also deploy commentary-mcp-v1 (runtime 1-18-0-apigee-8 or later, API hub, Comprehensive environment)
+        type: boolean
+        default: false
+      products:
+        description: Also update the API products when deploying to test (this changes the limits in prod too; prod always updates them)
+        type: boolean
+        default: false
+      free_trial:
+        description: Use the two-Qwen products without Gemini (requires Terraform backup_model = own)
+        type: boolean
+        default: false
+
+permissions: {}
+
+# One at a time for both environments, because API products belong to the whole organisation. Do not cancel a running deployment:
+# deploy.sh would not get the time to go back.
+concurrency:
+  group: gateway-deploy
+  cancel-in-progress: false
+
+jobs:
+  # Tests, linters and their packages run here, in jobs that cannot sign in to Google.
+  checks:
+    if: github.event_name == 'workflow_dispatch' && !github.event.repository.fork && github.ref_name == github.event.repository.default_branch
+    permissions:
+      contents: read
+    uses: ./.github/workflows/gateway-ci.yml
+
+  deploy:
+    name: Deploy to ${{ inputs.environment }}
+    needs: checks
+    if: github.event_name == 'workflow_dispatch' && !github.event.repository.fork && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    environment: ${{ inputs.environment }}
+    permissions:
+      contents: read
+      id-token: write # to sign in to Google without a key
+    env:
+      APIGEECLI_VERSION: v2.17.0
+      APIGEECLI_SHA256: 42373b4690aefaab40ab4533f54a0d432ba5fae6cf408bfd9f4d38eebbc990a1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: |
+          pip install --require-hashes --only-binary=:all: --no-deps -r gateway/tools/requirements-deploy.txt
+      - name: Get apigeecli
+        run: |
+          name="apigeecli_${APIGEECLI_VERSION}_Linux_x86_64"
+          curl -sSfL -o "$RUNNER_TEMP/apigeecli.zip" "https://github.com/apigee/apigeecli/releases/download/$APIGEECLI_VERSION/$name.zip"
+          echo "$APIGEECLI_SHA256  $RUNNER_TEMP/apigeecli.zip" | sha256sum --check
+          mkdir "$RUNNER_TEMP/bin"
+          unzip -j "$RUNNER_TEMP/apigeecli.zip" "$name/apigeecli" -d "$RUNNER_TEMP/bin"
+          echo "$RUNNER_TEMP/bin" >>"$GITHUB_PATH"
+      - name: Sign in to Google
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOYER_SERVICE_ACCOUNT }}
+      - name: Deploy, test, and go back if the test fails
+        env:
+          APIGEE_ORG: ${{ vars.APIGEE_ORG }}
+          APIGEE_HOST: ${{ vars.APIGEE_HOST }}
+          RUNTIME_SA: ${{ vars.APIGEE_RUNTIME_SERVICE_ACCOUNT }}
+          TARGET_ENV: ${{ inputs.environment }}
+          WITH_MCP: ${{ inputs.mcp }}
+          FREE_TRIAL: ${{ inputs.free_trial }}
+          WITH_PRODUCTS: ${{ inputs.environment == 'prod' || inputs.products }}
+          SMOKE_CLIENT_ID: ${{ secrets.SMOKE_CLIENT_ID }}
+          SMOKE_CLIENT_SECRET: ${{ secrets.SMOKE_CLIENT_SECRET }}
+        run: |
+          extra=()
+          if [ "$WITH_MCP" != true ]; then extra+=(--without commentary-mcp-v1); fi
+          if [ "$WITH_PRODUCTS" = true ]; then extra+=(--products); fi
+          if [ "$FREE_TRIAL" = true ]; then extra+=(--free-trial); fi
+          bash gateway/tools/deploy.sh --org "$APIGEE_ORG" --env "$TARGET_ENV" --host "$APIGEE_HOST" --runtime-sa "$RUNTIME_SA" "${extra[@]}"

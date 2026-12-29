@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Before the token check and for the public metadata, where we do not know the client yet. Higher than the limit per client,
+     because several clients can share one address. client.resolved.ip follows the client IP setting of the environment, see the same
+     policy in commentary-v1. -->
+<SpikeArrest continueOnError="false" enabled="true" name="SA-Address">
+  <DisplayName>SA-Address</DisplayName>
+  <Identifier ref="client.resolved.ip"/>
+  <Rate>50ps</Rate>
+  <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

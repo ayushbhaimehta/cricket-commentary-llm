@@ -1,0 +1,26 @@
+{
+  "label": "teacher-q4-cpu",
+  "engine": "llama.cpp llama-server (OpenAI-compatible HTTP)",
+  "model_file": "gemma-4-E4B-it-Q4_0.gguf",
+  "prompt": "teacher",
+  "hardware": "AMD Ryzen 7 8700G w/ Radeon 780M Graphics (16 logical CPUs)",
+  "n": 600,
+  "sequential": {
+    "latency_ms_p50": 2657.8,
+    "latency_ms_p95": 3597.4,
+    "latency_ms_mean": 2714.8,
+    "tokens_per_s_mean": 7.7,
+    "decode_tokens_per_s_mean": 9.6,
+    "prompt_tokens_per_s_mean": 125.2,
+    "avg_output_tokens": 20.9,
+    "avg_input_tokens": 730.7
+  },
+  "concurrent": {
+    "concurrency": 2,
+    "n": 100,
+    "wall_s": 180.12,
+    "requests_per_s": 0.555,
+    "output_tokens_per_s": 11.5,
+    "latency_ms_p50": 3517.9
+  }
+}

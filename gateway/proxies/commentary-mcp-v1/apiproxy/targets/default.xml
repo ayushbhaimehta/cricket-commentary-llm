@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<TargetEndpoint name="default">
+  <DefaultFaultRule name="every-error">
+    <Step>
+      <Name>FC-Errors</Name>
+    </Step>
+    <AlwaysEnforce>true</AlwaysEnforce>
+  </DefaultFaultRule>
+  <HTTPTargetConnection>
+    <Properties>
+      <!-- A 4xx from the MCP server is part of the protocol: its body tells the client, for example, which versions are supported.
+           It must arrive unchanged and not in our own error shape. -->
+      <Property name="success.codes">1xx,2xx,3xx,4xx</Property>
+      <!-- Longer than the 75 s commentary-v1 waits for the application (targets/lines.xml there). The default of 55 s would tell an
+           agent "too slow" while its line is still being written, and counted. -->
+      <Property name="connect.timeout.millis">5000</Property>
+      <Property name="io.timeout.millis">80000</Property>
+    </Properties>
+    <!-- Google's managed MCP server. The path must be exactly the base path of the proxy. ORG_NAME.mcp.apigee.internal is the
+         preferred form; the bare host is accepted too and keeps the organisation's name out of the repository. -->
+    <URL>https://mcp.apigee.internal/mcp/commentary/v1</URL>
+  </HTTPTargetConnection>
+</TargetEndpoint>

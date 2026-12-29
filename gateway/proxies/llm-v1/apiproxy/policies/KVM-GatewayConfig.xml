@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- vertex-model is the backup model. Choose one that accepts the thinking level "minimal" (gemini-3.5-flash-lite does), see
+     vertex-request.js. vertex-location must match the host of the target server vertex-ai: "global" goes with
+     aiplatform.googleapis.com, any other location with LOCATION-aiplatform.googleapis.com.
+     backup-llm-audience: "none" means that Gemini is the backup. An address means a second model of our own on Cloud Run, called
+     backup-llm-model. That costs no Gemini, which Google's free trial credit does not pay for.
+     index="1": without it Apigee assigns a list of values instead of a text. -->
+<KeyValueMapOperations continueOnError="false" enabled="true" name="KVM-GatewayConfig" mapIdentifier="gateway-config">
+  <DisplayName>KVM-GatewayConfig</DisplayName>
+  <Scope>environment</Scope>
+  <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+  <Get assignTo="config.project" index="1">
+    <Key><Parameter>gcp-project</Parameter></Key>
+  </Get>
+  <Get assignTo="config.vertex_location" index="1">
+    <Key><Parameter>vertex-location</Parameter></Key>
+  </Get>
+  <Get assignTo="config.vertex_model" index="1">
+    <Key><Parameter>vertex-model</Parameter></Key>
+  </Get>
+  <Get assignTo="config.own_llm_audience" index="1">
+    <Key><Parameter>own-llm-audience</Parameter></Key>
+  </Get>
+  <Get assignTo="config.backup_llm_audience" index="1">
+    <Key><Parameter>backup-llm-audience</Parameter></Key>
+  </Get>
+  <Get assignTo="config.backup_llm_model" index="1">
+    <Key><Parameter>backup-llm-model</Parameter></Key>
+  </Get>
+</KeyValueMapOperations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="false" enabled="true" name="AM-AnswerRequestId">
+  <DisplayName>AM-AnswerRequestId</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="X-Request-Id">{gateway.request.id}</Header>
+    </Headers>
+  </Set>
+  <AssignTo createNew="false" transport="http" type="response">response</AssignTo>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

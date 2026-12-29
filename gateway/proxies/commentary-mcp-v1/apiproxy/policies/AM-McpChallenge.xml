@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- MCP wants the refusal itself to say where the sign-in is described and which scope is needed. Runs after sf-errors-v1, whose
+     header it replaces. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-McpChallenge">
+  <DisplayName>AM-McpChallenge</DisplayName>
+  <Set>
+    <Headers>
+      <Header name="WWW-Authenticate">Bearer error="{gateway.error.code}", scope="commentary.write", resource_metadata="https://{request.header.host}/.well-known/oauth-protected-resource/mcp/commentary/v1"</Header>
+    </Headers>
+  </Set>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

@@ -1,0 +1,75 @@
+{
+  "name": "llm-internal",
+  "displayName": "Models, internal services",
+  "description": "For our own services that call a model: 3,000 requests a minute and 5,000,000 tokens a day. The application may ask twice for one ball, so this must stay at least twice what all clients may send together. The attribute llm-models lists the models a service may ask for.",
+  "approvalType": "manual",
+  "attributes": [
+    {
+      "name": "access",
+      "value": "internal"
+    },
+    {
+      "name": "llm-models",
+      "value": "cricket-commentary,gemini-3.5-flash-lite"
+    }
+  ],
+  "environments": [
+    "test",
+    "prod"
+  ],
+  "operationGroup": {
+    "operationConfigType": "proxy",
+    "operationConfigs": [
+      {
+        "apiSource": "llm-v1",
+        "operations": [
+          {
+            "resource": "/chat/completions",
+            "methods": [
+              "POST"
+            ]
+          }
+        ]
+      },
+      {
+        "apiSource": "llm-v1",
+        "operations": [
+          {
+            "resource": "/models",
+            "methods": [
+              "GET"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "llmOperationGroup": {
+    "operationConfigs": [
+      {
+        "apiSource": "llm-v1",
+        "llmOperations": [
+          {
+            "resource": "/chat/completions",
+            "model": "cricket-commentary",
+            "methods": [
+              "POST"
+            ]
+          }
+        ],
+        "llmTokenQuota": {
+          "limit": "5000000",
+          "interval": "1",
+          "timeUnit": "day"
+        }
+      }
+    ]
+  },
+  "quota": "3000",
+  "quotaInterval": "1",
+  "quotaTimeUnit": "minute",
+  "llmQuota": "5000000",
+  "llmQuotaInterval": "1",
+  "llmQuotaTimeUnit": "day",
+  "quotaCounterScope": "PROXY"
+}

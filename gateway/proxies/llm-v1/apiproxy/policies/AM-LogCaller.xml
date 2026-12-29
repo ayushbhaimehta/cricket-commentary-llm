@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- For sf-log-v1. The app's name, never its client id: for Apigee the client id and the API key are the same string. -->
+<AssignMessage continueOnError="true" enabled="true" name="AM-LogCaller">
+  <DisplayName>AM-LogCaller</DisplayName>
+  <AssignVariable>
+    <Name>gateway.log.app</Name>
+    <Ref>verifyapikey.VA-ServiceKey.developer.app.name</Ref>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.log.product</Name>
+    <Ref>verifyapikey.VA-ServiceKey.apiproduct.name</Ref>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</AssignMessage>

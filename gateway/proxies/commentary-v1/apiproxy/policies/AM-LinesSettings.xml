@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- gateway.quota.model: LLMTokenQuota wants a model name, for the check before the call and for the count after it. Before the call
+     nobody knows yet which model will answer; afterwards it may have been the backup model. Apigee can keep limits per model, so the
+     two policies get one fixed name and are sure to mean the same budget. Without a name Apigee takes the field "model" from the
+     body, and so from the client. The real model goes into the log (AM-ReadUsage). -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-LinesSettings">
+  <DisplayName>AM-LinesSettings</DisplayName>
+  <AssignVariable>
+    <Name>gateway.log.operation</Name>
+    <Value>lines</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.quota.model</Name>
+    <Value>cricket-commentary</Value>
+  </AssignVariable>
+</AssignMessage>

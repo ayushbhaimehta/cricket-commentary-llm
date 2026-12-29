@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- gateway.error.shape: from here on errors have the OAuth body, see sf-errors-v1. Set in this flow only, so a wrong path or method
+     still gets the gateway's usual answer. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-Operation">
+  <DisplayName>AM-Operation</DisplayName>
+  <AssignVariable>
+    <Name>gateway.log.operation</Name>
+    <Value>token</Value>
+  </AssignVariable>
+  <AssignVariable>
+    <Name>gateway.error.shape</Name>
+    <Value>oauth</Value>
+  </AssignVariable>
+</AssignMessage>

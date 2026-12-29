@@ -1,0 +1,309 @@
+{
+ "summary": {
+  "model": "gemma-4-e4b-q4_0",
+  "balls": 6,
+  "with_delivery": 6,
+  "deliveries_found": 6,
+  "answered": 6,
+  "contact_ok": "6/6",
+  "in_air_ok": "1/2",
+  "dismissal_ok": "1/2",
+  "latency_ms_median": 13301,
+  "latency_ms_max": 14199,
+  "head_start_s_median": 1.82,
+  "head_start_s_min": 0.86,
+  "plan": {
+   "shot": [
+    -0.25,
+    0.0,
+    0.25
+   ],
+   "after": [
+    1.0,
+    2.5
+   ],
+   "wicket": [
+    -2.0,
+    -0.75
+   ]
+  }
+ },
+ "rows": [
+  {
+   "over": "49.1",
+   "outcome": "dot",
+   "truth_outcome": "dot",
+   "t_change": 9.36,
+   "delivery": {
+    "id": 1,
+    "t_start": 3.12,
+    "t_end": 5.04,
+    "t_shot": 4.56,
+    "zoom": 0.269
+   },
+   "head_start_s": 1.82,
+   "frames_t": [
+    4.32,
+    4.56,
+    4.8,
+    6.04,
+    7.52
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 13174,
+    "prompt_tokens": 687,
+    "prompt_ms": 7667.743,
+    "predicted_ms": 5255.289
+   },
+   "contact_ok": true,
+   "in_air_ok": false,
+   "label": {
+    "contact": "hit",
+    "in_air": true,
+    "dismissal": "none",
+    "shot": "lofted drive down the ground"
+   }
+  },
+  {
+   "over": "49.2",
+   "outcome": "dot",
+   "truth_outcome": "dot",
+   "t_change": 36.24,
+   "delivery": {
+    "id": 2,
+    "t_start": 31.2,
+    "t_end": 32.88,
+    "t_shot": 32.4,
+    "zoom": 0.233
+   },
+   "head_start_s": 0.86,
+   "frames_t": [
+    32.16,
+    32.4,
+    32.64,
+    33.88,
+    35.4
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 12742,
+    "prompt_tokens": 687,
+    "prompt_ms": 7353.922,
+    "predicted_ms": 5279.654
+   },
+   "contact_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "none",
+    "shot": "slog from one knee towards deep midwicket"
+   }
+  },
+  {
+   "over": "49.3",
+   "outcome": "6",
+   "truth_outcome": "6",
+   "t_change": 70.56,
+   "delivery": {
+    "id": 3,
+    "t_start": 64.08,
+    "t_end": 65.52,
+    "t_shot": 65.52,
+    "zoom": 0.243
+   },
+   "head_start_s": 2.54,
+   "frames_t": [
+    65.28,
+    65.52,
+    65.76,
+    66.52,
+    68.0
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "lofted drive",
+     "in_air": true,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "lofted drive"
+    },
+    "latency_ms": 12739,
+    "prompt_tokens": 691,
+    "prompt_ms": 7528.952,
+    "predicted_ms": 5074.542
+   },
+   "contact_ok": true,
+   "in_air_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": true,
+    "dismissal": "none",
+    "shot": "slog sweep from one knee over deep midwicket"
+   }
+  },
+  {
+   "over": "49.4",
+   "outcome": "6",
+   "truth_outcome": "6",
+   "t_change": 106.8,
+   "delivery": {
+    "id": 4,
+    "t_start": 101.76,
+    "t_end": 103.2,
+    "t_shot": 102.72,
+    "zoom": 0.295
+   },
+   "head_start_s": 1.1,
+   "frames_t": [
+    102.48,
+    102.72,
+    102.96,
+    104.2,
+    105.68
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "lofted drive",
+     "in_air": true,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "lofted drive"
+    },
+    "latency_ms": 13301,
+    "prompt_tokens": 691,
+    "prompt_ms": 7812.262,
+    "predicted_ms": 5173.838
+   },
+   "contact_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "none",
+    "shot": "slog to deep midwicket"
+   }
+  },
+  {
+   "over": "49.5",
+   "outcome": "wicket",
+   "truth_outcome": "wicket",
+   "t_change": 179.76,
+   "delivery": {
+    "id": 5,
+    "t_start": 173.52,
+    "t_end": 174.96,
+    "t_shot": 174.96,
+    "zoom": 0.182
+   },
+   "head_start_s": 2.3,
+   "frames_t": [
+    174.72,
+    174.96,
+    175.2,
+    175.96,
+    177.44,
+    179.0
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "run out"
+    },
+    "fields": {
+     "shot": "defensive push",
+     "wicket_type": "run out"
+    },
+    "latency_ms": 14199,
+    "prompt_tokens": 779,
+    "prompt_ms": 8873.411,
+    "predicted_ms": 4993.191
+   },
+   "contact_ok": true,
+   "dismissal_ok": true,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "run out",
+    "shot": "driven to long-off"
+   }
+  },
+  {
+   "over": "49.6",
+   "outcome": "1",
+   "truth_outcome": "wicket",
+   "t_change": 219.36,
+   "delivery": {
+    "id": 6,
+    "t_start": 214.08,
+    "t_end": 216.0,
+    "t_shot": 216.0,
+    "zoom": 0.238
+   },
+   "head_start_s": 0.86,
+   "frames_t": [
+    215.76,
+    216.0,
+    216.24,
+    217.0,
+    218.48
+   ],
+   "vision": {
+    "ok": true,
+    "error": null,
+    "answer": {
+     "contact": "hit",
+     "shot": "defensive push",
+     "in_air": false,
+     "dismissal": "none"
+    },
+    "fields": {
+     "shot": "defensive push"
+    },
+    "latency_ms": 13774,
+    "prompt_tokens": 688,
+    "prompt_ms": 8092.057,
+    "predicted_ms": 5363.067
+   },
+   "contact_ok": true,
+   "dismissal_ok": false,
+   "label": {
+    "contact": "hit",
+    "in_air": null,
+    "dismissal": "run out",
+    "shot": "pushed to long-on"
+   }
+  }
+ ]
+}

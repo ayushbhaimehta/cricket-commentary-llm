@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The limit comes from the API product. DefaultConfig applies only to a product without one: low, so that it is limited and noticed.
+     No type attribute: the count starts again with each full minute, which gives Retry-After a fixed moment to name.
+     Synchronous: with only 10 requests a minute, counters that are compared every 10 seconds would be far off. -->
+<Quota continueOnError="false" enabled="true" name="Q-Requests">
+  <DisplayName>Q-Requests</DisplayName>
+  <Identifier ref="client_id"/>
+  <UseQuotaConfigInAPIProduct stepName="OA-VerifyToken">
+    <DefaultConfig>
+      <Allow>5</Allow>
+      <Interval>1</Interval>
+      <TimeUnit>minute</TimeUnit>
+    </DefaultConfig>
+  </UseQuotaConfigInAPIProduct>
+  <Distributed>true</Distributed>
+  <Synchronous>true</Synchronous>
+</Quota>

@@ -1,0 +1,13 @@
+# Local CPU pilot. Use with -f docker-compose.yml -f docker-compose.loopback.yml
+services:
+  llm:
+    ports: !override
+      - "127.0.0.1:8081:8081"
+  api:
+    ports: !override
+      - "127.0.0.1:8000:8000"
+  studio:
+    environment:
+      # Do not search for a vision server while the frame classifiers are being validated offline.
+      VISION_API: ""
+      VISION_FIELDS: ""

@@ -1,0 +1,218 @@
+{
+  "note": "Real sign-in, gateways (Google's Apigee emulator), commentary API and fine-tuned model on a laptop's CPU. Only Gemini is a stand-in. The seconds are those of this laptop, not of Google Cloud.",
+  "date": "2026-12-29",
+  "model_file": "cricket-commentary-qwen3-4b-v2-Q4_K_M.gguf",
+  "events": [
+    {
+      "outcome": "wicket",
+      "status": 200,
+      "seconds": 2.61,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 160,
+      "route": "own"
+    },
+    {
+      "outcome": "1",
+      "status": 200,
+      "seconds": 2.0,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 158,
+      "route": "own"
+    },
+    {
+      "outcome": "6",
+      "status": 200,
+      "seconds": 1.93,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 170,
+      "route": "own"
+    },
+    {
+      "outcome": "no-ball",
+      "status": 200,
+      "seconds": 2.4,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 161,
+      "route": "own"
+    },
+    {
+      "outcome": "wide",
+      "status": 200,
+      "seconds": 1.87,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 153,
+      "route": "own"
+    },
+    {
+      "outcome": "2",
+      "status": 200,
+      "seconds": 2.21,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 157,
+      "route": "own"
+    },
+    {
+      "outcome": "dot",
+      "status": 200,
+      "seconds": 2.48,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 172,
+      "route": "own"
+    },
+    {
+      "outcome": "4",
+      "status": 200,
+      "seconds": 2.3,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 169,
+      "route": "own"
+    },
+    {
+      "outcome": "3",
+      "status": 200,
+      "seconds": 2.7,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 165,
+      "route": "own"
+    },
+    {
+      "outcome": "dot",
+      "status": 200,
+      "seconds": 2.06,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 153,
+      "route": "own"
+    },
+    {
+      "outcome": "1",
+      "status": 200,
+      "seconds": 1.95,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 151,
+      "route": "own"
+    },
+    {
+      "outcome": "dot",
+      "status": 200,
+      "seconds": 2.69,
+      "guardrail": "pass",
+      "model": "cricket-commentary",
+      "facts_right": true,
+      "right_form": true,
+      "x_llm_headers_at_the_client": 0,
+      "tokens": 169,
+      "route": "own"
+    }
+  ],
+  "summary": {
+    "sent": 12,
+    "answered": 12,
+    "facts_right": 12,
+    "guardrail": {
+      "pass": 12
+    },
+    "written_by_our_model": 12,
+    "gemini_calls": 0,
+    "seconds_median": 2.3,
+    "seconds_most": 2.7,
+    "tokens_median": 161,
+    "x_llm_headers_at_the_client": 0
+  },
+  "token_limit": {
+    "limit": 1000,
+    "calls_served": 7,
+    "tokens_before_the_last_served_call": 962,
+    "tokens_after_it": 1134,
+    "then": {
+      "status": 429,
+      "code": "token_quota_exceeded",
+      "retry_after_s": 3580
+    },
+    "right": true
+  },
+  "model_stopped": {
+    "events": [
+      {
+        "outcome": "4",
+        "status": 200,
+        "seconds": 0.06,
+        "guardrail": "pass",
+        "model": "google/gemini-stub-answer",
+        "facts_right": true,
+        "right_form": true,
+        "x_llm_headers_at_the_client": 0,
+        "tokens": 180,
+        "route": "vertex-failover"
+      },
+      {
+        "outcome": "dot",
+        "status": 200,
+        "seconds": 0.12,
+        "guardrail": "fallback",
+        "model": "template-fallback",
+        "facts_right": true,
+        "right_form": true,
+        "x_llm_headers_at_the_client": 0,
+        "tokens": 360,
+        "route": "vertex-failover"
+      }
+    ],
+    "gemini_calls": 3
+  },
+  "model_started_again": {
+    "outcome": "4",
+    "status": 200,
+    "seconds": 2.91,
+    "guardrail": "pass",
+    "model": "cricket-commentary",
+    "facts_right": true,
+    "right_form": true,
+    "x_llm_headers_at_the_client": 0,
+    "tokens": 168,
+    "route": "own"
+  }
+}

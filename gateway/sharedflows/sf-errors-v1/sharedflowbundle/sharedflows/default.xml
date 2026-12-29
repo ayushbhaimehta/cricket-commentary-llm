@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlow name="default">
+  <Step>
+    <Name>JS-Classify</Name>
+  </Step>
+  <Step>
+    <Name>AM-ErrorAnswer</Name>
+  </Step>
+  <Step>
+    <Name>AM-OAuthBody</Name>
+    <Condition>gateway.error.shape = "oauth"</Condition>
+  </Step>
+  <!-- The answer is complete here. Everything below and JS-Classify have continueOnError: a policy that fails in a fault rule stops the
+       rule, and the client would get Apigee's own error text instead of an answer that only lacks a header. -->
+  <Step>
+    <Name>AM-RetryAfter</Name>
+    <Condition>gateway.error.status = "429"</Condition>
+  </Step>
+  <Step>
+    <Name>AM-Allow</Name>
+    <Condition>(gateway.error.status = "405") and (gateway.error.allow != null)</Condition>
+  </Step>
+  <Step>
+    <Name>AM-Authenticate</Name>
+    <Condition>gateway.error.www_authenticate != null</Condition>
+  </Step>
+</SharedFlow>

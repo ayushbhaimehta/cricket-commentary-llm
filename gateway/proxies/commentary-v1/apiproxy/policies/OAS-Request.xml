@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The file is made from gateway/openapi/commentary.yaml: gateway/tools/build.py puts a version without the sign-in part into the
+     bundle, because this policy does not support OAuth flows.
+     Query: parameters that are not in the contract are refused, so a caller cannot reach settings of the application. -->
+<OASValidation continueOnError="false" enabled="true" name="OAS-Request">
+  <DisplayName>OAS-Request</DisplayName>
+  <OASResource>oas://commentary.yaml</OASResource>
+  <Options>
+    <ValidateMessageBody>true</ValidateMessageBody>
+    <AllowUnspecifiedParameters>
+      <Header>true</Header>
+      <Query>false</Query>
+      <Cookie>true</Cookie>
+    </AllowUnspecifiedParameters>
+  </Options>
+  <Source>request</Source>
+</OASValidation>

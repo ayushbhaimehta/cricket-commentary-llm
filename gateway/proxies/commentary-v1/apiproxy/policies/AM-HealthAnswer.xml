@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The backend also names its model and says how it reaches it. Without a sign-in that is nobody's business. -->
+<AssignMessage continueOnError="false" enabled="true" name="AM-HealthAnswer">
+  <DisplayName>AM-HealthAnswer</DisplayName>
+  <Set>
+    <Payload contentType="application/json">{"status":"{gateway.health.status}"}</Payload>
+  </Set>
+  <AssignTo createNew="false" transport="http" type="response">response</AssignTo>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</AssignMessage>

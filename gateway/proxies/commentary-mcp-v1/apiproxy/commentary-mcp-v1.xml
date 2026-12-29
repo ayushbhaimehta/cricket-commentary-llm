@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy name="commentary-mcp-v1">
+  <DisplayName>Commentary MCP server v1</DisplayName>
+  <Description>Offers POST /commentary/v1/lines to AI agents as the tool create_commentary_line.</Description>
+  <!-- A base path other than /mcp needs this element and Apigee runtime 1-18-0-apigee-8 or later. -->
+  <ProxyOperationMode>MCP</ProxyOperationMode>
+</APIProxy>

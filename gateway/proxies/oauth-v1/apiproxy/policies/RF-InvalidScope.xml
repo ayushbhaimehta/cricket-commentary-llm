@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Apigee would give out a token without any scope, and the client would find out only at its first call. -->
+<RaiseFault continueOnError="false" enabled="true" name="RF-InvalidScope">
+  <DisplayName>RF-InvalidScope</DisplayName>
+  <FaultResponse>
+    <AssignVariable>
+      <Name>gateway.error.code</Name>
+      <Value>invalid_request</Value>
+    </AssignVariable>
+    <AssignVariable>
+      <Name>gateway.error.oauth_error</Name>
+      <Value>invalid_scope</Value>
+    </AssignVariable>
+    <AssignVariable>
+      <Name>gateway.error.message</Name>
+      <Value>Your API products do not include any of the scopes you asked for. Without the field scope you get all you may have.</Value>
+    </AssignVariable>
+    <Set>
+      <StatusCode>400</StatusCode>
+    </Set>
+  </FaultResponse>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</RaiseFault>

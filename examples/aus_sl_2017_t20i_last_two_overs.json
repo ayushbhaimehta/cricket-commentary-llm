@@ -1,0 +1,271 @@
+{
+  "source": "Broadcast highlights of Sri Lanka's last two overs, 2nd T20I Australia v Sri Lanka, Geelong, 19 Feb 2017 (Cricsheet match 1001351). The clip itself stays local and is never committed.",
+  "how_filled": "Outcome, batter, bowler, wicket type and score before the ball from Cricsheet; all 12 agree with the on-screen scoreboard. speed_kmh from the broadcast's speed graphic. shot only where the clip shows it clearly (18.5 swing and miss, 19.1 skied catch in the deep); line and length left null. No event from this match is in the train, val, test or hard sets.",
+  "contract": "v1.1 fields not needed: no run-outs, no overthrows. The contract has no field for the chase (target, balls left), so the model cannot know 19.6 won the match.",
+  "balls": [
+    {
+      "ball": 1,
+      "frame_settled": 88,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "18.1",
+          "score": "138/7",
+          "batter": "DAS Gunaratne",
+          "bowler": "MC Henriques"
+        },
+        "delivery": {
+          "speed_kmh": 118.4,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "dot",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 2,
+      "frame_settled": 350,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "18.2",
+          "score": "138/7",
+          "batter": "DAS Gunaratne",
+          "bowler": "MC Henriques"
+        },
+        "delivery": {
+          "speed_kmh": 125.5,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "6",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 3,
+      "frame_settled": 540,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "18.3",
+          "score": "144/7",
+          "batter": "DAS Gunaratne",
+          "bowler": "MC Henriques"
+        },
+        "delivery": {
+          "speed_kmh": 125.6,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "6",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 4,
+      "frame_settled": 725,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "18.4",
+          "score": "150/7",
+          "batter": "DAS Gunaratne",
+          "bowler": "MC Henriques"
+        },
+        "delivery": {
+          "speed_kmh": 124.5,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "6",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 5,
+      "frame_settled": 912,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "18.5",
+          "score": "156/7",
+          "batter": "DAS Gunaratne",
+          "bowler": "MC Henriques"
+        },
+        "delivery": {
+          "speed_kmh": 120.4,
+          "line": null,
+          "length": null,
+          "shot": "swings and misses",
+          "outcome": "dot",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 6,
+      "frame_settled": 1100,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "18.6",
+          "score": "156/7",
+          "batter": "DAS Gunaratne",
+          "bowler": "MC Henriques"
+        },
+        "delivery": {
+          "speed_kmh": 117.4,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "4",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 7,
+      "frame_settled": 1300,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "19.1",
+          "score": "160/7",
+          "batter": "KMDN Kulasekara",
+          "bowler": "AJ Tye"
+        },
+        "delivery": {
+          "speed_kmh": 112.8,
+          "line": null,
+          "length": null,
+          "shot": "skied to the deep",
+          "outcome": "wicket",
+          "wicket_type": "caught"
+        }
+      }
+    },
+    {
+      "ball": 8,
+      "frame_settled": 1640,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "19.2",
+          "score": "160/8",
+          "batter": "DAS Gunaratne",
+          "bowler": "AJ Tye"
+        },
+        "delivery": {
+          "speed_kmh": 135.1,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "4",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 9,
+      "frame_settled": 1860,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "19.3",
+          "score": "164/8",
+          "batter": "DAS Gunaratne",
+          "bowler": "AJ Tye"
+        },
+        "delivery": {
+          "speed_kmh": 116.0,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "6",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 10,
+      "frame_settled": 2200,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "19.4",
+          "score": "170/8",
+          "batter": "DAS Gunaratne",
+          "bowler": "AJ Tye"
+        },
+        "delivery": {
+          "speed_kmh": 133.5,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "1",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 11,
+      "frame_settled": 2400,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "19.5",
+          "score": "171/8",
+          "batter": "SL Malinga",
+          "bowler": "AJ Tye"
+        },
+        "delivery": {
+          "speed_kmh": 115.8,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "1",
+          "wicket_type": null
+        }
+      }
+    },
+    {
+      "ball": 12,
+      "frame_settled": 2575,
+      "event": {
+        "match_context": {
+          "batting_team": "Sri Lanka",
+          "bowling_team": "Australia",
+          "over": "19.6",
+          "score": "172/8",
+          "batter": "DAS Gunaratne",
+          "bowler": "AJ Tye"
+        },
+        "delivery": {
+          "speed_kmh": 132.3,
+          "line": null,
+          "length": null,
+          "shot": null,
+          "outcome": "4",
+          "wicket_type": null
+        }
+      }
+    }
+  ]
+}

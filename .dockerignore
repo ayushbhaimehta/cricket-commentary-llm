@@ -1,0 +1,15 @@
+.venv
+.env
+**/*.env
+**/*.key
+infra
+gateway
+.github
+data
+models
+bin
+reports
+notebooks
+outputs
+.git
+**/__pycache__
